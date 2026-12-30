@@ -1,0 +1,58 @@
+ship "Bennu"
+	sprite "ship/bennu"
+	thumbnail "thumbnail/bennu"
+	"administrative cost" 2
+	attributes
+		category "Light Warship"
+		"cost" 6140000
+		"shields" 4700
+		"hull" 1400
+		"required crew" 6
+		"bunks" 13
+		"mass" 250
+		"drag" 4.8
+		"heat dissipation" .62
+		"fuel capacity" 500
+		"cargo space" 30
+		"outfit space" 280
+		"weapon capacity" 100
+		"engine capacity" 100
+		"turn" 400
+		weapon
+			"blast radius" 60
+			"shield damage" 600
+			"hull damage" 300
+			"hit force" 900
+	outfits
+		"Sting Plasma Gun" 2
+		"Scarab Launcher"
+		"Scarab Missile" 30
+		"Ankh Missile Launcher"
+		"Ankh Missile" 20
+		"Duat Shroud Plating"
+		
+		"RT-I Radiothermal"
+		"KP-6 Photovoltaic Panel" 2
+		"LP072a Battery Pack"
+		"D41-HY Shield Generator"
+		"Laser Rifle" 2
+		
+		"A250 Atomic Thruster"
+		"A255 Atomic Steering"
+		"Hyperdrive"
+		
+	engine -9.5 63 1
+	engine 9.5 63 1
+	gun -13.5 -35.5 "Sting Plasma Gun"
+	gun 13.5 -35.5 "Sting Plasma Gun"
+	gun -21 -28 "Scarab Launcher"
+	gun 21 -28 "Ankh Missile Launcher"
+	leak "leak" 60 50
+	leak "flame" 50 80
+	explode "medium explosion" 24
+	explode "large explosion" 16
+	explode "tiny explosion" 28
+	explode "small explosion" 40
+	"final explode" "final explosion small"
+	description "The Bennu is a designer Raven, sold at Akhetaten at a boutique price by a dealer who will not say who built it. The hull is Lionheart stock that has been stripped to the frame and rebuilt by a recluse the dockhands only call the Customizer, a man who is said to live somewhere behind the station's locked decks and who nobody admits to having met. Every one comes out black, hand-plated and hand-numbered. The name is stamped inside the hatch, a heron from an old river story, and that is all the paperwork there is."
+	description "The sales sheet lists the hull and the price and nothing else. Ask about the engines, the guns or the plating and the dealer only smiles and says they are a cut above what Lionheart sells with a Raven, and that Lionheart would never put them on one. Around the docks they say the Customizer's work turns up on the ships of the Lamp Lighters, the vigilantes who keep arriving in the wrong place at the right time, but nobody has ever confirmed it. The dealer certainly won't."

@@ -1,0 +1,869 @@
+ship "Amun-Ka"
+	sprite "ship/veilwing"
+		"scale" 0.72
+	thumbnail "thumbnail/veilwing"
+	"administrative cost" 3
+	attributes
+		category "Medium Warship"
+		licenses
+			"Nefertem Cell"
+		"cost" 9000000
+		"shields" 14000
+		"hull" 6750
+		"hull repair rate" 1
+		"hull energy" 0.5
+		"hull heat" 0.3
+		"required crew" 12
+		"bunks" 30
+		"mass" 640
+		"drag" 8.4
+		"heat dissipation" .75
+		"fuel capacity" 500
+		"cargo space" 60
+		"outfit space" 700
+		"weapon capacity" 400
+		"engine capacity" 100
+		"inscrutable" 1
+		"thrust" 9.08
+		"turn" 671.3
+		weapon
+			"blast radius" 100
+			"shield damage" 1000
+			"hull damage" 500
+			"hit force" 1500
+	outfits
+		"Sunspear Coilgun"
+		"Stiletto Torpedo Launcher" 2
+		"Stiletto Torpedo" 40
+		"Scarab Launcher" 6
+		"Scarab Missile" 180
+		"Wadjet Plasma Bolt Turret" 4
+		"Anti-Missile Turret"
+		
+		"NT-200 Nucleovoltaic"
+		"LP072a Battery Pack"
+		"D41-HY Shield Generator"
+		"Large Radar Jammer"
+		"Cloaking Device"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Hyperdrive"
+	
+	engine 0 238 1.68
+	gun 0 -133 "Sunspear Coilgun"
+	gun 32.0 -122.5 "Stiletto Torpedo Launcher"
+	gun 40.6 -109.2 "Stiletto Torpedo Launcher"
+	gun -46.1 -32.2 "Scarab Launcher"
+		angle 270
+		parallel
+	gun 39.6 -24.2 "Scarab Launcher"
+		angle 90
+		parallel
+	gun -47.5 -15.6 "Scarab Launcher"
+		angle 270
+		parallel
+	gun 43.2 -7.1 "Scarab Launcher"
+		angle 90
+		parallel
+	gun -49 0.9 "Scarab Launcher"
+		angle 270
+		parallel
+	gun 35.3 10.3 "Scarab Launcher"
+		angle 90
+		parallel
+	turret 0 20 "Anti-Missile Turret"
+	turret -26.1 -105.7 "Wadjet Plasma Bolt Turret"
+	turret 38.5 -73.7 "Wadjet Plasma Bolt Turret"
+	turret -21.1 2.5 "Wadjet Plasma Bolt Turret"
+	turret 12.5 79.6 "Wadjet Plasma Bolt Turret"
+	leak "leak" 40 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "tiny explosion" 50
+	explode "small explosion" 30
+	explode "medium explosion" 10
+	explode "large explosion" 10
+	"final explode" "final explosion medium"
+	description "The Amun-Ka is a quiet, dark-hulled frigate built to move through a system without being noticed. Its hull is wrapped in sensor-absorbing plating, and a built-in cloaking device lets it vanish at the moment it needs to. Its forward spinal coilgun and two torpedo launchers and six sequential-fire scarab launchers are mounted forward, with rapid-fire plasma bolt turrets set along the spine."
+	description "Nobody outside the order has found the yard that builds her. Hull plates turn up stamped with Syndicate lot numbers that do not exist in any Syndicate ledger, and Navy intelligence keeps a file on a ghost frigate that goes back decades, though no two analysts in it agree on her class. The money behind her is old, patient and very private. The first hull was laid down more than forty years ago by a builder who was never told what it was for. Crews light a blue lamp on her bridge before every launch, and the habit is older than the ship."
+
+ship "Amun-Medjay"
+	sprite "ship/veilwing"
+		"scale" 0.72
+	thumbnail "thumbnail/veilwing"
+	"administrative cost" 3
+	attributes
+		category "Medium Warship"
+		licenses
+			"Nefertem Cell"
+		"cost" 7500000
+		"shields" 14000
+		"hull" 6750
+		"hull repair rate" 1
+		"hull energy" 0.5
+		"hull heat" 0.3
+		"required crew" 12
+		"bunks" 30
+		"mass" 640
+		"drag" 8.4
+		"heat dissipation" .75
+		"fuel capacity" 500
+		"cargo space" 60
+		"outfit space" 700
+		"weapon capacity" 400
+		"engine capacity" 100
+		"inscrutable" 1
+		"thrust" 9.08
+		"turn" 671.3
+		weapon
+			"blast radius" 100
+			"shield damage" 1000
+			"hull damage" 500
+			"hit force" 1500
+	outfits
+		"Sunspear Coilgun"
+		"Wadjet Plasma Bolt Turret" 4
+		"Anti-Missile Turret"
+		
+		"NT-200 Nucleovoltaic"
+		"LP072a Battery Pack"
+		"D41-HY Shield Generator"
+		"Large Radar Jammer"
+		"Cloaking Device"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Hyperdrive"
+	
+	engine 0 238 1.68
+	gun 0 -133 "Sunspear Coilgun"
+	turret 0 20 "Anti-Missile Turret"
+	turret -26.1 -105.7 "Wadjet Plasma Bolt Turret"
+	turret 38.5 -73.7 "Wadjet Plasma Bolt Turret"
+	turret -21.1 2.5 "Wadjet Plasma Bolt Turret"
+	turret 12.5 79.6 "Wadjet Plasma Bolt Turret"
+	bay "Drone" -42 125 under
+		"launch effect" "human internal"
+	bay "Drone" 42 125 under
+		"launch effect" "human internal"
+	leak "leak" 40 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "tiny explosion" 50
+	explode "small explosion" 30
+	explode "medium explosion" 10
+	explode "large explosion" 10
+	"final explode" "final explosion medium"
+	description "The Amun-Medjay is the long-range pattern of the Amun-Ka hull. The torpedo launchers and the scarab racks came out, and two bays went in under the wings to launch Shabti drones. She keeps the forward spinal coilgun, the plasma bolt turrets along the spine, the sensor-absorbing plating and the built-in cloaking device. She is sold with the bays empty."
+	description "Nobody outside the order has found the yard that builds her. Hull plates turn up stamped with Syndicate lot numbers that do not exist in any Syndicate ledger, and Navy intelligence keeps a file on a ghost frigate that goes back decades, though no two analysts in it agree on her class. The money behind her is old, patient and very private. The first hull was laid down more than forty years ago by a builder who was never told what it was for. Crews light a blue lamp on her bridge before every launch, and the habit is older than the ship."
+
+ship "Amun-Sekhem"
+	sprite "ship/veilwing"
+		"scale" 0.72
+	thumbnail "thumbnail/veilwing"
+	"administrative cost" 3
+	attributes
+		category "Medium Warship"
+		licenses
+			"Nefertem Cell"
+		"cost" 7500000
+		"shields" 14000
+		"hull" 6750
+		"hull repair rate" 1
+		"hull energy" 0.5
+		"hull heat" 0.3
+		"required crew" 12
+		"bunks" 30
+		"mass" 640
+		"drag" 8.4
+		"heat dissipation" .75
+		"fuel capacity" 500
+		"cargo space" 60
+		"outfit space" 700
+		"weapon capacity" 400
+		"engine capacity" 100
+		"inscrutable" 1
+		"thrust" 11.8
+		"turn" 820
+		weapon
+			"blast radius" 100
+			"shield damage" 1000
+			"hull damage" 500
+			"hit force" 1500
+	outfits
+		"Khopesh Heavy Plasma Cannon"
+		"Stiletto Torpedo Launcher" 2
+		"Stiletto Torpedo" 40
+		"Scarab Launcher" 6
+		"Scarab Missile" 180
+		"Wadjet Plasma Bolt Turret" 4
+		"Anti-Missile Turret"
+		
+		"NT-200 Nucleovoltaic"
+		"LP072a Battery Pack"
+		"D41-HY Shield Generator"
+		"Large Radar Jammer"
+		"Cloaking Device"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Hyperdrive"
+	
+	engine 0 238 1.68
+	gun 0 -133 "Khopesh Heavy Plasma Cannon"
+	gun 32.0 -122.5 "Stiletto Torpedo Launcher"
+	gun 40.6 -109.2 "Stiletto Torpedo Launcher"
+	gun -46.1 -32.2 "Scarab Launcher"
+		angle 270
+		parallel
+	gun 39.6 -24.2 "Scarab Launcher"
+		angle 90
+		parallel
+	gun -47.5 -15.6 "Scarab Launcher"
+		angle 270
+		parallel
+	gun 43.2 -7.1 "Scarab Launcher"
+		angle 90
+		parallel
+	gun -49 0.9 "Scarab Launcher"
+		angle 270
+		parallel
+	gun 35.3 10.3 "Scarab Launcher"
+		angle 90
+		parallel
+	turret 0 20 "Anti-Missile Turret"
+	turret -26.1 -105.7 "Wadjet Plasma Bolt Turret"
+	turret 38.5 -73.7 "Wadjet Plasma Bolt Turret"
+	turret -21.1 2.5 "Wadjet Plasma Bolt Turret"
+	turret 12.5 79.6 "Wadjet Plasma Bolt Turret"
+	leak "leak" 40 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "tiny explosion" 50
+	explode "small explosion" 30
+	explode "medium explosion" 10
+	explode "large explosion" 10
+	"final explode" "final explosion medium"
+	description "The Amun-Sekhem is the brawler pattern of the Amun-Ka hull. A heavy plasma cannon sits where the coilgun used to be, with two torpedo launchers and six sequential-fire scarab launchers forward and rapid-fire plasma bolt turrets set along the spine. The engine cradle was reworked for harder acceleration and tighter turns, so she can close on a target and stay on top of it. She keeps the sensor-absorbing plating and the built-in cloaking device."
+	description "Nobody outside the order has found the yard that builds her. Hull plates turn up stamped with Syndicate lot numbers that do not exist in any Syndicate ledger, and Navy intelligence keeps a file on a ghost frigate that goes back decades, though no two analysts in it agree on her class. The money behind her is old, patient and very private. The first hull was laid down more than forty years ago by a builder who was never told what it was for. Crews light a blue lamp on her bridge before every launch, and the habit is older than the ship."
+
+ship "Serqet"
+	sprite "ship/veilfang"
+		"scale" 0.6
+	thumbnail "thumbnail/veilfang"
+	"administrative cost" 1
+	attributes
+		category "Light Warship"
+		licenses
+			"Nefertem Lamp"
+		"cost" 3600000
+		"shields" 6000
+		"hull" 3000
+		"hull repair rate" 0.8
+		"hull energy" 0.2
+		"hull heat" 0.1
+		"required crew" 1
+		"bunks" 2
+		"mass" 70
+		"drag" 3.2
+		"heat dissipation" .8
+		"fuel capacity" 200
+		"cargo space" 10
+		"outfit space" 225
+		"weapon capacity" 95
+		"engine capacity" 50
+		"inscrutable" 1
+		"thrust" 10
+		"turn" 350.4
+		weapon
+			"blast radius" 40
+			"shield damage" 320
+			"hull damage" 160
+			"hit force" 400
+	outfits
+		"Sting Plasma Gun" 2
+		"Scarab Launcher"
+		"Scarab Missile" 30
+		"Duat Shroud Plating"
+		
+		"nGVF-CC Fuel Cell"
+		"LP072a Battery Pack"
+		"D23-QP Shield Generator"
+		
+		"X2700 Ion Thruster"
+		"X2200 Ion Steering"
+		"Hyperdrive"
+	
+	engine -7 50 1
+	engine 7 50 1
+	gun -14.5 -32 "Sting Plasma Gun"
+	gun 14.5 -32 "Sting Plasma Gun"
+	gun 0 -60 "Scarab Launcher"
+	leak "leak" 40 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "tiny explosion" 40
+	explode "small explosion" 25
+	explode "medium explosion" 5
+	"final explode" "final explosion small"
+	description "The Serqet is a single-seat stealth strike fighter built to escort and shadow the Amun-Ka. Its dark, sensor-absorbing hull is faceted like its larger sibling, and it trades some of that armor for speed and sharp handling, with two forward plasma guns and a single scarab launcher."
+	description "Serqet is the scorpion goddess who guards the dying and eases their way. The frame is Courier salvage, but the sensor-eating skin is not. It came out of a Republic proving ground in a crate that was never reported missing, and the Navy has quietly been hunting a fighter its own engineers cannot prove they built. Khnum has been straightening the crooked early pods ever since. Every pilot paints the lamp on the nose by hand."
+
+shipyard "Veilwing Shipyard"
+	"Shuttle"
+	"Heavy Shuttle"
+	"Sparrow"
+	"Star Barge"
+	"Clipper"
+	"Bennu"
+
+shipyard "Veilwing Lamp Shipyard"
+	"Serqet"
+	"Neshmet"
+	"Khepri"
+
+outfit "Scarab Missile Rack"
+	category "Ammunition"
+	series "Ammunition"
+	index 01161
+	licenses
+		"Nefertem Lamp"
+	cost 30000
+	thumbnail "outfit/scarab missile rack"
+	"mass" 6
+	"outfit space" -9
+	"scarab capacity" 30
+	ammo "Scarab Missile"
+	description "A rack of padded cradles that holds thirty more Scarab Missiles. It adds capacity only. You still need a launcher to fire them."
+	description "Bolted into the dark belly of a Lantern hull, it is the last thing the crew checks before a run and the first thing they refill after."
+
+outfit "Ankh Missile Rack"
+	category "Ammunition"
+	series "Ammunition"
+	index 01162
+	licenses
+		"Nefertem Lamp"
+	cost 36000
+	thumbnail "outfit/ankh missile rack"
+	"mass" 4
+	"outfit space" -7
+	"ankh capacity" 20
+	ammo "Ankh Missile"
+	description "A rack of teal-banded cradles that holds twenty more Ankh Missiles. It adds capacity only. You still need a launcher to fire them."
+	description "Ankh crews carry spares by the dozen. A hold opened gently is a hold you only have to open once, and the rack keeps the gentle ones within reach."
+
+outfit "Stiletto Torpedo Rack"
+	category "Ammunition"
+	series "Ammunition"
+	index 01163
+	licenses
+		"Nefertem Cell"
+	cost 54000
+	thumbnail "outfit/stiletto torpedo rack"
+	"mass" 12
+	"outfit space" -12
+	"stiletto torpedo capacity" 30
+	ammo "Stiletto Torpedo"
+	description "A reinforced rack that holds thirty more Stiletto Torpedoes. It adds capacity only. You still need a launcher to fire them."
+	description "The cells that run heavy hulls load these racks themselves and tell nobody the count. A torpedo is a promise, and the rack is how a captain keeps from running out of them."
+
+event "nefertem lamp hulls"
+	planet Akhetaten
+		add shipyard "Veilwing Lamp Shipyard"
+		add outfitter "Veilwing Lamp Outfitter"
+
+shipyard "Veilwing Late Shipyard"
+	"Amun-Ka"
+	"Amun-Medjay"
+	"Amun-Sekhem"
+	"Set"
+	"Anubis"
+	"Shabti"
+
+event "nefertem heavy hulls"
+	planet Akhetaten
+		add shipyard "Veilwing Late Shipyard"
+		add outfitter "Veilwing Cell Outfitter"
+
+event "nefertem flagship outfits"
+	planet Akhetaten
+		add outfitter "Veilwing Amun-Ra Outfitter"
+
+mission "Nefertem Heavy Hulls Unlock"
+	invisible
+	landing
+	to offer
+		has "nefertem heavy hulls ready"
+	on offer
+		event "nefertem heavy hulls"
+		fail
+
+mission "Nefertem Flagship Outfits Unlock"
+	invisible
+	landing
+	to offer
+		has "nefertem flagship ready"
+	on offer
+		event "nefertem flagship outfits"
+		fail
+
+outfit "Wadjet Plasma Bolt Turret"
+	category "Turrets"
+	series "Turrets"
+	index 01155
+	licenses
+		"Nefertem Lamp"
+	cost 400000
+	thumbnail "outfit/veilwing plasma turret"
+	"mass" 11
+	"outfit space" -23
+	"weapon capacity" -23
+	"turret mounts" -1
+	weapon
+		sprite "projectile/veilwing plasma bolt"
+			"frame rate" 14
+			"random start frame"
+		"hardpoint sprite" "hardpoint/veilwing plasma turret"
+		"hardpoint offset" 15.
+		sound "mod blaster"
+		"fire effect" "veilwing plasma flare"
+		"hit effect" "veilwing plasma impact"
+		"inaccuracy" 5
+		"turret turn" 4
+		"velocity" 19.5
+		"lifetime" 93
+		"reload" 13.33
+		"firing energy" 6
+		"firing heat" 8
+		"shield damage" 126.36
+		"hull damage" 252.72
+		"hit force" 40
+	description "A rapid-fire plasma bolt thrower on a rotating mount. It needs no ammunition: each shot flings a bolt of superheated cyan plasma that hits far harder than a blaster bolt, at a fire rate a little slower than a blaster turret."
+	description "The design started as a mining laser that kept overheating. Somebody in a cell, nobody agrees who, stopped trying to cool the bolt and started throwing it instead. The cooling stack inside is Heliarch pattern, lifted from a Coalition wreck that never reached a breaker's yard."
+
+outfit "Sting Plasma Gun"
+	category "Guns"
+	series "Guns"
+	index 01156
+	cost 260000
+	thumbnail "outfit/veilwing plasma gun"
+	"mass" 14
+	"outfit space" -20
+	"weapon capacity" -20
+	"gun ports" -1
+	weapon
+		sprite "projectile/veilwing plasma bolt"
+			"frame rate" 14
+			"random start frame"
+		sound "mod blaster"
+		"fire effect" "veilwing plasma flare"
+		"hit effect" "veilwing plasma impact"
+		"inaccuracy" 5
+		"velocity" 22
+		"lifetime" 85
+		"reload" 13.33
+		"firing energy" 5
+		"firing heat" 7
+		"shield damage" 126.36
+		"hull damage" 252.72
+		"hit force" 40
+	description "A fixed forward-firing version of the Wadjet plasma bolt turret. It needs no ammunition: each shot flings a bolt of superheated cyan plasma, faster and more accurate than the turret's, but it can only hit what the ship is pointed at."
+	description "Cells fit these to Serqet frames because a gunsmith with scrap and a week can build one. The capacitors are Hai commercial stock, bought by the thousand through a Syndicate shell, because nobody audits capacitors. They were never meant to last, which is why so many of them still do."
+
+outfit "Khopesh Heavy Plasma Cannon"
+	category "Secondary Weapons"
+	series "Secondary Weapons"
+	index 01112
+	licenses
+		"Nefertem Amun-Ra"
+	cost 520000
+	thumbnail "outfit/veilwing heavy plasma gun"
+	"mass" 28
+	"outfit space" -38
+	"weapon capacity" -38
+	"gun ports" -1
+	weapon
+		sprite "projectile/khopesh slug"
+			"frame rate" 14
+			"random start frame"
+		sound "khopesh blaster"
+		"fire effect" "khopesh muzzle"
+		"hit effect" "khopesh impact"
+		"inaccuracy" 0.5
+		"velocity" 21
+		"lifetime" 90
+		"reload" 26.66
+		"firing energy" 14
+		"firing heat" 18
+		"shield damage" 909.78
+		"hull damage" 1819.5
+		"hit force" 900
+		icon "icon/khopesh"
+	description "A larger plasma gun that fires slower, much heavier cyan bolts. It out-damages the standard plasma gun but takes more space and drains more energy per shot."
+	description "Sobek's favorite. He says it sounds like a door closing, and that nobody in a hold ever hears a door close and feels better. The barrel liners are Korath scrap, cut from hulls the Exiles abandoned and nobody else bothered to salvage."
+
+outfit "Duat Shroud Plating"
+	category "Systems"
+	series "Hull"
+	index 01158
+	licenses
+		"Nefertem Lamp"
+	cost 250000
+	thumbnail "outfit/duat shroud plating"
+	"mass" 10
+	"outfit space" -18
+	"hull" 1000
+	"radar jamming" 8
+	"infrared jamming" 8
+	description "Layered, sensor-absorbing plating bolted over the hull. It adds a lot of armor for very little weight, so it barely changes how the ship handles. Its coating also soaks up radar and heat signatures, which sends guided missiles wide. Fitting several makes a ship very hard for missiles to lock onto."
+	description "The first batch was a soot and resin paste that ate radar, painted over salvage by a welder who wanted to stay out of sight. Today the formula is split across three suppliers, none of whom can rebuild it alone, and one of them believes it is making paint for yacht hulls."
+
+effect "veilwing plasma flare"
+	sprite "effect/veilwing plasma flare"
+		"no repeat"
+		"frame rate" 40
+	"lifetime" 5
+
+effect "veilwing plasma impact"
+	sprite "effect/veilwing plasma motes"
+		"no repeat"
+		"frame rate" 22
+	"lifetime" 28
+	"random angle" 360
+	"velocity scale" 0.1
+
+effect "khopesh muzzle"
+	sprite "effect/khopesh muzzle"
+		"no repeat"
+		"frame rate" 40
+	"lifetime" 8
+
+effect "khopesh impact"
+	sprite "effect/khopesh impact"
+		"no repeat"
+		"frame rate" 24
+	"lifetime" 30
+	"random angle" 360
+	"velocity scale" 0.05
+	sound "explosion small"
+
+outfit "Scarab Missile"
+	category "Ammunition"
+	series "Ammunition"
+	index 01022
+	cost 500
+	thumbnail "outfit/scarab missile"
+	"mass" .2
+	"scarab capacity" -1
+	description "A Scarab Missile serves as ammunition for the Scarab Launcher. Each launcher has its own capacity; you cannot install missiles if you have not first purchased a launcher or storage to store them in."
+
+outfit "Scarab Launcher"
+	category "Secondary Weapons"
+	series "Secondary Weapons"
+	index 01051
+	cost 40000
+	thumbnail "outfit/scarab launcher"
+	"mass" 8
+	"outfit space" -14
+	"weapon capacity" -14
+	"gun ports" -1
+	"scarab capacity" 30
+	weapon
+		sprite "projectile/scarab missile"
+			"no repeat"
+			"frame rate" .25
+		sound "meteor"
+		ammo "Scarab Missile"
+		icon "icon/scarab"
+		"fire effect" "meteor fire"
+		"die effect" "missile death"
+		"hit effect" "missile hit"
+		"stream"
+		"inaccuracy" 5
+		"velocity" 11
+		"lifetime" 350
+		"reload" 60
+		"firing energy" 1
+		"firing heat" 20
+		"acceleration" 1
+		"drag" .1
+		"turn" 1.8
+		"homing"
+			"blindspot"
+		"infrared tracking" .65
+		"shield damage" 500
+		"hull damage" 310
+		"hit force" 330
+		"missile strength" 6
+	description "A scarab launcher tuned to ripple-fire. Each launcher reloads at a steady clip, so a bank of them takes turns and sends missiles off one after another about every quarter of a second, instead of in one bunch."
+	description "The launcher began life as a Navy asteroid clearing rig, sold off at a surplus auction through a buyer that vanished the next day. The Navy later bought back eleven of them and never worked out why. The ripple fire was a jammed feed that turned out better than the design it replaced, and nobody has ever been allowed to fix it. The warheads are gold because the armorers say it is for the dust, and everyone else knows it is for the scarab."
+
+outfit "Sunspear Coilgun"
+	category "Secondary Weapons"
+	series "Secondary Weapons"
+	index 01120
+	licenses
+		"Nefertem Cell"
+	cost 900000
+	thumbnail "outfit/railgun"
+	"mass" 24
+	"outfit space" -40
+	"weapon capacity" -40
+	"gun ports" -1
+	weapon
+		sprite "projectile/veilwing rail slug"
+		icon "icon/rail gun"
+		sound "ion impact"
+		"fire effect" "rail sparks"
+		"live effect" "veilwing rail spark" 225
+		"live effect" "veilwing rail mote" 75
+		"hit effect" "veilwing rail impact"
+		"submunition" "veilwing rail breach"
+			"spawn on" "collision"
+		"inaccuracy" 0.2
+		"velocity" 80
+		"lifetime" 150
+		"acceleration" 8
+		"drag" .1
+		"turn" .6
+		"homing"
+			"leading"
+		"optical tracking" 1
+		"radar tracking" 1
+		"reload" 100
+		"firing energy" 120
+		"firing heat" 60
+		"firing force" 1500
+		"shield damage" 3000
+		"hull damage" 2400
+		"hit force" 2400
+		"piercing" 0.25
+	description "A heavy spinal coilgun. A magnetic accelerator drives a slug to extreme velocity down a long barrel, so the shot is fast, accurate, gently steers toward your target and hits like a truck at long range, trailing a violet wake. Each strike can tear on through the target and burst out of the far side in a purple blast. It fires slowly and the recoil is considerable."
+	description "Only a handful were ever built. The coils were bought from three shipyards through three shell companies, so no seller ever knew what the others were selling. One of the three was a Syndicate yard. Its auditors flagged the purchase, and shortly afterward the auditors retired, quite comfortably."
+
+outfit "veilwing rail breach"
+	weapon
+		sprite "projectile/veilwing rail slug"
+		"live effect" "veilwing rail spark" 12
+		"live effect" "veilwing rail mote" 6
+		"no ship collisions"
+		"fused"
+		"velocity" 70
+		"lifetime" 1
+		"random lifetime" 11
+		"die effect" "veilwing rail breach"
+		"hit effect" "veilwing rail breach"
+		"blast radius" 150
+		"shield damage" 1400
+		"hull damage" 1100
+		"hit force" 1200
+
+effect "veilwing rail spark"
+	sprite "effect/veilwing rail spark"
+		"no repeat"
+		"frame rate" 13
+	"lifetime" 36
+	"random angle" 360
+	"random velocity" 1.8
+	"velocity scale" 0
+
+effect "veilwing rail mote"
+	sprite "effect/veilwing rail mote"
+		"no repeat"
+		"frame rate" 10
+	"lifetime" 60
+	"random angle" 360
+	"random velocity" 0.9
+	"velocity scale" 0
+
+effect "veilwing rail wake"
+	sprite "effect/veilwing rail wake"
+		"no repeat"
+		"frame rate" 24
+	"lifetime" 30
+	"velocity scale" 0
+
+effect "veilwing rail trail"
+	sprite "effect/veilwing rail trail"
+		"no repeat"
+		"frame rate" 15
+	"lifetime" 48
+	"random angle" 360
+	"random spin" 4
+	"random velocity" 0.7
+	"velocity scale" 0
+
+effect "veilwing rail impact"
+	sprite "effect/veilwing rail impact"
+		"no repeat"
+		"frame rate" 24
+	"lifetime" 14
+	"random angle" 360
+	"velocity scale" 0.1
+
+effect "veilwing rail breach"
+	sprite "effect/veilwing rail breach"
+		"no repeat"
+		"frame rate" 20
+	"lifetime" 18
+	"random angle" 360
+	"velocity scale" 0.1
+
+outfit "Stiletto Torpedo"
+	plural "Stiletto Torpedoes"
+	series "Ammunition"
+	index 01052
+	licenses
+		"Nefertem Cell"
+	category "Ammunition"
+	cost 1800
+	thumbnail "outfit/veilwing torpedo"
+	"mass" .4
+	"stiletto torpedo capacity" -1
+	description "Long, slender cylindrical torpedoes tipped with a blue guidance beacon. They are ammunition for the Stiletto Torpedo Launcher. Each launcher can hold 30 of them."
+	description "The warheads are stolen Republic Navy stock, still stamped with their original lot numbers. The beacons are a Nefertem refit and burn blue so a crew can watch them go. Bastet insists on it. She says people should see what is being done in their name."
+
+outfit "Stiletto Torpedo Launcher"
+	category "Secondary Weapons"
+	series "Secondary Weapons"
+	index 01111
+	licenses
+		"Nefertem Cell"
+	cost 100000
+	thumbnail "outfit/veilwing torpedo launcher"
+	"mass" 18
+	"outfit space" -30
+	"weapon capacity" -30
+	"gun ports" -1
+	"stiletto torpedo capacity" 30
+	weapon
+		sprite "projectile/veilwing torpedo"
+			"frame rate" 12
+			"random start frame"
+		sound "torpedo"
+		ammo "Stiletto Torpedo"
+		icon "icon/veilwing torpedo"
+		"fire effect" "veilwing torpedo fire"
+		"hit effect" "torpedo hit"
+		"die effect" "tiny explosion"
+		"inaccuracy" 1
+		"velocity" 0
+		"velocity override" 8
+		"lifetime" 600
+		"reload" 150
+		"firing energy" 2
+		"firing heat" 45
+		"acceleration" .4
+		"drag" .02
+		"turn" 4.5
+		"homing"
+			"throttle control"
+			"leading"
+		"optical tracking" 1
+		"infrared tracking" .8
+		"radar tracking" .8
+		"shield damage" 1025
+		"hull damage" 1025
+		"hit force" 450
+		"missile strength" 30
+	description "A stolen Navy torpedo launcher firing slender blue-tipped torpedoes. They fly roughly three times faster than standard torpedoes and track far more tightly."
+	description "	Ammunition for this weapon can be restocked at any outfitter."
+	description "Stiletto was a Republic Navy prototype, meant to give frigates a standoff kill from outside the guns of anything they might meet. Two racks and the test crew vanished from a proving ground on the same night, and the program was written off as a training accident. Neither side of the Free Worlds war has yet learned where they went."
+
+effect "veilwing torpedo fire"
+	sprite "effect/veilwing torpedo fire"
+		"no repeat"
+		"frame rate" 10
+	"lifetime" 15
+
+effect "ankh arc"
+	sprite "effect/ankh arc"
+		"no repeat"
+		"frame rate" 24
+	"lifetime" 30
+	"random angle" 360
+	"velocity scale" 0.05
+	sound "ion impact"
+
+outfit "Ankh Missile"
+	series "Ammunition"
+	index 01053
+	category "Ammunition"
+	cost 700
+	thumbnail "outfit/ankh missile"
+	"mass" .3
+	"ankh capacity" -1
+	description "Teal-banded guided missiles that strip a ship's shields and cripple its drives, then stop hurting it once it is dead in space. They are ammunition for the Ankh Missile Launcher. Each launcher can hold 20 of them."
+	description "Nefertem crews call them the gentle ones. A cell that wants a hold opened needs the hull in one piece and the crew in a mood to talk, and these were built for exactly that. The warheads are Navy practice rounds with the safeties filed off in the other direction."
+
+outfit "Ankh Missile Launcher"
+	category "Secondary Weapons"
+	series "Secondary Weapons"
+	index 01113
+	cost 45000
+	thumbnail "outfit/ankh launcher"
+	"mass" 9
+	"outfit space" -13
+	"weapon capacity" -13
+	"gun ports" -1
+	"ankh capacity" 20
+	weapon
+		sprite "projectile/ankh missile"
+			"no repeat"
+			"frame rate" .25
+		sound "meteor"
+		ammo "Ankh Missile"
+		icon "icon/ankh"
+		"fire effect" "meteor fire"
+		"die effect" "ankh arc"
+		"hit effect" "ankh arc"
+		"inaccuracy" 2
+		"velocity" 14
+		"lifetime" 360
+		"reload" 90
+		"firing energy" 1
+		"firing heat" 15
+		"acceleration" 1.3
+		"drag" .1
+		"turn" 5.5
+		"homing"
+			"leading"
+			"throttle control"
+		"radar tracking" .9
+		"infrared tracking" .8
+		"optical tracking" .7
+		"shield damage" 100
+		"relative shield damage" 0.6
+		"hull damage" 0
+		"relative hull damage" 0.22
+		"disabled damage" 0
+		"relative disabled damage" 0
+		"hit force" 260
+		"missile strength" 6
+	description "A launcher for guided missiles built to disable rather than destroy. Each warhead takes a fixed share of the target's shields and then of its hull, so a few hits knock out anything from a fighter to a heavy warship. A ship that has already been knocked out of the fight takes no more hull damage from them."
+	description "	Ammunition for this weapon can be restocked at any outfitter."
+	description "Bastet had the first rack bolted to a shuttle and used it to take a pirate tug without losing a single hostage. She has asked that nobody call it humane. She says humane is what you call a thing you are proud of, and she is not."
+
+outfitter "Veilwing Armoury"
+	"Sting Plasma Gun"
+	"Scarab Launcher"
+	"Scarab Missile"
+	"Ankh Missile Launcher"
+	"Ankh Missile"
+
+outfitter "Veilwing Lamp Outfitter"
+	"Nefertem Lamp License"
+	"Scarab Missile Rack"
+	"Ankh Missile Rack"
+	"Wadjet Plasma Bolt Turret"
+	"Duat Shroud Plating"
+
+outfitter "Veilwing Cell Outfitter"
+	"Stiletto Torpedo Rack"
+	"Sunspear Coilgun"
+	"Stiletto Torpedo Launcher"
+	"Stiletto Torpedo"
+
+outfitter "Veilwing Amun-Ra Outfitter"
+	"Khopesh Heavy Plasma Cannon"

@@ -1,0 +1,61 @@
+ship "Khepri"
+	sprite "ship/khepri"
+	thumbnail "thumbnail/khepri"
+	"administrative cost" 1
+	attributes
+		category "Light Freighter"
+		licenses
+			"Nefertem Lamp"
+		"cost" 2600000
+		"shields" 4500
+		"hull" 3200
+		"required crew" 2
+		"bunks" 6
+		"mass" 240
+		"drag" 7
+		"heat dissipation" .6
+		"fuel capacity" 700
+		"cargo space" 130
+		"outfit space" 340
+		"weapon capacity" 70
+		"engine capacity" 90
+		"inscrutable" 1
+		"thrust" 8
+		"turn" 250
+		"hull repair rate" 0.6
+		"hull energy" 0.1
+		"hull heat" 0.05
+		weapon
+			"blast radius" 40
+			"shield damage" 400
+			"hull damage" 200
+			"hit force" 600
+	outfits
+		"Wadjet Plasma Bolt Turret" 1
+		"Duat Shroud Plating"
+		
+		"RT-I Radiothermal"
+		"LP072a Battery Pack"
+		"D23-QP Shield Generator"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Hyperdrive"
+		"Cargo Scanner"
+		"Outfit Scanner"
+		
+	engine -24 136 1
+	engine -8 136 1
+	engine 8 136 1
+	engine 24 136 1
+	turret 0 -18.5
+	turret -18 95 "Wadjet Plasma Bolt Turret"
+	turret 18 95
+	leak "leak" 60 50
+	leak "flame" 50 80
+	explode "tiny explosion" 10
+	explode "small explosion" 25
+	explode "medium explosion" 20
+	"final explode" "final explosion small"
+	description "The order sends Khepris where a cargo has to arrive and the road is closed, or where nobody should see it arrive at all. The yard fits one plasma turret at the aft port mount and leaves the other two mounts bare for whatever the buyer can afford to bolt on, but the plan is never to fight. The plan is to be gone before anyone finishes reading the scanner."
+	description "	Built on a stripped Syndicate Freighter frame. The cargo stack is cut down to a hundred and thirty tons adding more bunk room to the fuselage for relief and rescue. Remaining hull carry four engines and a shield generator that this class has no business carrying."

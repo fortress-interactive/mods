@@ -1,0 +1,117 @@
+ship "Freighter" "Reed Bed Freighter"
+	outfits
+		"nGVF-DD Fuel Cell"
+		"LP072a Battery Pack"
+		"D14-RN Shield Generator"
+		"X2700 Ion Thruster"
+		"X2200 Ion Steering"
+		"X1100 Ion Reverse Thruster"
+		"Scram Drive"
+
+ship "Hauler" "Reed Bed Hauler"
+	outfits
+		"S3 Thermionic"
+		"LP072a Battery Pack"
+		"D23-QP Shield Generator"
+		"Small Radar Jammer"
+		"Greyhound Plasma Thruster"
+		"Impala Plasma Steering"
+		"Capybara Reverse Thruster"
+		"Hyperdrive"
+
+fleet "Nefertem Relief"
+	government "Nefertem"
+	names "nefertem names"
+	cargo 0
+	personality
+		heroic
+	variant 1
+		"Serqet" 3
+		"Neshmet" 2
+
+fleet "Concord Raiders"
+	government "Pirate"
+	names "pirate"
+	cargo 0
+	personality
+		heroic
+	variant 3
+		"Quicksilver" 2
+	variant 3
+		"Quicksilver (Proton)" 2
+	variant 2
+		"Hawk (Bomber)"
+		"Quicksilver"
+	variant 2
+		"Hawk (Speedy)" 2
+	variant 1
+		"Headhunter (Strike)"
+		"Quicksilver"
+
+fleet "Concord Warband"
+	government "Pirate"
+	names "pirate"
+	cargo 0
+	personality
+		heroic
+	variant 1
+		"Argosy (Blaster)"
+		"Quicksilver" 2
+	variant 1
+		"Modified Argosy (Blaster)"
+		"Hawk (Bomber)"
+		"Quicksilver (Proton)"
+	variant 1
+		"Argosy (Laser)"
+		"Headhunter (Strike)"
+		"Quicksilver"
+
+fleet "Concord Command"
+	government "Pirate"
+	names "pirate"
+	cargo 0
+	personality
+		heroic
+	variant 1
+		"Modified Argosy (Heavy)"
+		"Quicksilver (Proton)"
+	variant 1
+		"Modified Argosy (Heavy)"
+		"Hawk (Bomber)"
+
+event "nefertem convoy quiet"
+	system Mora
+		remove fleet "Small Southern Merchants"
+		remove fleet "Large Southern Merchants"
+		remove fleet "Small Southern Pirates"
+		remove fleet "Large Southern Pirates"
+		remove fleet "Small Republic"
+		remove fleet "Large Republic"
+		remove fleet "Navy Surveillance"
+		remove fleet "Human Miners"
+		remove fleet "Derelict Northern"
+		remove fleet "Nefertem Flight"
+		remove fleet "Nefertem Pair"
+		remove fleet "Nefertem Patrol"
+		add fleet "Concord Raiders" 1800
+		add fleet "Nefertem Relief" 1500
+
+event "nefertem convoy clear"
+	system Mora
+		remove fleet "Concord Raiders"
+
+event "nefertem convoy restore"
+	system Mora
+		remove fleet "Concord Raiders"
+		remove fleet "Nefertem Relief"
+		add fleet "Small Southern Merchants" 2800
+		add fleet "Large Southern Merchants" 5000
+		add fleet "Small Southern Pirates" 3000
+		add fleet "Large Southern Pirates" 4000
+		add fleet "Small Republic" 1000
+		add fleet "Large Republic" 2000
+		add fleet "Derelict Northern" 30000
+		add fleet "Navy Surveillance" 1600
+		add fleet "Nefertem Flight" 12000
+		add fleet "Nefertem Pair" 7000
+		add fleet "Nefertem Patrol" 24000

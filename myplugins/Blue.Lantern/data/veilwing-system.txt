@@ -1,0 +1,75 @@
+system "Cobalt Reach"
+	pos -750.99 -56.25
+	government Nefertem
+	attributes "bright star"
+	belt 1700
+	haze _menu/haze-cobalt
+	link Terminus
+	hazard "Cobalt Nebula Static" 2500
+	fleet "Nefertem Home Guard" 4500
+	fleet "Nefertem Flight" 2500
+	fleet "Nefertem Patrol" 3500
+	fleet "Nefertem Agent" 30000
+	fleet "Nefertem Courier" 36000
+	fleet "Small Core Merchants" 1500
+	fleet "Large Core Merchants" 12000
+	fleet "Cobalt Explorers" 3500
+	asteroids "small rock" 3 1.1
+	asteroids "medium rock" 1 0.9
+	asteroids "small metal" 3 1.2
+	asteroids "medium metal" 1 1.0
+	trade Clothing 323
+	trade Electronics 877
+	trade Equipment 661
+	trade Food 440
+	trade "Heavy Metals" 868
+	trade Industrial 842
+	trade "Luxury Goods" 963
+	trade Medical 865
+	trade Metal 421
+	trade Plastic 402
+	object
+		sprite star/b5
+	object Varrow
+		sprite planet/desert13
+		distance 2340
+		period 6300
+		object Akhetaten
+			sprite planet/station-asteroid-a2
+				scale 0.6
+			distance 990
+			period 780
+
+system Terminus
+	add link "Cobalt Reach"
+
+planet Varrow
+	attributes uninhabited
+	landscape land/desert3
+	description `Varrow is a dry, wind-scoured world with no settlements, no atmosphere worth breathing, and little to draw prospectors. Old survey beacons still ring the planet, but nothing answers their pings. The only light on the surface after dark is the cold glow of the station circling overhead.`
+
+planet Akhetaten
+	attributes station asteroid
+	government Nefertem
+	landscape "land/home of light"
+	description `A long-abandoned mining asteroid, hollowed out and rebuilt into a quiet port that orbits Varrow, a barren desert world, under the hard light of a blue star. Wisps of dark nebula drift through the system, and the station's shutters stay closed for much of the day against the glare.`
+	description `	Nobody can say who owns the station. The docking fees are paid in cash, the receipts are small squares of blue glass, and the harbor master has never been seen to leave his booth. Even so, the lights stay on and the air is clean.`
+	description `	A small yard on the lower deck refits hulls of uncertain origin. The paperwork is thin, and the staff would rather you didn't ask where the parts come from.`
+	spaceport `The docking bays are cut straight into the rock and lit in cold blue. It is quieter here than in any port you've known. Nobody shouts, nobody haggles, and nobody tries to sell you anything. In the central concourse a handful of pilots and mechanics sit at low tables and speak softly, and when a stranger walks past they stop. A single blue lamp burns in a window above the main stair.`
+	shipyard "Veilwing Shipyard"
+	outfitter "Veilwing Armoury"
+	outfitter "Common Outfits"
+	outfitter "Deep Sky Advanced"
+	outfitter "Central Outfits Expansion"
+	security 0.2
+	bribe 0.02
+
+hazard "Cobalt Nebula Static"
+	"duration" 300 900
+	"strength" 0.3 1
+	"system-wide"
+	"environmental effect" "ion hazard" 8
+	weapon
+		"ion damage" 0.1
+		"scrambling damage" 0.1
+		"shield damage" 1

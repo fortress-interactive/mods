@@ -1,0 +1,561 @@
+color "nefertem job: selected" .55 .75 1. 0.
+color "nefertem job: unselected" .3 .5 .85 0.
+color "nefertem job: unavailable" .2 .3 .5 0.
+
+mission "Nefertem Passage"
+	name "Nefertem passage to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Nefertem handler needs <bunks> people moved to <destination> quietly, before somebody with paper comes looking for them. They don't have papers of their own. Payment is <payment>."
+	passengers 3 8 .4
+	to offer
+		"nefertem: lantern" > 0
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 2 6
+	on visit
+		dialog `You aren't aboard with all of the passengers yet. They're counting on you. Go back for the ones you left.`
+	on complete
+		payment 3200 1400
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `The passengers come down the ramp in a tight group, holding each other's sleeves. A woman with a Nefertem lamp pinned inside her coat takes a head count, nods once, and presses the fare into your hand. <payment>. "Keep your lamp lit, Captain."`
+
+mission "Nefertem Passage Heavy"
+	name "Nefertem convoy passage to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A whole cell is moving house. Carry <bunks> of its people to <destination>, and don't ask which debts they left behind. Payment is <payment>."
+	passengers 10 24 .4
+	to offer
+		"nefertem: lantern" > 0
+		"combat rating" >= "nefertem: rating tier 1"
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 3 7
+	on visit
+		dialog `Some of your passengers are missing from this ship. Go back for them before you leave.`
+	on complete
+		payment 7000 2600
+		"reputation: Nefertem" += 2
+		"nefertem: jobs done" += 1
+		dialog `They file off in rows, the way people do when they've been counted too many times. A cell leader with a blue lamp on her collar thumbs the fare to you and says, "That's the last of them. Thank you." <payment>.`
+
+mission "Nefertem Courier"
+	name "Nefertem courier to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "Carry <cargo> to <destination>. The crates are sealed and tagged with a pair of blue lamps. Do not open them, and do not let them get scanned if you can help it. Payment is <payment>."
+	cargo "sealed ledger crates" 2 3 .1
+	to offer
+		"nefertem: lantern" > 0
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 2 6
+	on visit
+		dialog `You've arrived, but the crates aren't aboard. Go back and collect them.`
+	on complete
+		payment 2400 1100
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `A quiet clerk checks the seals with a thumbnail, signs for the crates, and slides an envelope under your hand. <payment>. "Ledgers travel better than people," he says. "Mostly."`
+
+mission "Nefertem Medical Run"
+	name "Nefertem medical run to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "Move <cargo> to <destination>. Salvaged medical stock for a cell that treats freed workers off the books. They need it soon. Payment is <payment>."
+	cargo "medical supplies" 4 4 .2
+	to offer
+		"nefertem: lantern" > 0
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 2 6
+	on visit
+		dialog `Your hold isn't carrying the medical stock. Go back for the rest.`
+	on complete
+		payment 3600 1400
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `A volunteer in a stained blue apron signs for the stock before you've finished unloading it. "Better than the Navy's own," she says, then catches herself. <payment>. "Thank you, Captain."`
+
+mission "Nefertem Emergency Medical Run"
+	name "Emergency medical run to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	deadline
+	description "Rush <cargo> to <destination> by <date>. A cell is out of antibiotics and plasma, and freed workers are dying on cots until it lands. Late is the same as never. Payment is <payment>."
+	cargo "emergency medical supplies" 3 3 .2
+	to offer
+		"nefertem: lantern" > 0
+		random < 70
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 3 7
+	on visit
+		dialog `Your hold isn't carrying the emergency stock. Go back for the rest.`
+	on complete
+		payment 5400 2200
+		"reputation: Nefertem" += 2
+		"nefertem: jobs done" += 1
+		dialog `Two volunteers meet you at the ramp with a cart and no questions. One of them is already crying before the crates are open. <payment>. "You made it in time," she says. "Some of them won't forget that."`
+	on fail
+		"reputation: Nefertem" -= 1
+		dialog `The stock came too late. A cell leader's message is short: "We buried four. Next time, fly faster."`
+
+mission "Nefertem Bounty Small"
+	name "Concord raider near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A lone Concord raider is working the lanes near <system>, picking off freighters that carry no escort. Destroy her and land on <destination> to collect the bounty. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 1 5
+	npc kill
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant 4
+				"Quicksilver"
+			variant 3
+				"Quicksilver (Proton)"
+			variant 3
+				"Hawk (Bomber)"
+			variant 2
+				"Headhunter (Strike)"
+	on complete
+		payment 18000
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `The handler counts the transponder record against her list and nods. "One less hand on one less rail." <payment> goes onto your account.`
+
+mission "Nefertem Bounty Medium"
+	name "Concord hold ship near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Concord hold ship is running a convoy lane near <system>. She is an Argosy, slow and heavily armed. Destroy her, then land on <destination> to collect the bounty. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+		"combat rating" >= "nefertem: rating tier 1"
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 1 6
+	npc kill
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant 3
+				"Argosy (Blaster)"
+			variant 3
+				"Argosy (Laser)"
+			variant 2
+				"Modified Argosy (Blaster)"
+	on complete
+		payment 40000
+		"reputation: Nefertem" += 2
+		"nefertem: jobs done" += 1
+		dialog `The handler reads the kill log twice. "That was a hold ship. There were people in her hold once. Thank you." <payment>.`
+
+mission "Nefertem Bounty Large"
+	name "Concord heavy hold ship near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Concord heavy hold ship and one escort have been seen near <system>. She carries the worst of what the Concord moves. Destroy both, then land on <destination> to collect the bounty. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+		"combat rating" >= "nefertem: rating tier 3"
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 3 8
+	npc kill
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant 1
+				"Modified Argosy (Heavy)"
+				"Quicksilver (Proton)"
+			variant 1
+				"Modified Argosy (Heavy)"
+				"Hawk (Bomber)"
+	on complete
+		payment 75000
+		"reputation: Nefertem" += 3
+		"nefertem: jobs done" += 1
+		dialog `The handler doesn't say anything at first. She sits and looks at the kill log. "That ship took people for years," she says at last. <payment>. "Rest, Captain. You've earned it."`
+
+mission "Nefertem Eyes Small"
+	name "Scan a Concord broker near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Concord broker's ship is moving contract goods near <system>. Get close enough to scan her cargo, then land on <destination>. Do not destroy her. We need to know where she delivers. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 1 5
+	npc "scan cargo"
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant
+				"Argosy (Laser)"
+	on complete
+		payment 34000
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `The Nefertem's archivist runs your scan log through a reader, then smiles for the first time in the conversation. "Three buyers. Two of them we didn't know. This is a good day." <payment>.`
+
+mission "Nefertem Eyes Large"
+	name "Scan a Concord hold ship near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Concord hold ship is carrying what the Republic calls cargo. Scan her outfits and cargo near <system> and land on <destination>. Do not sink her. A cell is watching the same lane and wants the ship intact. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+		"combat rating" >= "nefertem: rating tier 2"
+	source
+		government "Republic" "Syndicate" "Free Worlds" "Independent" "Deep"
+	destination
+		distance 3 8
+	npc "scan cargo" "scan outfits"
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant
+				"Modified Argosy (Heavy)"
+				"Quicksilver (Proton)"
+	on complete
+		payment 72000
+		"reputation: Nefertem" += 2
+		"nefertem: jobs done" += 1
+		dialog `Seshat's archive takes the scans without a word. A runner comes back an hour later with a card and a stamp. "Nobody carries that much without a buyer waiting. We know the buyer now." <payment>.`
+
+mission "Nefertem Passage (Akhetaten)"
+	name "Nefertem passage to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Nefertem handler needs <bunks> people moved to <destination> quietly, before somebody with paper comes looking for them. They don't have papers of their own. Payment is <payment>."
+	passengers 3 8 .4
+	to offer
+		"nefertem: lantern" > 0
+	source
+		planet "Akhetaten"
+	destination
+		distance 2 6
+	on visit
+		dialog `You aren't aboard with all of the passengers yet. They're counting on you. Go back for the ones you left.`
+	on complete
+		payment 3200 1400
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `The passengers come down the ramp in a tight group, holding each other's sleeves. A woman with a Nefertem lamp pinned inside her coat takes a head count, nods once, and presses the fare into your hand. <payment>. "Keep your lamp lit, Captain."`
+
+mission "Nefertem Passage Heavy (Akhetaten)"
+	name "Nefertem convoy passage to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A whole cell is moving house. Carry <bunks> of its people to <destination>, and don't ask which debts they left behind. Payment is <payment>."
+	passengers 10 24 .4
+	to offer
+		"nefertem: lantern" > 0
+		"combat rating" >= "nefertem: rating tier 1"
+	source
+		planet "Akhetaten"
+	destination
+		distance 3 7
+	on visit
+		dialog `Some of your passengers are missing from this ship. Go back for them before you leave.`
+	on complete
+		payment 7000 2600
+		"reputation: Nefertem" += 2
+		"nefertem: jobs done" += 1
+		dialog `They file off in rows, the way people do when they've been counted too many times. A cell leader with a blue lamp on her collar thumbs the fare to you and says, "That's the last of them. Thank you." <payment>.`
+
+mission "Nefertem Courier (Akhetaten)"
+	name "Nefertem courier to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "Carry <cargo> to <destination>. The crates are sealed and tagged with a pair of blue lamps. Do not open them, and do not let them get scanned if you can help it. Payment is <payment>."
+	cargo "sealed ledger crates" 2 3 .1
+	to offer
+		"nefertem: lantern" > 0
+	source
+		planet "Akhetaten"
+	destination
+		distance 2 6
+	on visit
+		dialog `You've arrived, but the crates aren't aboard. Go back and collect them.`
+	on complete
+		payment 2400 1100
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `A quiet clerk checks the seals with a thumbnail, signs for the crates, and slides an envelope under your hand. <payment>. "Ledgers travel better than people," he says. "Mostly."`
+
+mission "Nefertem Medical Run (Akhetaten)"
+	name "Nefertem medical run to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "Move <cargo> to <destination>. Salvaged medical stock for a cell that treats freed workers off the books. They need it soon. Payment is <payment>."
+	cargo "medical supplies" 4 4 .2
+	to offer
+		"nefertem: lantern" > 0
+	source
+		planet "Akhetaten"
+	destination
+		distance 2 6
+	on visit
+		dialog `Your hold isn't carrying the medical stock. Go back for the rest.`
+	on complete
+		payment 3600 1400
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `A volunteer in a stained blue apron signs for the stock before you've finished unloading it. "Better than the Navy's own," she says, then catches herself. <payment>. "Thank you, Captain."`
+
+mission "Nefertem Emergency Medical Run (Akhetaten)"
+	name "Emergency medical run to <planet>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	deadline
+	description "Rush <cargo> to <destination> by <date>. A cell is out of antibiotics and plasma, and freed workers are dying on cots until it lands. Late is the same as never. Payment is <payment>."
+	cargo "emergency medical supplies" 3 3 .2
+	to offer
+		"nefertem: lantern" > 0
+		random < 70
+	source
+		planet "Akhetaten"
+	destination
+		distance 3 7
+	on visit
+		dialog `Your hold isn't carrying the emergency stock. Go back for the rest.`
+	on complete
+		payment 5400 2200
+		"reputation: Nefertem" += 2
+		"nefertem: jobs done" += 1
+		dialog `Two volunteers meet you at the ramp with a cart and no questions. One of them is already crying before the crates are open. <payment>. "You made it in time," she says. "Some of them won't forget that."`
+	on fail
+		"reputation: Nefertem" -= 1
+		dialog `The stock came too late. A cell leader's message is short: "We buried four. Next time, fly faster."`
+
+mission "Nefertem Bounty Small (Akhetaten)"
+	name "Concord raider near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A lone Concord raider is working the lanes near <system>, picking off freighters that carry no escort. Destroy her and land on <destination> to collect the bounty. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+	source
+		planet "Akhetaten"
+	destination
+		distance 1 5
+	npc kill
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant 4
+				"Quicksilver"
+			variant 3
+				"Quicksilver (Proton)"
+			variant 3
+				"Hawk (Bomber)"
+			variant 2
+				"Headhunter (Strike)"
+	on complete
+		payment 18000
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `The handler counts the transponder record against her list and nods. "One less hand on one less rail." <payment> goes onto your account.`
+
+mission "Nefertem Bounty Medium (Akhetaten)"
+	name "Concord hold ship near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Concord hold ship is running a convoy lane near <system>. She is an Argosy, slow and heavily armed. Destroy her, then land on <destination> to collect the bounty. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+		"combat rating" >= "nefertem: rating tier 1"
+	source
+		planet "Akhetaten"
+	destination
+		distance 1 6
+	npc kill
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant 3
+				"Argosy (Blaster)"
+			variant 3
+				"Argosy (Laser)"
+			variant 2
+				"Modified Argosy (Blaster)"
+	on complete
+		payment 40000
+		"reputation: Nefertem" += 2
+		"nefertem: jobs done" += 1
+		dialog `The handler reads the kill log twice. "That was a hold ship. There were people in her hold once. Thank you." <payment>.`
+
+mission "Nefertem Bounty Large (Akhetaten)"
+	name "Concord heavy hold ship near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Concord heavy hold ship and one escort have been seen near <system>. She carries the worst of what the Concord moves. Destroy both, then land on <destination> to collect the bounty. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+		"combat rating" >= "nefertem: rating tier 3"
+	source
+		planet "Akhetaten"
+	destination
+		distance 3 8
+	npc kill
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant 1
+				"Modified Argosy (Heavy)"
+				"Quicksilver (Proton)"
+			variant 1
+				"Modified Argosy (Heavy)"
+				"Hawk (Bomber)"
+	on complete
+		payment 75000
+		"reputation: Nefertem" += 3
+		"nefertem: jobs done" += 1
+		dialog `The handler doesn't say anything at first. She sits and looks at the kill log. "That ship took people for years," she says at last. <payment>. "Rest, Captain. You've earned it."`
+
+mission "Nefertem Eyes Small (Akhetaten)"
+	name "Scan a Concord broker near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Concord broker's ship is moving contract goods near <system>. Get close enough to scan her cargo, then land on <destination>. Do not destroy her. We need to know where she delivers. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+	source
+		planet "Akhetaten"
+	destination
+		distance 1 5
+	npc "scan cargo"
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant
+				"Argosy (Laser)"
+	on complete
+		payment 34000
+		"reputation: Nefertem" += 1
+		"nefertem: jobs done" += 1
+		dialog `The Nefertem's archivist runs your scan log through a reader, then smiles for the first time in the conversation. "Three buyers. Two of them we didn't know. This is a good day." <payment>.`
+
+mission "Nefertem Eyes Large (Akhetaten)"
+	name "Scan a Concord hold ship near <system>"
+	color selected "nefertem job: selected"
+	color unselected "nefertem job: unselected"
+	color unavailable "nefertem job: unavailable"
+	job
+	repeat
+	description "A Concord hold ship is carrying what the Republic calls cargo. Scan her outfits and cargo near <system> and land on <destination>. Do not sink her. A cell is watching the same lane and wants the ship intact. Payment is <payment>."
+	to offer
+		"nefertem: lantern" > 0
+		"combat rating" >= "nefertem: rating tier 2"
+	source
+		planet "Akhetaten"
+	destination
+		distance 3 8
+	npc "scan cargo" "scan outfits"
+		government "Contract Target"
+		personality staying marked
+		system destination
+		fleet
+			names "pirate"
+			variant
+				"Modified Argosy (Heavy)"
+				"Quicksilver (Proton)"
+	on complete
+		payment 72000
+		"reputation: Nefertem" += 2
+		"nefertem: jobs done" += 1
+		dialog `Seshat's archive takes the scans without a word. A runner comes back an hour later with a card and a stamp. "Nobody carries that much without a buyer waiting. We know the buyer now." <payment>.`

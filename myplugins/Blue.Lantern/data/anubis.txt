@@ -1,0 +1,111 @@
+ship "Anubis"
+	plural "Anubises"
+	sprite "ship/anubis"
+		"scale" 0.8
+	thumbnail "thumbnail/anubis"
+	"administrative cost" 9
+	attributes
+		category "Heavy Warship"
+		licenses
+			"Nefertem Amun-Ra"
+		"cost" 52000000
+		"shields" 27000
+		"hull" 10500
+		"hull repair rate" 1
+		"hull energy" 0.5
+		"hull heat" 0.3
+		"required crew" 40
+		"bunks" 90
+		"mass" 2600
+		"drag" 24
+		"heat dissipation" .4
+		"fuel capacity" 2000
+		"cargo space" 140
+		"outfit space" 900
+		"weapon capacity" 420
+		"engine capacity" 280
+		"inscrutable" 1
+		weapon
+			"blast radius" 300
+			"shield damage" 3000
+			"hull damage" 1500
+			"hit force" 4500
+	outfits
+		"Khopesh Heavy Plasma Cannon" 2
+		"Stiletto Torpedo Launcher" 4
+		"Stiletto Torpedo" 120
+		"Wadjet Plasma Bolt Turret" 4
+		"Anti-Missile Turret"
+		
+		"Fusion Reactor"
+		"LP144a Battery Pack"
+		"D94-YV Shield Generator"
+		"Liquid Helium Cooler" 2
+		"Tactical Scanner" 2
+		"Large Radar Jammer"
+		"Cloaking Device"
+		"Duat Shroud Plating" 3
+		
+		"Lantern Drive"
+		"Jump Drive"
+		"Catalytic Ramscoop"
+	
+	engine 176.5 190 0.62
+	engine 176.5 215 1
+	engine -176 190 0.62
+	engine -176 215 1
+	engine 1.5 345 0.62
+	engine 1.5 370 1
+	gun 3.2 -257 "Khopesh Heavy Plasma Cannon"
+	gun 12.4 -239.8 "Khopesh Heavy Plasma Cannon"
+	gun -96.9 80.3 "Stiletto Torpedo Launcher"
+	gun -68.2 87.5 "Stiletto Torpedo Launcher"
+	gun 68.2 87.5 "Stiletto Torpedo Launcher"
+	gun 96.9 80.3 "Stiletto Torpedo Launcher"
+	turret -9.9 18 "Wadjet Plasma Bolt Turret"
+	turret 9.9 18 "Wadjet Plasma Bolt Turret"
+	turret -40.2 86.9 "Wadjet Plasma Bolt Turret"
+	turret 40.2 86.9 "Wadjet Plasma Bolt Turret"
+	turret 1.8 56.6 "Anti-Missile Turret"
+	bay "Drone" -61.6 161.6 under
+		"launch effect" "human internal"
+	bay "Drone" 61.6 161.6 under
+		"launch effect" "human internal"
+	bay "Drone" -101 190 under
+		"launch effect" "human internal"
+	bay "Drone" 101 190 under
+		"launch effect" "human internal"
+	leak "leak" 40 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "tiny explosion" 40
+	explode "small explosion" 35
+	explode "medium explosion" 30
+	explode "large explosion" 25
+	explode "huge explosion" 20
+	"final explode" "final explosion large"
+	description "The Anubis began as a Tarazed Kestrel, and you can still see it if you know where to look. The spine, the engine cradle and the keel are Kestrel, but everything else was cut away and rebuilt. The whole hull was wrapped in sensor-absorbing plating, and three blue-lit nacelles were added. She carries two heavy plasma cannons in her nose, four torpedo racks in her wings and a ring of plasma turrets along the spine, and four bays under her wings were built to launch Shabti drones, and she is sold with them empty."
+	description "Tarazed lost track of the hull years ago. A Kestrel from the first production run was written off as destroyed in a test and never turned up in a breaker's yard. The Nefertem say they never stole her, only found her drifting dark, and that she was already waiting. They named her for the one who walks the dead through the Duat, because that is the work they mean for her. When a cell is given the Anubis, it is not a gift. It means the order has decided that cell will finish what the rest of them started."
+
+outfit "Lantern Drive"
+	category "Engines"
+	series "Engines"
+	index 01132
+	licenses
+		"Nefertem Amun-Ra"
+	"cost" 400000
+	"mass" 172
+	"outfit space" -172
+	"engine capacity" -172
+	"thrust" 155
+	"thrusting energy" 6.4
+	"thrusting heat" 13
+	"turn" 4300
+	"turning energy" 3.2
+	"turning heat" 8.4
+	"flare sprite" "effect/lantern flare"
+		"frame rate" 8
+	"flare sound" "plasma large"
+	"steering flare sound" "plasma large"
+	description "A drive built only for the Anubis. Its three nacelles burn a pale blue that can be seen from the far side of a system, which is the point."
+	description "The Lantern Drive was the brainchild of a propulsion physicist who spent eleven years in Syndicate research yards building engines she was never allowed to put her name on. The second Amun-Ra, a slaver captain turned penitent who knew exactly how a yard like that kept its people, got her out during a shift change, with her notes, and she has not set foot in a Syndicate building since. The blue comes from a fault in the plasma stack that she found and refused to correct. The Syndicate would like nothing more than to have her back, and the drive with her, and it has paid very well for a rumor of either. Every part carries a forged Syndicate lot number, which is the one joke the order allows itself."

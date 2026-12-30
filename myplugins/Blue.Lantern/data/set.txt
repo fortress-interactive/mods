@@ -1,0 +1,67 @@
+ship "Set"
+	sprite "ship/set"
+	thumbnail "thumbnail/set"
+	"administrative cost" 1
+	attributes
+		category "Light Warship"
+		licenses
+			"Nefertem Cell"
+		"cost" 5400000
+		"shields" 8000
+		"hull" 4200
+		"hull repair rate" 0.9
+		"hull energy" 0.3
+		"hull heat" 0.15
+		"required crew" 1
+		"bunks" 4
+		"mass" 120
+		"drag" 5.2
+		"heat dissipation" .72
+		"fuel capacity" 600
+		"cargo space" 10
+		"outfit space" 370
+		"weapon capacity" 95
+		"engine capacity" 85
+		"inscrutable" 1
+		"thrust" 12
+		"turn" 400
+		weapon
+			"blast radius" 60
+			"shield damage" 640
+			"hull damage" 320
+			"hit force" 800
+	outfits
+		"Sting Plasma Gun" 2
+		"Scarab Launcher" 2
+		"Scarab Missile" 60
+		"Wadjet Plasma Bolt Turret"
+		"Duat Shroud Plating" 2
+
+		"NT-200 Nucleovoltaic"
+		"LP072a Battery Pack"
+		"D41-HY Shield Generator"
+
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Hyperdrive"
+		
+		"Large Radar Jammer"
+		"Cargo Scanner"
+		"Outfit Scanner"
+
+	engine -22 73 1
+	engine 22 73 1
+	gun -21.4 -33.8 "Sting Plasma Gun"
+	gun 21.4 -33.8 "Sting Plasma Gun"
+	gun -21.4 -10.1 "Scarab Launcher"
+	gun 21.4 -10.1 "Scarab Launcher"
+	turret 0 -0.8 "Wadjet Plasma Bolt Turret"
+	leak "leak" 60 50
+	leak "flame" 50 80
+	leak "big leak" 50 30
+	explode "tiny explosion" 40
+	explode "small explosion" 30
+	explode "medium explosion" 10
+	"final explode" "final explosion small"
+	description "The Set is the Neshmet's narrow, fast cousin, built for one pilot and almost nobody else. Where the barge sleeps dozens, the Set has a pilot's couch and four tight bunks behind it, a deep fuel load, a sensor suite and a plasma bolt turret on the spine behind the cockpit. A plasma barrel and a bank of scarab tubes sit in each pod nose, and the angled plates along the flanks are cut from the same sensor-absorbing stock as the Amun-Ka's armor."
+	description "Very few Sets exist, and the order does not sell them to anyone it has not already trusted with a great deal. Cell leaders fly them, and so do the agents it cannot do without. Set is the god of storms and the red desert, the brother who killed Osiris. He is also the one who rides the prow of the sun's boat and spears the serpent every night so that the dawn can come."

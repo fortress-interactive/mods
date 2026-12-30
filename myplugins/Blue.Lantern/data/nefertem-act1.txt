@@ -1,0 +1,733 @@
+mission "Nefertem 01 A Lamp in the Smoke"
+	name "A Lamp in the Smoke"
+	description "A woman in the spaceport bar called herself Bastet and slid you a blue glass lamp. She says to find her at <destination>, in the Cobalt Reach, past Terminus."
+	repeat
+	to offer
+		not "Nefertem 01 A Lamp in the Smoke: done"
+		not "Nefertem 01 A Lamp in the Smoke: active"
+		or
+			and
+				"combat rating" < 149
+				random < 10
+			and
+				"combat rating" >= 149
+				random < 40
+	destination "Akhetaten"
+	on offer
+		conversation
+			`The bar smells like fryer oil and old coolant. A woman three stools down has been watching you since you sat. She isn't subtle about it.`
+			branch seasoned
+				"combat rating" > 1100
+			branch known
+				"combat rating" > 400
+			`    "You're new," she says. "Ship's good. Record's thin. Thin means nobody's looking yet, and I like that in a pilot."`
+				goto meet
+			label known
+			`    "You've got a name," she says. "Not a big one yet. I've heard <ship> mentioned at a couple of docks, a ship that turns up where the shooting is and leaves when it's over. People notice that. So do I."`
+				goto meet
+			label seasoned
+			`    "<ship>," she says, as if she's trying the name out. "I've heard that name in three different ports. The captain flies into fights the sensible pilots turn around from, and never asks what's in the hold afterward. Gutsy, they say. I've also heard stupid, but I'd rather meet gutsy."`
+			choice
+				`    "Stories get bigger in the telling."`
+					goto meet
+				`    "Who's asking?"`
+					goto meet
+			label meet
+			`    She slides onto the stool beside yours and takes her time looking you over. Late thirties, a burn scar that runs from her left ear down into her collar, hands that have done real work. She smells like machine oil and orange peel.`
+			`    "Bastet," she says. "No, that's not the name on my papers. Nobody out here uses the name on their papers."`
+			choice
+				`    "What do you want, Bastet?"`
+					goto want
+				`    "I'm not looking for work."`
+					goto nowork
+			label nowork
+			`    "Everybody's looking for work. Some of us just don't know it yet." She smiles with one side of her mouth. "I'm not selling anything. I'm asking if you'd like to do something that matters for a change."`
+			label want
+			`    "There are ships that fly the dark between systems with people in the holds," she says. "Not cargo. People. Sealed in, counted by weight. I know where some of those ships are. I need someone who can break one open and doesn't flinch at what's inside."`
+			`    She puts a small glass lamp on the bar between you. The wick burns steady and blue, and there's no flame anywhere on it.`
+			`    "Cobalt Reach, past Terminus. A station called Akhetaten. Bring that and ask for me. If you're not there in a week, I'll assume I read you wrong and I won't be offended."`
+			choice
+				`    (Take the lamp.)`
+					accept
+				`    (Leave it on the bar.)`
+					decline
+	on accept
+		"nefertem: lamp taken" = 1
+	on complete
+		payment 15000
+		"reputation: Nefertem" += 2
+		"nefertem: joined" = 1
+		conversation
+			`Akhetaten sits in the lee of a dead desert world, a hollowed asteroid with its shutters pulled down against the glare of a blue star. The docking bays are cut straight into the rock and lit cold. It's quieter than any port you've been to. Nobody is shouting. Nobody is selling anything.`
+			`    Bastet is at a corner table in the concourse with a glass of something clear. She sees the lamp in your hand and nods once.`
+			`    "Good. You came." She pushes a chair out with her boot. "Sit. I'll tell you what you've walked into, and then you can decide whether to walk back out."`
+			`    "We're called the Nefertem. After the flower that grows in mud and opens clean at dawn. People out there call us the Blue Lanterns, because every ship we fly burns one of those." She nods at your lamp. "We take people out of the holds. We take them from pirates, from brokers, from the quiet little companies who sign the paper and never see the ship. Sixty years we've been at it. We don't win. We just keep taking people back."`
+			choice
+				`    "Who runs this?"`
+					goto who
+				`    "What's the pay?"`
+					goto pay
+				`    "Sixty years is a long time to lose."`
+					goto lose
+			label who
+			`    Her face doesn't change, but the glass stops halfway to her mouth. "We don't talk about that. Nobody here will, and you shouldn't ask in port. Spoken of, they say, is as good as dead. It keeps people careful."`
+				goto after
+			label pay
+			`    "Fair question." She seems to like you better for it. "Modest. Better than a bounty hunter, worse than a smuggler. You'll sleep fine, though. Most people can't say that about their pay."`
+				goto after
+			label lose
+			`    "We lose every day." Her voice is flat, not bitter. "Then somebody walks out of a hold on their own two feet and we win for that one person. That's the whole trick. You do it again tomorrow."`
+			label after
+			`    She looks at you a moment longer. "There's a hauler in the Terminus system that's going to be hard to explain to its owners. Come back tomorrow and I'll have the details. Get some rest. The cots are free, and I'd rather you were here than in a bar."`
+				accept
+
+mission "Nefertem 02 Hold Fifteen"
+	name "Hold Fifteen"
+	description "A pirate hauler, the Marrow Tide, is waiting in the Terminus system with captives in her holds. Disable her, board her, and open the holds. Then return to Akhetaten."
+	to offer
+		has "Nefertem 01 A Lamp in the Smoke: done"
+	source "Akhetaten"
+	destination "Akhetaten"
+	on offer
+		conversation
+			`Bastet is waiting at the dock when you come out of your bunk, a chart already unrolled on a crate.`
+			`    "The Marrow Tide. Old Argosy hull, three guns, crew of nine. They picked up a batch at a labor camp three jumps out and they're taking the long way to a buyer. She'll sit in Terminus for a day while their navigator argues with the tide tables. You hit her, you disable her, you board her."`
+			choice
+				`    "How many captives?"`
+					goto count
+				`    "What about the crew?"`
+					goto crew
+			label count
+			`    "Fourteen, last count. We don't know their condition." She rolls the chart. "Their manifest calls the hold Fifteen. Don't ask me what happened to the first fourteen holds."`
+				goto go
+			label crew
+			`    "Nine of them. Do what you have to." A pause. "Don't enjoy it."`
+			label go
+			`    She slides a small credit chip across the crate. "Fifty-nine thousand. The Armoury on the lower deck sells a launcher called the Ankh, and missiles to go with it. Twenty of them. They strip her shields, cripple her hull, and then stop hurting her once she's dead in the water. A dead hauler can't be boarded and a dead hold can't be opened, so leave the heavy ordnance on the rack."`
+			`    A beat. "It's not a gift. Call it a stipend. Spend it on the launcher and the missiles, not on drink."`
+			choice
+				`    "I'll take her."`
+					accept
+				`    "Not today."`
+					decline
+	on accept
+		payment 59000
+	npc board
+		government "Contract Target"
+		personality staying marked
+		system "Terminus"
+		ship "Marrow Tide Hull" "Marrow Tide"
+		conversation
+			`The Marrow Tide drifts with her engines dead. The boarding tube seals with a groan, and the air that comes through it is thick with the smell of old sweat, bleach, and something underneath that you don't want to name.`
+			`    Four of her crew are slumped against the bulkhead where your shots cut the power. They're alive. They look at you like a weather event. You step over them.`
+			`    The Marrow Tide was a grain hauler once. You can see it in the bones of her, the wide bays and the long loading ramp. Forty years of retrofits have turned a farmer's ship into this. Somebody welded cell rails to a floor that was built for barley.`
+			`    Hold Fifteen is at the end of a long corridor. The door is welded shut from outside. You burn through it.`
+			`    They're sitting on the floor in rows, bolted by the ankle to a rail that runs the length of the hold. Fourteen of them. Some can't stand. A man in the first row has a collar that has rubbed his neck raw. Nobody makes a sound. Nobody asks who you are. They've learned that asking gets you hit.`
+			`    At the back, a girl who can't be more than twelve is on her knees with her hands around a bolt that's been pried halfway out of the floor. Her nails are gone. She looks at you with eyes that have already done the math on whether you're worse than what's behind her.`
+			choice
+				`    "I'm here to get you out. All of you."`
+					goto out
+				`    (Kneel and cut her bolt loose first.)`
+					goto bolt
+			label out
+			`    Nobody moves. Then the man in the first row says, very quietly, "Is it real?"`
+				goto freed
+			label bolt
+			`    She flinches when you kneel, then goes still when you cut the bolt without touching her. She doesn't thank you. She just stares at the free end of the chain like it might bite.`
+			label freed
+			`    You cut them loose one at a time. By the time the last chain drops, a Lantern shuttle has docked behind you, blue lamp burning on its hull. Bastet's voice crackles from your wrist. "That's our crew. They'll take it from here. Go home, Captain. You did the thing."`
+				accept
+	on complete
+		payment 40000
+		"reputation: Nefertem" += 4
+		conversation
+			`The shuttle's already docked when you land. Medics are carrying people out on stretchers, and the ones who can walk are walking in a tight cluster around a woman with a tablet who keeps counting heads.`
+			`    The girl from the back of the hold is standing near the docking arm, a blanket around her shoulders and the severed chain still looped over one wrist. She hasn't let go of it.`
+			`    "Her name's Anuket," Bastet says beside you. "She told me that herself, just now. First thing she's said in eleven days." She watches the girl a moment. "You did that. Not the shuttle. Not me."`
+			`    "Get something to eat. Tomorrow I'll tell you where the real work starts."`
+				decline
+
+mission "Nefertem 03 Ash on the Bulkhead"
+	name "Ash on the Bulkhead"
+	description "Carry three survivors of the Marrow Tide, Anuket among them, to a Nefertem safehouse on <destination>. The Lantern shuttle takes the other eleven by another route. Pirates know yours, and they will be waiting along the route. Expect company in Limen and at the safehouse. You need three free bunks."
+	to offer
+		has "Nefertem 02 Hold Fifteen: done"
+	source "Akhetaten"
+	passengers 3
+	destination "Ingot"
+	on offer
+		conversation
+			`The survivors are on the dock with what little they have, which is nothing. Bastet has a clipboard under one arm.`
+			`    "There's a safehouse on <destination>. Doctors, papers, a place to start over. It's three or four jumps out, and the Concord's people know we pulled that hold. They're going to want it back."`
+			`    "I'm not putting all fourteen in one hull. Eleven go out on the shuttle by a back route, and nobody will be looking at that one. Three go with you, and you're the loud one, which is the point. You'll need three free bunks, so clear them out if you have to. Anuket's one of them. She asked for you."`
+			choice
+				`    "I'll get them there."`
+					accept
+				`    "Not yet."`
+					decline
+	npc
+		government "Pirate"
+		personality heroic
+		system "Limen"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic staying
+		system destination
+		fleet "Small Core Pirates"
+	npc
+		government "Nefertem"
+		personality heroic staying
+		system destination
+		fleet "Nefertem Flight"
+	on complete
+		payment 30000
+		"reputation: Nefertem" += 3
+		conversation
+			`The safehouse is a converted laundry behind a freight depot. A woman in a doctor's coat meets you at the door with a stack of blankets. The survivors file past her one at a time, and for the first time since the Marrow Tide some of them are crying out loud.`
+			`    Anuket is last. She stops beside you and looks up. "Why'd you cut mine first?"`
+			choice
+				`    "You were closest."`
+					goto closest
+				`    "You looked like you'd already tried to do it yourself."`
+					goto tried
+				`    "I don't know."`
+					goto dunno
+			label closest
+			`    She almost smiles. "That's a lie. But it's a nice one." She goes inside.`
+				goto end
+			label tried
+			`    Her eyes drop to the chain still on her wrist. "Yeah," she says. "I was almost through." She goes inside before you can say anything else.`
+				goto end
+			label dunno
+			`    She nods slowly. "Okay. That's the first honest thing anyone's said to me in a while." She goes inside.`
+			label end
+			`    When you look up, a blue lamp is burning on the corner of the depot roof. Above it, three small ships cross the sky in formation and dip their wings once before they go. Somebody has been watching you the whole way.`
+				decline
+
+mission "Nefertem 04 Paper Faces"
+	name "Paper Faces"
+	description "Deliver a sealed box of forged identity papers to the same safehouse on <destination> that you took the survivors to. The port inspector there checks cargo, so you will have to lie to her or bribe her. Payment is <payment>. You do not need to come back to Akhetaten before Bastet's next job."
+	to offer
+		has "Nefertem 03 Ash on the Bulkhead: done"
+	source "Akhetaten"
+	cargo "Forged Papers" 1
+	destination "Ingot"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Mora"
+		fleet "Small Core Pirates"
+	on offer
+		conversation
+			`The forger works out of a tiny cabin off the concourse, hunched over a lightbox. Khnum is thin and jittery, and he doesn't look up while he works.`
+			`    "Bastet says you got the three of them to the safehouse on <destination> and nobody followed you home. Good. That's the easy half. The hard half is paper. Fake papers for the fourteen people you pulled out of Hold Fifteen," he says. "Names, birth records, work histories. Everything they need to start over as somebody else. It's all in the sealed box on the bench. Take it to <destination> and the safehouse will take it from there."`
+			`    "One problem. The port inspector on <destination> is a woman named Halloway, and she checks cargo. If she opens the box, the papers are ruined and so are fourteen people. So you have to get it past her. You can lie and say it's ordinary paper, or you can bribe her. She takes bribes, but only if you don't make it obvious."`
+			`    He presses a thin envelope into your hand. "That's the bribe, if you want it. Hand it over folded, and don't say what's in it. Whatever you do, don't open the box."`
+			`    He taps the lightbox. "The first papers the Nefertem ever forged were for eleven people, sixty years ago, hand drawn on paper stolen from a land office. Four of them are still alive. One of them taught me this trade. Don't smudge anything."`
+			choice
+				`    "I can handle Halloway."`
+					accept
+				`    "Find someone else."`
+					decline
+	on complete
+		payment 25000
+		"reputation: Nefertem" += 3
+		conversation
+			`The port inspector's office is a glass box over the main concourse. Halloway is a heavy woman with a stylus behind her ear and the eyes of someone who's watched a thousand smugglers lie badly.`
+			`    "Cargo manifest says industrial paper," she says. "In a box this size. For the safehouse laundry."`
+			branch easy
+				random < 40
+			choice
+				`    "It's just ordinary paper. We have printing deadlines." (Lie to her.)`
+					goto lie
+				`    (Slide the envelope across the desk, folded the way Khnum showed you. Bribe her.)`
+					goto bribe
+			label lie
+			`    Her stylus taps once on the glass. "I know how it is," she says finally. "My brother ran a print shop. Go on." She waves you through without opening the box. You get the sense it was a closer call than she'll admit.`
+				goto done
+			label bribe
+			`    She doesn't touch the envelope. She just looks at it, then at you. After a long moment she opens a drawer, sweeps it in, and stamps your manifest without reading it.`
+				goto done
+			label easy
+			`    She looks you over, and for no reason you can see she waves you through. "Next time have a better story," she says. "I'm tired of the paper ones."`
+			label done
+			`    The papers reach the safehouse by dusk. The doctor signs for them without saying a word. When you leave, a man you recognize from the hold is sitting on the loading dock with a name tag stuck to his shirt for the first time in his life. He's staring at it.`
+			`    Your job here is done. Bastet has more work waiting back at Akhetaten whenever you're ready.`
+				decline
+
+mission "Nefertem 05 The Cooper Yards"
+	name "The Cooper Yards"
+	description "A pirate repair yard on <destination> keeps six bonded welders working under guard. Pose as a captain looking for a cheap hull patch, get inside, and free them. You will need six free bunks for the trip home."
+	to offer
+		has "Nefertem 04 Paper Faces: done"
+	source "Akhetaten"
+	destination "Bounty"
+	on offer
+		conversation
+			`Bastet has traded her stool for a seat on a cargo lift. She talks while she checks a magazine.`
+			`    "Khnum says Halloway took the envelope and the papers made it through. Fourteen people are going to wake up tomorrow with real names. That was good work."`
+			`    "Now the next one. There's a place called the Cooper Yards on <destination>, in the Delta Velorum system. It's a pirate repair yard hidden among the factories. Six welders work there, all bonded to the same broker, all on fourteen hour shifts patching pirate hulls. They aren't guarded like prisoners. They're guarded like tools."`
+			`    "If you land as a captain looking to get a hull patched cheap, nobody will question you. Getting in is the easy part. Getting six people off the planet and home is the hard part, because the whole route runs through pirate space and the broker will know the second you lift."`
+			`    "You need six free bunks for the trip back, so check your ship before you go. Free bunks, not cargo space. I'll be on the comm the whole way."`
+			choice
+				`    "I'll find a way."`
+					accept
+				`    "I need more time."`
+					decline
+	on complete
+		payment 10000
+		"reputation: Nefertem" += 2
+		conversation
+			`The Cooper Yards are all noise and sparks. Cranes lift hull plates over your head. You find the yard boss, a man named Dugan with a cigar and a blister of scar tissue across his forehead, and tell him you need a patch job done quietly.`
+			`    "Quiet costs extra," he says, and takes you through the shop floor. The welders work in a row, ankle cuffs clinking against their stools. They don't look up. Six of them. The youngest is barely out of his teens.`
+			choice
+				`    "I'd like to hire two of your welders for a day."`
+					goto hire
+				`    (Wait until Dugan turns, then cut the power to the cuffs.)`
+					goto cut
+			label hire
+			`    "Two? Take all six, they're a package." He laughs. "Cheaper that way. Twelve thousand for the lot, for the day."`
+			`    You pay. It's more than you'd like and less than they're worth, and you don't think about it. Dugan walks you to the gate himself, still laughing, and doesn't notice that the cuffs on the way out are held shut by nothing at all.`
+				goto out
+			label cut
+			`    The shop floor goes dark. In the second before the alarms catch up you've got the welders on their feet and the cuffs spilling off their ankles onto the grating. Dugan's cigar hits the floor. He goes for his gun. You have a gun too, and a better angle.`
+			`    You don't wait around to find out how many guards are in the next room. You run.`
+			label out
+			`    By the time you reach your ship, one of the welders is carrying another on his back and nobody has said a word. At the airlock the youngest one stops and puts his hand on the hull like he's afraid it might not be there.`
+			`    "It's real," he says. "It's actually real."`
+				decline
+
+mission "Nefertem 05b Out of the Yards"
+	name "Out of the Yards"
+	description "Six rescued welders are aboard your ship. Dugan's brokers have called every hull between here and home. Fly them back to Akhetaten through Delta Velorum, Mora, Limen and Terminus. Expect pirates in every system."
+	landing
+	to offer
+		has "Nefertem 05 The Cooper Yards: done"
+	source "Bounty"
+	passengers 6
+	destination "Akhetaten"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Delta Velorum"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Mora"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Limen"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Limen"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Terminus"
+		fleet "Small Core Pirates"
+	on offer
+		conversation
+			`The airlock cycles shut behind the last of them. Six welders with their ankle cuffs cut, standing in your passenger bay like they're afraid to sit down. One of them is counting the bunks. Somewhere behind you, a yard alarm is still going.`
+			`    Bastet is on the comm before you've finished strapping in. "Captain. Are they aboard? All six?"`
+			`    "Good. Dugan's broker will have called every hull between you and home by the time you clear atmosphere. Delta Velorum first, then Mora, then Limen, and the last stretch into Terminus. Don't stop and don't answer any hails. Bring them to Akhetaten."`
+			`    The youngest welder is watching you with his hands wrapped around a bunk rail. "Are they going to shoot at us?"`
+			choice
+				`    "Not while I'm flying."`
+					goto go
+				`    "Probably. Strap in."`
+					goto go
+			label go
+			`    He sits down. After a second, the others do too.`
+				accept
+	on complete
+		payment 50000
+		"reputation: Nefertem" += 4
+		conversation
+			`The shuttle bay is full of people when you dock. Bastet is waiting at the foot of the ramp with a clipboard under one arm and a medic on either side of her.`
+			`    The six welders come down one at a time. The youngest stops at the bottom and looks back up the ramp at your ship. "Is that where we stay?" he asks.`
+			`    "No," Bastet says. "You stay here. You're done with ships for a while."`
+			`    She watches them go, then turns to you. "Dugan's broker put a price on your hull this morning. I'd stay out of Delta Velorum for a while. But six welders and a way to earn a living is worth a price on your head." A tired half-smile. "Welcome to the work."`
+				decline
+
+mission "Nefertem 06 Debts"
+	name "Debts"
+	description "A Nefertem cell on Hestia in the Talita system was burned out, and two crates of its ledgers survived. Collect them there and bring them to Seshat at the archive on Akhetaten. Pirates may try to intercept you."
+	to offer
+		has "Nefertem 05b Out of the Yards: done"
+	source "Akhetaten"
+	stopover Hestia
+	destination "Akhetaten"
+	on offer
+		conversation
+			`Bastet finds you at the dock with a data slate and a tired face.`
+			`    "The six welders are in the infirmary eating real food," she says. "The youngest asked if he could keep the airlock handrail. I told him he could keep the whole ship if he stopped crying on it." She almost smiles. "Dugan's people are still looking for you, so keep your eyes open."`
+			`    "A cell of ours got burned out. Somebody talked. Most of the people got away, but they couldn't carry everything, and what they couldn't carry was the ledgers. Names, dates, payments. Seshat runs the archive here and she wants every page."`
+			`    "A woman from that cell is waiting on Hestia in the Talita system with two crates. Go there, pick them up, and bring them back to Seshat. If they reach her, we have a map of who's been paying who. If they don't, somebody else has the map instead. The Concord knows they exist, so expect company."`
+			choice
+				`    "I'll get them there."`
+					accept
+				`    "Find another courier."`
+					decline
+	on stopover
+		conversation
+			`A woman in a long coat is waiting by the hangar door with a lamp pinned to her collar and the look of someone who's had a long few weeks. Two battered crates sit at her feet.`
+			`    "You're Bastet's courier," she says. "Everything we saved is in there. Don't let anyone open them but Seshat." She helps you load them and is gone before you finish checking the straps.`
+				accept
+	npc
+		government "Pirate"
+		personality heroic
+		system "Limen"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Algieba"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Talita"
+		fleet "Small Core Pirates"
+	on complete
+		payment 35000
+		"reputation: Nefertem" += 3
+		conversation
+			`Seshat is old. Not the kind of old you can fix. She's in a chair at the back of an archive that smells like dust and paper, surrounded by shelves that run from floor to ceiling. She doesn't get up.`
+			`    "Put them on the table," she says. Her voice is dry and exact. "Don't touch the pages. They are not yours to read yet."`
+			`    You set the crates down. She opens the first and runs her fingertips over a page without looking at it. Her lips move.`
+			`    "Do you know what you carried?" She does not wait for an answer. "The Concord. Forty years ago it was a brokerage. Contract labor for the mining worlds. Honest paper, signed crews, a fee on every hold. Then somebody worked out that a signature can be bought, and a debt can be bought, and a person with a debt can be shipped like a crate."`
+			`    She folds her hands on the crate. "There are two halves now. The first has offices in the core and lawyers who sleep well. They buy up debts, fuel loans, medical bills, fines, and when a family cannot pay, a contract appears with their names on it. Everyone agreed. That is where the name comes from, and they chose it on purpose."`
+			`    "The second half is the raiders. They take what the paper cannot reach. Crews off the fringe worlds, children off the quiet planets, anyone the contracts missed. All of it goes into the holds and is sold on worlds where nobody asks. Don't let anyone dress it up for you, Captain. They are slavers. The rest is paperwork."`
+			`    "The Republic knows. A few officers are paid and most just don't want the file on their desk." She taps the crate. "Every hold we empty is a debt they can't collect, so they come looking for whoever did it. These ledgers say who sells, who buys, and who looks the other way. That is why somebody burned a cell to get them."`
+			`    "Bastet tells me you cut a girl's chain first. Before the others." She looks up. Her eyes are pale and sharp. "There's a ledger here, a very old one. It's the only one I keep in this room. Every name in it is the name of someone who did something they couldn't take back."`
+			choice
+				`    "Whose names?"`
+					goto names
+				`    "What does the Concord leave behind?"`
+					goto concord
+				`    "I'm not here for that."`
+					goto not
+			label concord
+			`    "Paper." Her mouth thins. "Every contract they write is stamped with a pair of clasped hands, in green ink. We find the stamp on hold doors, on dead men's pockets, on the wall of a cargo bay where somebody counted days with a fork. Their own crews call the people in the holds forfeits, because the paper says they forfeited. I keep a drawer of those stamps. When you have time, remember the hands. They are the only honest thing about the Concord, because they are what it does."`
+				goto end
+			label names
+			`    "The people who have run this order. And the people who found out what it cost." She closes the crate. "Not yet. When you've earned it."`
+				goto end
+			label not
+			`    "No. You're here because Bastet thinks you're useful. That's all right." A thin smile. "Most of us began that way."`
+			label end
+			`    As you leave, you notice a hand-bound book on the shelf behind her, a faded blue cover with no title. The spine is scorched, as though it was pulled from a fire.`
+			`    On the way out you pass a glass case with a battered work light in it, the kind welders clip to a bench. A card underneath reads only: THE FIRST LAMP. Bastet told you once that the blue glass lamps came later. The first one was this, plugged into a dockyard wall, left burning so a scared man could find the door.`
+				decline
+
+mission "Nefertem 07 What Sobek Carries"
+	name "What Sobek Carries"
+	description "Join Sobek and hit a slaver freighter in the Limen system. Disable the Long Count, board her, and free what's in her holds. A Neshmet ferry will follow you in to collect the freed. Sobek flies escort in his own Serqet. Then return to Akhetaten."
+	to offer
+		has "Nefertem 06 Debts: done"
+	source "Akhetaten"
+	destination "Akhetaten"
+	on offer
+		conversation
+			`The man waiting at the dock is enormous. Not tall, though he's that too. Wide in the shoulders, thick through the neck, a face like a quarry. He's sitting on a crate eating an apple with a pocketknife, peeling it in a single unbroken strip.`
+			`    "Captain," he says, very softly. "Name's Sobek. Bastet says you're the one who got the welders out, and Seshat says you ran her ledgers through two pirate patrols without opening a crate. I'm the one who's supposed to keep you alive on the next job. I'll be honest, I'm not sure which of us got the worse end of that."`
+			`    He flashes a grin that makes the scar through his lip stretch. "Slaver freighter in Limen. The Long Count. Eight crew, sixty-odd souls in the holds. You take the guns. I'll take the airlock."`
+			`    He pats the hull of the Serqet beside him like the flank of a horse. "The shipwrights on the lower deck build these out of old Courier frames. Smallest hull that'll carry a lamp and a pair of guns. Fast because it has to be. Nobody ever built one to take a hit. We build them to not be where the hit lands."`
+			choice
+				`    "Let's go."`
+					accept
+				`    "I need a day."`
+					decline
+	npc accompany
+		ship "Sobek's Teeth Hull" "Sobek's Teeth"
+	npc accompany
+		system "Limen"
+		ship "Neshmet Ferry" "Second Lamp"
+	npc board
+		government "Contract Target"
+		personality staying marked
+		system "Limen"
+		ship "Long Count Hull" "Long Count"
+		conversation
+			`The boarding tube stinks of ozone and cheap fuel. Sobek goes through the hatch first, which is not what you agreed. "Stay behind me," he says, in the tone of a man asking you to pass the salt. "If you see a gun, tell me where. If you see a hand, tell me which one."`
+			`    The Long Count's crew heard you coming ten minutes ago. Eight of them, hard men in scavenged armor with scatterguns and a boarding axe, set up behind a cargo cage at the end of the first corridor with a clear line down its whole length. It's a good position. It would have stopped most people.`
+			`    It doesn't stop Sobek. He doesn't rush and he doesn't zigzag. He walks down the middle of the corridor with a short carbine held low, and when the first volley tears across the bulkhead he takes two rounds in the chest plate, glances down at them like they're a nuisance, and keeps walking. Then the carbine comes up. You count the shots because there's nothing else you can do. Four shots, four pirates. No wasted motion. Nothing in it that looks like anger.`
+			`    By the time you clear the hatch the corridor is quiet except for somebody breathing wetly behind the cage. Sobek steps over the first body the way you'd step over a puddle. "Left," he says, to nobody in particular, and goes through the next door.`
+			`    The second compartment is worse. The four who are left had time to fall back and set up properly, and one of them is a mountain in a welded plate vest, with an axe. The axe comes down at Sobek's head. Sobek catches the handle in one hand. "Okay," he says, mildly, and breaks the man's wrist. He turns the mountain around and holds him up like a door while two scatterguns empty into the vest, and then the carbine speaks twice more over the man's shoulder, and then it's quiet again.`
+			`    He lets the mountain down gently, almost carefully. "Didn't want to do that," he says. "He didn't give me a lot of options." He looks you over from boots to collar. "You hit?"`
+			`    You realize you drew your weapon at some point and never fired it. You aren't sure you could have. "No," you say.`
+			`    "Good. Then we're doing fine." He says it exactly the way he said it before the shooting started. His voice hasn't changed once, and that's what you can't stop noticing.`
+			`    One pirate is left. He's on his knees in the corner with his hands laced behind his head, and he's crying quietly. Sobek stands over him with the carbine pointed at the middle of his face and looks at you over his shoulder. "This one's yours," he says. "Whatever you say."`
+			choice
+				`    "He's done. Let him live."`
+					goto spare
+				`    "Do what you have to."`
+					goto cold
+			label spare
+			`    "Okay." The carbine drops at once. Sobek pulls a cable tie from a pocket and has the man bound before you've finished exhaling. "That's the right call," he says. "Most days." He means it, and somehow that makes it worse.`
+				goto holds
+			label cold
+			`    Sobek looks at you a half second longer than is comfortable. "Don't say that unless you mean it," he says quietly. "I'll remember you said it." Then the carbine drops, and the cable tie comes out, and the man is bound on the floor. "Not today. Ask me again when you're sure."`
+			label holds
+			`    Seven dead pirates and one on the deck in cable ties, and Sobek hasn't broken a sweat. He wipes his knuckles on a rag, checks the carbine, and hums a few notes of something tuneless as he goes. You find you're giving him slightly more room than you were an hour ago. He doesn't seem to notice. Or he notices and doesn't mind.`
+			`    The holds are worse than anything the manifest implied. Rows of cells stacked three high. A smell like a drain. In the third row somebody is singing, very softly, a lullaby with no words.`
+			`    Sobek finds the release for the cells. He pauses with his hand over it, and for a moment the huge, soft-spoken man looks like someone you could've met in a church. "I used to run this exact job," he says. "Same ship class. Same cells. I've opened a lot of doors since Bastet pulled me out of mine, but never on one of my own."`
+			choice
+				`    "That has to feel different."`
+					goto now
+				`    "Then why do it yourself?"`
+					goto why
+			label now
+			`    "It does." He drags a hand across his face. "Same bolts, same smell. I know which latch sticks, because I was the one who let it stick."`
+				goto open
+			label why
+			`    "Because I counted the people I left in cells, once. It took me a week. I didn't sleep through it." He doesn't smile. "Every time I open a door, it's one less."`
+			label open
+			`    He opens the doors. Sixty-four people stumble out into the light, blinking, holding on to each other.`
+			`    There are far too many of them for your ship. Sobek is already on the comm. A Neshmet, running dark, slides out from behind the wreck's shadow. It followed you in from Terminus and waited past sensor range for the shooting to stop. It docks through the boarding tube and takes all sixty-four aboard, and falls in behind you, unarmed and shielded to the teeth.`
+			`    "She'll fly in your wake the whole way," Sobek says. "Go home. We'll be right behind you."`
+				accept
+	npc
+		government "Pirate"
+		personality heroic staying
+		system "Limen"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Terminus"
+		fleet "Small Core Pirates"
+	on complete
+		payment 50000
+		"reputation: Nefertem" += 4
+		conversation
+			`The Neshmet comes in on your wing and settles onto the pad beside you. Medics are already walking sixty-four people down its ramp one at a time while Bastet counts them off on a slate. She catches your eye over the crowd and nods. "Sixty-four. Every one of them." Sobek sits on the dock steps with an unlit cigarette in his mouth. He doesn't smoke it. He just likes the weight.`
+			`    "You didn't ask," he says. "About before."`
+			choice
+				`    "It's not my business."`
+					goto biz
+				`    "Do you want to tell me?"`
+					goto tell
+			label biz
+			`    "It is, though. You're trusting me with your back." He takes the cigarette out. "Fourteen years running holds for the Concord. Never killed anyone I didn't have to. That's a joke, by the way. I killed plenty."`
+				goto end
+			label tell
+			`    He turns the cigarette over in his fingers. "Fourteen years. Pirate gunner, then a hold boss. Then a woman named Bastet came into my cell block with a crowbar and said I could go or I could stay. I sat there a full minute. I still don't know why I got up."`
+			label end
+			`    He puts the cigarette back in his mouth. "Don't thank me for the help. Thank me when we've done enough that I stop counting."`
+				decline
+
+mission "Nefertem 08 A Quiet Man in Port"
+	name "A Quiet Man in Port"
+	description "Bastet is sending you to meet Thoth, who runs the Hand. A recruiter is luring workers into fake contracts on <destination>, eleven jumps out by the Syndicate line. Find him and expose him."
+	to offer
+		has "Nefertem 07 What Sobek Carries: done"
+	source "Akhetaten"
+	destination "Ada"
+	npc
+		government "Pirate"
+		personality heroic
+		system "Algieba"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic staying
+		system destination
+		fleet "Small Core Pirates"
+	on offer
+		conversation
+			`Bastet finds you on the concourse the morning after the Long Count, a slate under one arm and a cup of something black in the other hand. She looks like she hasn't slept. She looks like that most days.`
+			`    "Sixty-four," she says. "I counted them twice." She pushes the cup into your hand like it's an apology. "Walk with me. There's someone you haven't met, and it's time you did."`
+			`    She takes you down a service stair you didn't know was there, past the archive, to a door with no handle. She knocks twice and waits.`
+			`    The man who opens it is lean and elegant, forty or so, in a gray coat that looks tailored. He doesn't offer to shake your hand.`
+			`    "This is Thoth," Bastet says. "He runs the Hand. It's what we call our intelligence people. Sobek breaks the doors down. Thoth is the reason we know which doors to break." She glances at him. "Be nice. I like this one."`
+			`    "I am always nice," Thoth says, in a voice that suggests otherwise. He steps aside and lets you in, and Bastet stays in the corridor. "Captain. Sobek tells me the Long Count's holds are empty and sixty-four people are eating in our infirmary. That was clean work. I have something quieter." He sets a thin folder on the desk. "A man works the lower docks of <destination>, in the Aldebaran system, right up against the Syndicate line. Factory country. Mining country. Offers laborers a contract: good pay, a short voyage, medical included. Nine out of ten who sign never come back."`
+			`    "He calls himself a recruiter. I'd call him the front door. I need to know who he works for."`
+			`    "It is a long way," he adds. "Eleven jumps, most of it through Republic space, and the Concord watches that road more closely than you'd like. Nobody there knows your face. That's why it has to be you." He slides a slip of paper across the desk with a comm number on it. "When you have him, call this. Do not try to hold him yourself."`
+			choice
+				`    "I'll find him."`
+					accept
+				`    "That sounds like work for a spy."`
+					decline
+	on complete
+		payment 90000
+		"reputation: Nefertem" += 3
+		conversation
+			`The lower docks of Ada are cut into the canyon wall and smell of hot metal and frying onions. It takes you two days to find him. He's at a table outside a noodle stall, shirt sleeves rolled, a clipboard at his elbow, laughing with three young workers in patched coveralls.`
+			`    He's good. You watch him for an hour. He never lies outright. He talks about regular meals, hot showers, a bunk with a door. He looks at each of them like a favorite nephew. When he slides the contract across, his thumb covers the clause that says they owe passage costs in advance.`
+			choice
+				`    (Sit down and read the contract aloud, every clause.)`
+					goto read
+				`    (Follow him to his office and wait.)`
+					goto follow
+			label read
+			`    "Pardon me," you say, taking the page out from under his thumb. You read the passage fee, the penalty clause, the section that makes them property of the Company until debts are cleared. By the third paragraph the workers are standing. By the fifth, the recruiter is already moving, and his clipboard hits the dust behind him.`
+			`    He's fast, but you're faster, and you catch him at the end of an alley between two ore sheds. He puts his hands up. He's still smiling. It's the smile that unsettles you.`
+				goto talk
+			label follow
+			`    You let him finish. The workers go off to think it over, the way he lets everyone think it over, and he gathers his clipboard and his flask and strolls away without looking behind him. You follow through two switchbacks and up an iron stair to a second-floor office with a frosted glass door.`
+			`    You give him two minutes to get comfortable, then let yourself in. He's hanging his coat on a hook and he turns around with the clipboard still in his hand. His smile slips for exactly one second. Then it comes back, and he sits down behind the desk like it was his idea.`
+			label talk
+			`    "I just sign them," he says. "I don't take them anywhere. You can't hurt me for paperwork."`
+			`    You don't say anything. You let the quiet go on until he can't stand it, and then he gives you a name, because he wants to be rid of you. It's a name you've seen on a ledger page in Seshat's archive: Ines Lowe. A broker who launders the trade through legitimate shipping.`
+			`    You take the clipboard. The passage clause is right there in his own handwriting, with her name in the margin. Then you thumb the number Thoth gave you before you left Akhetaten. Two of his people are at the door inside five minutes, a man and a woman you'd never have picked out in a crowd, and they take the recruiter off your hands without a word.`
+			`    The woman pauses long enough to tell you that Thoth wants a word at Akhetaten before anyone decides what happens next. Then they're gone, and the three young workers are still sitting at the noodle stall, still deciding, with no contract in front of them.`
+				decline
+
+mission "Nefertem 09 Weighed"
+	name "Weighed"
+	description "Thoth has the recruiter in custody and wants you to decide what happens to him. Meet Thoth on <destination>, where the recruiter was caught. It is another eleven jumps each way."
+	npc
+		government "Pirate"
+		personality heroic
+		system "Algieba"
+		fleet "Small Core Pirates"
+	npc
+		government "Pirate"
+		personality heroic staying
+		system destination
+		fleet "Small Core Pirates"
+	to offer
+		has "Nefertem 08 A Quiet Man in Port: done"
+	source "Akhetaten"
+	destination "Ada"
+	on offer
+		conversation
+			`Thoth is waiting for you in the archive corridor, hands clasped behind his back. He doesn't waste breath on greetings.`
+			`    "The recruiter gave you a name, Ines Lowe, and the clipboard you took off him confirmed it. My people collected him on <destination> after you left. They're holding him in a safe room there. Alive. For now." He lets that sit. "I would like you to be there. And I would like you to decide."`
+			choice
+				`    "I'll come."`
+					accept
+				`    "Not today."`
+					decline
+	on complete
+		payment 70000
+		"reputation: Nefertem" += 2
+		conversation
+			`Thoth waits in a darkened room above a closed bank. The recruiter is in a chair, wrists bound with cable ties, a bruise starting along his jaw. He's stopped smiling.`
+			`    On the table between you and him lies a small gray pistol. Beside it is a sealed order with a judge's seal on it. Ma'at, who runs the Nefertem tribunal, wants him tried, and she signed it herself.`
+			`    "The Hand has a custom," Thoth says. "We call it the Weighing. When someone is guilty, and we are sure, we do not drag the matter through courts that were built to protect men like him. We weigh them, and then we act." He looks at the pistol, then at you. "You found him. I'd like you to decide."`
+			choice
+				`    "I'm not an executioner."`
+					goto refuse
+				`    "What did he do, exactly?"`
+					goto ask
+				`    "Hand me the gun."`
+					goto take
+			label refuse
+			`    Thoth's expression doesn't change. "Everyone says that. Until they've watched a ship's hold empty into a recycler." He waits. "It is not a trap, Captain. It's a question. What do you think justice looks like?"`
+				goto ask
+			label ask
+			`    "Eleven shipments in two years," Thoth says. "A hundred and four people. Forty-three of them children." He doesn't blink. "He knew."`
+			choice
+				`    (Pick up the pistol.)`
+					goto take
+				`    "Turn him over to Ma'at. Let a court deal with it."`
+					goto mercy
+			label take
+			`    The recruiter starts to speak, and you tell him to be quiet. It's quicker than you expected. The room is very still afterward.`
+			`    Thoth nods, once. "Thank you. I know that was not easy." He sounds like he means it.`
+			`    You don't say anything. You're not sure what there is to say.`
+			apply
+				"nefertem iron" += 1
+			`    He gathers the folder and the pistol and waits for you to go first.`
+				goto close
+			label mercy
+			`    "A court." Thoth considers it, then nods slowly. "Ma'at will take him. She'll make sure he's tried properly. It may mean he lives." He looks at you without any judgment. "I'm not saying you're wrong."`
+			`    The recruiter lets out a long breath he's been holding.`
+			apply
+				"nefertem mercy" += 1
+			label close
+			`    "You're not the first to choose either way," Thoth says at the door. "Remember that you chose."`
+				decline
+
+mission "Nefertem 10 The Lamp Takes Flame"
+	name "The Lamp Takes Flame"
+	description "The Concord is hitting a Nefertem convoy in the Mora system: Reed Bed One, Reed Bed Two and Reed Bed Three. Defend it, keep Bastet's Serqet alive, and return to Akhetaten. Expect reinforcements, theirs and ours, to jump in as the fight goes on."
+	to offer
+		has "Nefertem 09 Weighed: done"
+	source "Akhetaten"
+	destination "Akhetaten"
+	on offer
+		conversation
+			`The alarm sounds in the concourse before dawn. People spill out of bunks. Bastet is already at the console, jaw tight.`
+			`    "Thoth told me what happened in that room," she says without looking up from the console.`
+			branch mercy
+				has "nefertem mercy"
+			`    "I'm not going to tell you it was right and I'm not going to tell you it was wrong. It's been done, and it's done by someone who stayed to see it."`
+				goto convoy
+			label mercy
+			`    "Ma'at has him. That means a trial, and a trial means he talks. It cost you a clean ending. It might buy us a better one."`
+			label convoy
+			`    "They found a convoy. Three ships: Reed Bed One and Reed Bed Two, which are freighters, and Reed Bed Three, a hauler. They're carrying freed workers, half of them medical cases. A Concord raiding party is already on them in Mora, and the first shot will bring more."`
+			`    "Our flights are three jumps out and they'll come in as they can. It won't be all at once, and it won't be on time. Somebody has to hold that convoy together until they do." She looks at you. "You're the closest ship. I'm not going to pretend that's fair."`
+			`    She pulls her flight jacket off the chair. "I'm flying your wing. Stay close and we'll bring them all home."`
+			choice
+				`    "I'm on my way."`
+					accept
+				`    "I can't."`
+					decline
+	on accept
+		event "nefertem convoy quiet" 0 0
+	on abort
+		event "nefertem convoy restore" 0 0
+	on fail
+		event "nefertem convoy restore" 0 0
+	npc accompany
+		ship "Sobek's Teeth Hull" "Bastet's Lamp"
+	npc
+		government "Pirate"
+		personality heroic staying
+		system "Mora"
+		fleet "Concord Warband"
+	npc kill
+		government "Pirate"
+		personality heroic staying target
+		system "Mora"
+		fleet "Concord Command"
+		on kill
+			event "nefertem convoy clear" 0 0
+			dialog `Bastet's voice comes over the link, quiet and level. "Scopes are clear. All wings, return to base. Captain, you and I are heading home."`
+	npc
+		government "Merchant"
+		personality timid staying
+		system "Mora"
+		ship "Reed Bed Freighter" "Reed Bed One"
+		ship "Reed Bed Freighter" "Reed Bed Two"
+		ship "Reed Bed Hauler" "Reed Bed Three"
+		on destroy
+			dialog `The last of the Reed Bed ships goes dark on your scope. There is nobody left to bring home.`
+			fail
+	on complete
+		payment 120000
+		"reputation: Nefertem" += 8
+		event "nefertem lamp hulls" 0 0
+		event "nefertem convoy restore" 0 0
+		"nefertem: lantern" = 1
+		"nefertem: rating base" = "combat rating"
+		"nefertem: rating tier 1" = "combat rating"
+		"nefertem: rating tier 1" += 20
+		"nefertem: rating tier 2" = "combat rating"
+		"nefertem: rating tier 2" += 40
+		"nefertem: rating tier 3" = "combat rating"
+		"nefertem: rating tier 3" += 70
+		"nefertem: act2 rating" = "combat rating"
+		"nefertem: act2 rating" += 100
+		conversation
+			`The convoy makes it home. Reed Bed one, two and three come down on the lower pads one after another, battered and short a couple gun turrets. Thankfully every one of the freed workers aboard them. Two of the Lanterns' fighters are scorched from the furball, one of them half melted, and its pilot is sitting on a wing with a medic wrapping her arm.`
+			`    Bastet's fighter touches down on the next pad over from <ship>, the lamp on its nose burning a clean, steady blue. She climbs out and walks across the deck still pulling off her gloves.`
+			`    "Well," she says, and there's a smile in her voice. "That went about how I thought."`
+			`    She's silent a moment. When she speaks again, it's softer. "You stayed in a fight that wasn't yours. A lot of captains would have turned tail at these odds."`
+			`    She holds out a slate with a very recent push notification. "Just got confirmation from Thoth about your license. It won't come to you, though. You pick it up at the outfitter on the lower deck, the one with the blue lamps in the window. Once it's on your ship, the yard will sell you a number of our standard birds we offer at a reasonable rate to our agents. There's a bigger hull, you'll hear people call the Amun-Ka. The design is older than I am. Nobody will tell me who drew it, and I've stopped asking. Cell leaders like myself have access to them. Maybe you will, someday too."`
+			`    She tucks the slate away and looks at you for a long moment. "Welcome to the Nefertem, Blue Lantern."`
+			`    "One more thing. Go look at the job boards here and in the settled systems. Anything with our lamp on it is ours. Bounties on Concord crews, emergency relief supply, people who need to get out before somebody collects. Take what suits you. The pay is honest, and it's how you find out who we are."`
+			`    She starts to turn away, then stops. "And Captain, stop by the bar on the concourse when you're between jobs. Not every time. Just now and then. I'll need you again, and when I do, I'd rather not have to hunt for you across half the sector."`
+			`    Behind you, somewhere in the loading bay, someone on a freed ship is playing a recording over the open speakers, a slow, simple song with no words. After a while the whole concourse goes quiet to listen.`
+				decline

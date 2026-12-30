@@ -1,0 +1,305 @@
+color "governments: Nefertem" .12 .45 .95
+
+government "Nefertem"
+	swizzle 0
+	color "governments: Nefertem"
+	"player reputation" 0
+	"attitude toward"
+		"Pirate" -1
+		"Pirate (Rival)" -1
+	"bribe" 0
+	"fine" 0
+	"friendly hail" "nefertem friendly"
+	"friendly disabled hail" "nefertem friendly disabled"
+	"hostile hail" "nefertem hostile"
+	"hostile disabled hail" "nefertem hostile disabled"
+
+government "Contract Target"
+	"display name" "Pirate"
+	swizzle 5
+	color .6 .25 .25
+	"player reputation" -1000
+	"bribe" 0
+	"fine" 0
+
+phrase "nefertem friendly"
+	word
+		`Keep your lamp lit.`
+		`Rise clean, Captain.`
+		`The mud holds no one tonight.`
+		`Clear skies. Watch the dark spots.`
+
+phrase "nefertem friendly disabled"
+	word
+		`Hold on. We have a line on you.`
+		`Stay with your ship. We are coming.`
+
+phrase "nefertem hostile"
+	word
+		`You have been weighed.`
+		`The lamp does not forgive twice.`
+		`You chose your side. So do we.`
+
+phrase "nefertem hostile disabled"
+	word
+		`Don't make this worse.`
+		`You are done. Power down.`
+
+phrase "nefertem names"
+	word
+		`Lantern of `
+		`Light of `
+		`Wake of `
+		`Oath of `
+	word
+		`Dawn`
+		`the Reed Bed`
+		`the Silt`
+		`the Horizon`
+		`the Ferry`
+		`Mercy`
+		`the Long Night`
+		`the Lotus`
+
+outfit "Nefertem Lamp License"
+	category "Licenses"
+	series "Licenses"
+	index 09010
+	thumbnail "outfit/coalition license"
+	description "A small blue glass lamp with a wick that burns without flame. Whoever carries one has been trusted with the Nefertem's lighter hulls."
+
+outfit "Nefertem Cell License"
+	category "Licenses"
+	series "Licenses"
+	index 09020
+	thumbnail "outfit/heliarch license"
+	description "A key to a Nefertem cell, cut from lapis blue stone. Only those who run a cell carry one. It opens the shipyard for the order's heavier hulls."
+
+outfit "Nefertem Amun-Ra License"
+	category "Licenses"
+	series "Licenses"
+	index 09030
+	thumbnail "outfit/heliarch license"
+	description "A slab of black glass with a single blue flame sealed in the center. Only one exists at a time, and it passes from the Amun-Ra to the next Amun-Ra and to no one else. It opens the yard for the order's flagship hull."
+
+fleet "Nefertem Flight"
+	government "Nefertem"
+	names "nefertem names"
+	cargo 0
+	personality
+		heroic
+	variant 3
+		"Serqet" 2
+	variant 3
+		"Serqet" 3
+	variant 1
+		"Serqet" 4
+
+fleet "Nefertem Home Guard"
+	government "Nefertem"
+	names "nefertem names"
+	cargo 0
+	personality
+		heroic
+	variant 3
+		"Amun-Ka"
+		"Serqet" 2
+	variant 4
+		"Serqet" 3
+	variant 2
+		"Serqet" 4
+
+fleet "Nefertem Patrol"
+	government "Nefertem"
+	names "nefertem names"
+	cargo 0
+	personality
+		heroic
+	variant 1
+		"Neshmet"
+		"Serqet"
+
+fleet "Nefertem Pair"
+	government "Nefertem"
+	names "nefertem names"
+	cargo 0
+	personality
+		heroic
+		staying
+	variant 1
+		"Serqet" 2
+
+fleet "Nefertem Agent"
+	government "Nefertem"
+	names "nefertem names"
+	cargo 0
+	personality
+		heroic
+		surveillance
+	variant 1
+		"Set"
+
+fleet "Nefertem Courier"
+	government "Nefertem"
+	names "nefertem names"
+	cargo 2
+	personality
+		pacifist
+		timid
+		uninterested
+	variant 1
+		"Khepri"
+
+fleet "Cobalt Explorers"
+	government "Independent"
+	names "civilian"
+	cargo 1
+	personality
+		timid
+		wanders
+		uninterested
+	variant 5
+		"Sparrow"
+	variant 4
+		"Clipper"
+	variant 3
+		"Hawk"
+	variant 2
+		"Star Barge"
+	variant 1
+		"Clipper"
+		"Sparrow"
+
+ship "Freighter" "Long Count Hull"
+	outfits
+		"Blaster Turret" 2
+		"D14-RN Shield Generator"
+		"LP072a Battery Pack"
+		"Scram Drive"
+		"X1100 Ion Reverse Thruster"
+		"X2200 Ion Steering"
+		"X2700 Ion Thruster"
+		"nGVF-DD Fuel Cell"
+
+ship "Argosy" "Marrow Tide Hull"
+	outfits
+		"Blaster Turret"
+		"Capybara Reverse Thruster"
+		"D23-QP Shield Generator"
+		"Energy Blaster" 2
+		"Greyhound Plasma Steering"
+		"Greyhound Plasma Thruster"
+		"Hyperdrive"
+		"LP072a Battery Pack"
+		"Meteor Missile" 60
+		"Meteor Missile Launcher" 2
+		"RT-I Radiothermal"
+
+ship "Neshmet" "Neshmet Ferry"
+	outfits
+		"Lantern Ward Plating"
+		"RT-I Radiothermal"
+		"LP072a Battery Pack"
+		"D23-QP Shield Generator"
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Capybara Reverse Thruster"
+		"Hyperdrive"
+
+outfit "Lantern Ward Plating"
+	category "Special"
+	thumbnail "outfit/duat shroud plating"
+	"mass" 0
+	"shields" 40000
+	"shield generation" 60
+	"shield energy" 0
+	"hull" 20000
+	"hull repair rate" 40
+	"hull energy" 0
+	"outfit space" 200
+	"weapon capacity" 100
+	"engine capacity" 100
+	"ankh capacity" 200
+	"fuel capacity" 2000
+	description "Mission equipment. Not for sale. Sobek's Serqet carries enough ward plating to shrug off a warship's guns, and only disabling missiles to start a fight with."
+
+outfit "Lantern Practice Gun"
+	category "Special"
+	thumbnail "outfit/veilwing plasma gun"
+	"mass" 0
+	"outfit space" -2
+	"weapon capacity" -2
+	"gun ports" -1
+	weapon
+		sprite "projectile/veilwing plasma bolt"
+			"frame rate" 14
+			"random start frame"
+		sound "mod blaster"
+		"fire effect" "veilwing plasma flare"
+		"hit effect" "veilwing plasma impact"
+		"inaccuracy" 5
+		"velocity" 22
+		"lifetime" 85
+		"reload" 13.33
+		"firing energy" 0
+		"firing heat" 0
+		"shield damage" 38
+		"hull damage" 0
+		"hit force" 40
+	description "A practice round version of the Sting plasma gun, loaded with a weak charge."
+
+ship "Sobek's Teeth Hull"
+	sprite "ship/veilfang"
+		"scale" 0.6
+	thumbnail "thumbnail/veilfang"
+	"administrative cost" 1
+	attributes
+		category "Light Warship"
+		"cost" 3600000
+		"shields" 6000
+		"hull" 3000
+		"hull repair rate" 0.8
+		"hull energy" 0.2
+		"hull heat" 0.1
+		"required crew" 1
+		"bunks" 2
+		"mass" 70
+		"drag" 3.2
+		"heat dissipation" .8
+		"fuel capacity" 200
+		"cargo space" 10
+		"outfit space" 215
+		"weapon capacity" 95
+		"engine capacity" 50
+		"inscrutable" 1
+		"thrust" 10
+		"turn" 350.4
+		weapon
+			"blast radius" 40
+			"shield damage" 320
+			"hull damage" 160
+			"hit force" 400
+	outfits
+		"Lantern Practice Gun" 2
+		"Ankh Missile Launcher"
+		"Ankh Missile" 100
+		"Lantern Ward Plating"
+		"nGVF-CC Fuel Cell"
+		"LP072a Battery Pack"
+		"D23-QP Shield Generator"
+		"X2700 Ion Thruster"
+		"X2200 Ion Steering"
+		"Hyperdrive"
+
+	engine -10 57 0.55
+	engine 10 57 0.55
+	gun -12.15 -22 "Lantern Practice Gun"
+	gun 12.15 -22 "Lantern Practice Gun"
+	gun 0 -9 "Ankh Missile Launcher"
+	leak "leak" 40 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "tiny explosion" 40
+	explode "small explosion" 25
+	explode "medium explosion" 5
+	"final explode" "final explosion small"

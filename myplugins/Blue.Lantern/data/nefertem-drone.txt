@@ -1,0 +1,40 @@
+ship "Shabti"
+	sprite "ship/shabti drone"
+	thumbnail "thumbnail/shabti drone"
+	"administrative cost" 0
+	attributes
+		category "Drone"
+		licenses
+			"Nefertem Cell"
+		"cost" 90000
+		"hull" 900
+		"automaton" 1
+		"mass" 20
+		"drag" .8
+		"thrust" 4
+		"turn" 150
+		"heat dissipation" .9
+		"outfit space" 92
+		"weapon capacity" 40
+		"engine capacity" 28
+		weapon
+			"blast radius" 5
+			"shield damage" 126
+			"hull damage" 253
+			"hit force" 40
+	outfits
+		"Sting Plasma Gun" 2
+		
+		"nGVF-AA Fuel Cell"
+		"Supercapacitor"
+		
+		"X1700 Ion Thruster"
+		"X1200 Ion Steering"
+	
+	engine -8 34 0.8
+	engine 8 34 0.8
+	gun -11 -9 "Sting Plasma Gun"
+	gun 11 -9 "Sting Plasma Gun"
+	explode "tiny explosion" 15
+	description "Shabti are the small carved servants placed in a tomb so the dead never have to labor in the Duat. These carry the same duty with a plasma gun. The Anubis and the Amun-Medjay launch them from their wing bays and they fly their carrier's will without a pilot, and no one aboard counts them as crew."
+	description "	Drones do not come equipped with a hyperdrive. You cannot carry a drone unless you have a ship in your fleet with a drone bay."

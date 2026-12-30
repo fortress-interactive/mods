@@ -1,0 +1,5538 @@
+system "1 Axis"
+	asteroids "small rock" 2 1.32664
+	asteroids "medium rock" 2 1.37816
+	asteroids "large rock" 1 1.26224
+	asteroids "small metal" 1 1.3524
+	asteroids "medium metal" 30 1.7388
+	asteroids "large metal" 2 1.58424
+	minables lead 11 1.54885
+	minables silicon 35 1.47464
+	minables tungsten 2 1.78123
+
+system "10 Pole"
+	asteroids "small rock" 6 4.31984
+	asteroids "medium rock" 8 3.37792
+	asteroids "large rock" 1 3.248
+	asteroids "medium metal" 2 4.5472
+	asteroids "large metal" 1 1.88384
+	minables neodymium 9 2.60144
+	minables silicon 17 1.69688
+
+system "11 Autumn Above"
+	asteroids "small rock" 1 1.65816
+	asteroids "medium rock" 6 1.31712
+	asteroids "large rock" 10 0.8232
+	asteroids "small metal" 1 1.15248
+	asteroids "medium metal" 22 0.75264
+	asteroids "large metal" 2 1.1172
+	minables gold 17 1.25981
+	minables titanium 46 1.22454
+	minables tungsten 8 1.33446
+
+system "11 Spring Below"
+	asteroids "small rock" 7 1.5232
+	asteroids "medium rock" 17 1.6016
+	asteroids "large rock" 5 1.12
+	asteroids "small metal" 4 0.784
+	asteroids "medium metal" 8 1.4784
+	asteroids "large metal" 3 0.8512
+	minables silicon 5 1.55598
+	minables tungsten 32 1.86882
+
+system "12 Autumn Above"
+	asteroids "small rock" 5 0.768
+	asteroids "medium rock" 8 0.636
+	asteroids "large rock" 1 1.704
+	asteroids "small metal" 1 1.212
+	asteroids "medium metal" 7 0.636
+	asteroids "large metal" 1 1.104
+	minables iron 1 0.813808
+	minables lead 1 1.15288
+	minables platinum 4 1.27382
+
+system "14 Pole"
+	asteroids "small rock" 9 1.5616
+	asteroids "medium rock" 1 1.792
+	asteroids "large rock" 2 1.536
+	asteroids "medium metal" 24 1.5488
+	asteroids "large metal" 1 1.8688
+	minables silicon 6 1.99797
+	minables tungsten 13 1.867
+	minables uranium 11 2.11581
+
+system "14 Summer Above"
+	asteroids "small rock" 1 1.2064
+	asteroids "medium rock" 1 1.3624
+	asteroids "large rock" 1 1.56
+	asteroids "small metal" 1 0.8424
+	asteroids "medium metal" 17 0.8216
+	asteroids "large metal" 1 1.1336
+
+system "14 Winter Below"
+	asteroids "small rock" 5 2.43648
+	asteroids "medium rock" 1 1.10592
+	asteroids "large rock" 4 2.35008
+	asteroids "small metal" 1 1.58976
+	asteroids "medium metal" 1 2.22912
+	asteroids "large metal" 1 0.91584
+	minables neodymium 6 1.9161
+	minables titanium 9 2.24648
+
+system "16 Autumn Rising"
+	asteroids "medium rock" 1 1.36552
+	asteroids "large rock" 2 0.91936
+	asteroids "small metal" 1 1.86576
+	asteroids "medium metal" 3 1.78464
+	asteroids "large metal" 1 0.93288
+	minables silicon 2 1.72346
+
+system "3 Axis"
+	asteroids "small rock" 1 0.8778
+	asteroids "medium rock" 8 0.7458
+	asteroids "large rock" 2 0.4686
+	asteroids "small metal" 2 0.9834
+	asteroids "medium metal" 1 0.396
+	asteroids "large metal" 1 0.792
+	minables silicon 20 1.16583
+	minables tungsten 5 1.35234
+
+system "3 Pole"
+	asteroids "small rock" 1 0.71456
+	asteroids "medium rock" 1 1.82336
+	asteroids "large rock" 4 0.924
+	asteroids "small metal" 20 1.25664
+	asteroids "medium metal" 3 0.71456
+	asteroids "large metal" 4 1.7864
+	minables lead 2 1.92379
+	minables silicon 42 1.63337
+
+system "3 Spring Rising"
+	asteroids "small rock" 13 1.99044
+	asteroids "medium rock" 1 1.72368
+	asteroids "large rock" 18 3.078
+	asteroids "small metal" 1 2.23668
+	asteroids "medium metal" 2 2.03148
+	asteroids "large metal" 6 1.4364
+	minables aluminum 26 1.53644
+	minables silicon 2 1.96188
+
+system "4 Axis"
+	asteroids "small rock" 14 1.4904
+	asteroids "medium rock" 8 1.836
+	asteroids "large rock" 4 2.9592
+	asteroids "small metal" 2 3.0672
+	asteroids "medium metal" 4 2.9808
+	asteroids "large metal" 4 2.7216
+	minables aluminum 17 1.75954
+	minables iron 3 1.54534
+
+system "4 Spring Rising"
+	asteroids "small rock" 2 4.35232
+	asteroids "large rock" 2 4.02752
+	asteroids "small metal" 1 4.57968
+	asteroids "medium metal" 8 2.46848
+	asteroids "large metal" 1 3.50784
+	minables iron 16 1.96768
+	minables silver 6 2.231
+
+system "4 Summer Rising"
+	asteroids "small rock" 1 1.26776
+	asteroids "medium rock" 1 3.54016
+	asteroids "large rock" 1 3.44448
+	asteroids "small metal" 1 2.99
+	asteroids "medium metal" 4 3.54016
+	asteroids "large metal" 1 2.24848
+	minables silicon 3 1.86108
+
+system "4 Winter Rising"
+	asteroids "medium rock" 1 0.88088
+	asteroids "large rock" 1 0.37856
+	asteroids "small metal" 14 0.91728
+	asteroids "medium metal" 6 1.0192
+	asteroids "large metal" 1 0.69888
+	minables aluminum 1 1.53064
+	minables copper 3 1.51665
+	minables lead 9 1.59129
+
+system "5 Axis"
+	asteroids "small rock" 1 1.33056
+	asteroids "medium rock" 17 2.18592
+	asteroids "large rock" 1 3.01752
+	asteroids "small metal" 7 2.7324
+	asteroids "medium metal" 8 3.564
+	asteroids "large metal" 6 2.80368
+	minables copper 36 2.22538
+	minables iron 23 1.94724
+
+system "5 Spring Below"
+	asteroids "small rock" 15 2.41488
+	asteroids "medium rock" 3 3.56616
+	asteroids "large rock" 27 1.48824
+	asteroids "small metal" 4 2.41488
+	asteroids "medium metal" 1 1.48824
+	asteroids "large metal" 1 4.12776
+	minables copper 23 2.76104
+	minables silicon 25 2.04573
+	minables titanium 26 2.58471
+
+system "5 Summer Above"
+	asteroids "small rock" 1 1.94432
+	asteroids "medium rock" 3 1.568
+	asteroids "large rock" 1 0.9408
+	asteroids "small metal" 3 1.59936
+	asteroids "medium metal" 1 1.27008
+	asteroids "large metal" 1 2.32064
+	minables copper 3 1.85457
+	minables iron 4 1.89962
+	minables silver 8 2.30469
+
+system "5 Winter Above"
+	asteroids "small rock" 5 1.3104
+	asteroids "medium rock" 7 0.86688
+	asteroids "large rock" 6 1.48176
+	asteroids "small metal" 7 0.52416
+	asteroids "medium metal" 41 0.69552
+	asteroids "large metal" 3 1.06848
+	minables neodymium 15 0.983828
+	minables titanium 12 1.22898
+
+system "7 Autumn Rising"
+	asteroids "small rock" 1 0.5852
+	asteroids "medium rock" 1 0.2552
+	asteroids "large rock" 1 0.4796
+	asteroids "medium metal" 1 0.3564
+	asteroids "large metal" 1 0.286
+	minables aluminum 3 0.815596
+
+system "8 Winter Below"
+	asteroids "small rock" 5 0.57024
+	asteroids "medium rock" 11 0.91872
+	asteroids "large rock" 14 1.41504
+	asteroids "medium metal" 6 0.8448
+	asteroids "large metal" 1 0.93984
+	minables aluminum 12 1.14762
+	minables titanium 2 1.67447
+	minables uranium 11 1.683
+
+system "9 Spring Above"
+	asteroids "medium rock" 7 1.628
+	asteroids "large rock" 1 1.298
+	asteroids "small metal" 20 0.55
+	asteroids "medium metal" 1 1.188
+	asteroids "large metal" 13 1.32
+	minables silicon 50 1.5646
+	minables silver 19 1.34635
+	minables uranium 24 1.02773
+
+system Aaura-Kaska
+	asteroids "medium rock" 2 1.248
+	asteroids "large rock" 1 1.3852
+	asteroids "small metal" 3 1.772
+	asteroids "medium metal" 14 1.6724
+	asteroids "large metal" 3 1.51
+
+system Ablodab
+	asteroids "small rock" 1 0.75348
+	asteroids "large rock" 1 1.55064
+	asteroids "medium metal" 1 1.49604
+	asteroids "large metal" 1 1.13568
+
+system Ablub
+	asteroids "medium rock" 2 0.95472
+	asteroids "large rock" 1 0.99144
+	asteroids "small metal" 1 1.33416
+	asteroids "medium metal" 1 1.13832
+	asteroids "large metal" 1 1.08936
+	minables aluminum 2 1.7621
+	minables iron 2 1.84376
+	minables lead 3 1.73231
+
+system Acamar
+	asteroids "medium rock" 1 0.9408
+	asteroids "large rock" 1 0.59808
+	asteroids "small metal" 1 0.77952
+	asteroids "medium metal" 4 0.91392
+	asteroids "large metal" 2 0.9408
+	minables iron 9 1.22386
+	minables titanium 1 1.36114
+
+system Acapella
+	asteroids "small rock" 1 0.784
+	asteroids "medium rock" 1 0.5384
+	asteroids "large rock" 1 0.7444
+	asteroids "small metal" 1 0.5624
+	asteroids "medium metal" 1 0.7604
+	asteroids "large metal" 1 0.7684
+
+system Achernar
+	asteroids "medium metal" 5 0.74704
+	asteroids "large metal" 1 1.89336
+	minables copper 4 1.57469
+	minables iron 4 1.05638
+	minables titanium 6 1.13248
+
+system Acnanjo
+	asteroids "medium rock" 1 0.592
+	asteroids "large rock" 1 0.472
+	asteroids "large metal" 1 0.384
+	minables aluminum 12 1.2864
+	minables silicon 24 2.564
+	minables silver 11 1.64
+
+system Acrux
+	asteroids "small rock" 16 2.68732
+	asteroids "medium rock" 18 1.3754
+	asteroids "large rock" 3 1.92556
+	asteroids "medium metal" 9 1.73512
+	asteroids "large metal" 4 1.92556
+	minables lead 34 2.35131
+	minables titanium 6 3.67907
+
+system Actannka
+	asteroids "small rock" 2 0.94
+	asteroids "medium rock" 6 0.976
+	asteroids "large rock" 1 1.52
+	asteroids "small metal" 1 1.6
+	asteroids "medium metal" 5 1.496
+	asteroids "large metal" 9 1.32
+	minables iron 11 1.44
+	minables silver 6 2.144
+	minables titanium 4 2.18
+
+system Adhara
+	asteroids "small rock" 1 1.482
+	asteroids "medium rock" 1 2.147
+	asteroids "large rock" 2 2.147
+	asteroids "medium metal" 2 2.85
+	asteroids "large metal" 1 1.995
+	minables silver 1 4.12468
+
+system "Ae Ce L-332"
+	asteroids "large metal" 1 0.84
+	asteroids "medium rock" 2 1.44
+	minables unknown 1 1.08
+
+system "Ae Ce Q-761"
+	asteroids "small rock" 7 0.4988
+	asteroids "medium rock" 15 0.924
+	asteroids "large rock" 1 0.6744
+	asteroids "medium metal" 1 0.7948
+	asteroids "large metal" 1 0.5452
+	minables aluminum 8 1.4024
+	minables copper 8 1.5172
+	minables tungsten 17 0.904
+	minables unknown 4 0.76
+
+system "Ae Il A-3"
+	asteroids "small rock" 1 1.674
+	asteroids "medium rock" 2 2.728
+	asteroids "large rock" 2 2.232
+	asteroids "medium metal" 1 2.48
+	asteroids "large metal" 1 2.8832
+	minables iron 11 1.894
+	minables silver 37 1.2276
+
+system "Ae Il B-11"
+	asteroids "medium rock" 1 2.2572
+	asteroids "large rock" 1 2.1432
+	asteroids "small metal" 2 2.0064
+	asteroids "medium metal" 1 1.3452
+	asteroids "large metal" 1 2.1888
+
+system "Ae Il F-46"
+	asteroids "small rock" 9 1.6432
+	asteroids "medium rock" 4 1.346
+	asteroids "large rock" 1 0.9616
+	asteroids "small metal" 2 1.3808
+	asteroids "large metal" 2 1.1888
+	minables lead 17 0.8992
+
+system "Ae Il G-66"
+	asteroids "large metal" 1 1.1216
+
+system "Ae Il H-24"
+	asteroids "small metal" 1 0.6292
+	asteroids "large metal" 1 0.7568
+
+system "Ae Il I-99"
+	asteroids "small rock" 1 1.3412
+	asteroids "medium rock" 1 1.4192
+	asteroids "large rock" 1 1.8664
+	asteroids "small metal" 2 1.3412
+	asteroids "medium metal" 32 1.3412
+	asteroids "large metal" 9 1.1276
+	minables titanium 1 1.8896
+	minables copper 5 2.1224
+
+system "Ae Il M-77"
+	asteroids "small rock" 15 2.292
+	asteroids "medium rock" 7 2.3828
+	asteroids "large rock" 19 2.9256
+	asteroids "small metal" 1 2.624
+	asteroids "medium metal" 1 2.0208
+	asteroids "large metal" 1 1.8096
+	minables unknown 1 0.96
+
+system "Ae Il O-96"
+	asteroids "small rock" 3 1.4664
+	asteroids "medium rock" 1 1.326
+	asteroids "large rock" 2 0.9672
+	asteroids "small metal" 1 0.936
+	asteroids "medium metal" 1 1.248
+	asteroids "large metal" 1 1.2324
+	minables titanium 3 1.7208
+	minables neodymium 9 2.3096
+
+system Aierena
+	asteroids "small metal" 1 0.768
+	asteroids "medium metal" 1 0.68
+	asteroids "large metal" 1 0.76
+	minables titanium 1 0.752
+	minables lead 2 1.308
+
+system "Aik Kamgatake"
+	asteroids "small rock" 6 0.76
+	asteroids "medium rock" 5 0.8
+	asteroids "large rock" 5 0.688
+	asteroids "small metal" 2 0.696
+	asteroids "medium metal" 4 0.716
+	asteroids "large metal" 8 0.572
+	minables yottrite 1 1.04
+	minables lead 20 0.84
+	minables iron 34 1
+	minables copper 32 1.224
+
+system Aileron
+	asteroids "small rock" 1 1.3452
+	asteroids "medium rock" 4 1.1416
+	asteroids "large rock" 1 1.564
+	asteroids "medium metal" 29 0.9072
+	asteroids "large metal" 4 1.5484
+	minables neodymium 8 1.6552
+
+system Aki'il
+	asteroids "large metal" 9 2
+	asteroids "large rock" 1 4
+	asteroids "medium metal" 20 3.2
+	asteroids "medium rock" 1 2
+	asteroids "small metal" 10 2.4
+	asteroids "small rock" 1 3.2
+
+system Aksek
+	asteroids "small rock" 5 0.268
+	asteroids "medium rock" 11 0.336
+	asteroids "large rock" 3 0.244
+	asteroids "small metal" 1 0.256
+	asteroids "medium metal" 1 0.416
+	asteroids "large metal" 1 0.396
+	minables aluminum 25 0.38
+
+system "Al Dhanab"
+	asteroids "small rock" 13 1.38
+	asteroids "medium rock" 5 0.64032
+	asteroids "large rock" 1 0.64032
+	asteroids "small metal" 19 1.09296
+	asteroids "medium metal" 7 1.656
+	asteroids "large metal" 23 1.28064
+	minables iron 32 1.2808
+	minables silicon 56 1.59243
+	minables tungsten 37 1.46533
+
+system Albaldah
+	asteroids "small rock" 1 3.528
+	asteroids "medium rock" 4 2.16
+	asteroids "large rock" 2 2.808
+	asteroids "medium metal" 17 1.272
+	asteroids "large metal" 1 1.68
+	minables iron 20 1.72866
+	minables lead 28 2.10726
+	minables titanium 21 2.95093
+
+system Albireo
+	asteroids "small rock" 1 1.428
+	asteroids "medium rock" 1 1.01864
+	asteroids "large rock" 1 1.26616
+	asteroids "medium metal" 10 0.79968
+	asteroids "large metal" 2 1.40896
+
+system Alcyone
+	asteroids "small rock" 1 0.648
+	asteroids "medium rock" 3 0.52704
+	asteroids "large rock" 3 0.432
+	asteroids "medium metal" 2 1.01088
+	asteroids "large metal" 1 0.82944
+	minables copper 5 1.1806
+
+system Aldebaran
+	asteroids "large metal" 1 1.13288
+
+system Alderamin
+	asteroids "small rock" 1 3.81888
+	asteroids "medium rock" 1 3.42576
+	asteroids "large rock" 1 4.15584
+	asteroids "small metal" 17 3.98736
+	asteroids "medium metal" 6 3.98736
+	asteroids "large metal" 12 2.97648
+
+system Aldhibain
+	asteroids "small rock" 1 1.0296
+	asteroids "medium rock" 1 0.82368
+	asteroids "large rock" 1 1.64736
+	asteroids "small metal" 8 1.53648
+	asteroids "medium metal" 14 1.53648
+	asteroids "large metal" 1 2.10672
+	minables iron 5 2.67531
+	minables silicon 11 2.04548
+	minables titanium 10 1.67624
+
+system Algenib
+	asteroids "large metal" 1 2.69568
+
+system Algieba
+	asteroids "small rock" 1 2.8944
+	asteroids "medium rock" 1 1.4904
+	asteroids "large rock" 1 2.0952
+	asteroids "small metal" 1 1.4256
+	asteroids "medium metal" 1 1.7928
+	asteroids "large metal" 1 2.2896
+	minables lead 5 2.56803
+	minables silicon 4 4.1516
+	minables titanium 2 3.53437
+
+system Algol
+	asteroids "large metal" 1 0.54
+
+system Algorel
+	asteroids "small rock" 1 1.2376
+	asteroids "medium rock" 1 0.8568
+	asteroids "large rock" 1 0.7072
+	asteroids "small metal" 1 1.9992
+	asteroids "medium metal" 15 1.3736
+	asteroids "large metal" 5 1.36
+
+system Alheka
+	asteroids "small rock" 1 2.496
+	asteroids "medium rock" 2 3.9624
+	asteroids "large rock" 1 3.5568
+	asteroids "small metal" 3 3.276
+	asteroids "medium metal" 9 4.5864
+	asteroids "large metal" 2 3.0264
+	minables lead 16 5.51984
+	minables tungsten 10 5.34704
+
+system Alhena
+	asteroids "small rock" 4 3.51624
+	asteroids "medium rock" 3 2.392
+	asteroids "large rock" 1 2.55944
+	asteroids "medium metal" 1 2.22456
+	asteroids "large metal" 1 2.67904
+	minables iron 2 3.43092
+	minables lead 1 5.78292
+	minables uranium 2 3.00452
+
+system Alioth
+	asteroids "small metal" 1 1.63328
+	asteroids "medium metal" 1 1.6192
+	asteroids "large metal" 1 1.50656
+	minables copper 1 1.7778
+
+system Alkaid
+	asteroids "medium rock" 1 2.08656
+	asteroids "large rock" 1 1.25856
+	asteroids "medium metal" 3 1.58976
+	asteroids "large metal" 1 1.95408
+	minables neodymium 3 1.74485
+
+system Almaaz
+	asteroids "small rock" 7 1.9278
+	asteroids "medium rock" 3 2.63088
+	asteroids "large rock" 7 1.74636
+	asteroids "small metal" 1 1.45152
+	asteroids "large metal" 1 2.90304
+	minables iron 7 3.12724
+	minables silicon 6 3.82811
+	minables silver 4 2.51742
+
+system Almach
+	asteroids "small rock" 21 0.91052
+	asteroids "medium rock" 11 0.60112
+	asteroids "large rock" 9 0.64532
+	asteroids "small metal" 4 0.5746
+	asteroids "medium metal" 1 1.22876
+	asteroids "large metal" 1 0.60996
+	minables iron 2 1.1511
+	minables lead 2 1.27055
+	minables silicon 30 0.98902
+
+system Alnair
+	asteroids "small rock" 4 2.73
+	asteroids "medium rock" 48 1.742
+	asteroids "large rock" 4 3.328
+	asteroids "medium metal" 7 2.678
+	asteroids "large metal" 6 2.288
+	minables aluminum 11 3.58262
+	minables lead 74 2.57853
+	minables platinum 6 3.84752
+
+system Alnasl
+	asteroids "medium rock" 1 0.59136
+	asteroids "large rock" 1 1.40448
+	asteroids "small metal" 3 1.28832
+	asteroids "medium metal" 2 1.34112
+	asteroids "large metal" 1 0.70752
+	minables aluminum 4 1.41534
+	minables iron 2 1.84796
+
+system Alnilam
+	asteroids "small rock" 1 0.8664
+	asteroids "medium rock" 6 0.6498
+	asteroids "large rock" 1 1.2768
+	asteroids "small metal" 8 0.627
+	asteroids "medium metal" 3 1.3338
+	asteroids "large metal" 2 1.3452
+	minables aluminum 13 1.04008
+	minables iron 4 0.914524
+	minables silicon 15 1.18855
+
+system Alnitak
+	asteroids "small rock" 1 2.175
+	asteroids "medium rock" 5 1.875
+	asteroids "large rock" 3 3.7
+	asteroids "small metal" 7 2.6
+	asteroids "medium metal" 8 2.7
+	asteroids "large metal" 2 1.6
+
+system Alniyat
+	asteroids "small rock" 4 4.1472
+	asteroids "medium rock" 30 2.4624
+	asteroids "large rock" 7 1.782
+	asteroids "small metal" 1 3.6288
+	asteroids "medium metal" 1 1.9764
+	asteroids "large metal" 1 1.782
+	minables aluminum 1 3.20112
+
+system "Alpha Arae"
+	asteroids "small rock" 1 0.5208
+	asteroids "medium rock" 5 1.2516
+	asteroids "large rock" 6 0.7896
+	asteroids "small metal" 7 0.8232
+	asteroids "medium metal" 4 0.672
+	asteroids "large metal" 2 0.7728
+	minables silicon 10 1.52298
+
+system "Alpha Centauri"
+	asteroids "small rock" 1 0.7776
+	asteroids "medium rock" 1 2.016
+	asteroids "large rock" 1 0.72
+	asteroids "medium metal" 2 1.7712
+	asteroids "large metal" 1 1.2672
+	minables copper 1 2.0319
+	minables lead 4 2.45287
+
+system "Alpha Hydri"
+	asteroids "medium rock" 1 2.9868
+	asteroids "large rock" 1 2.85
+	asteroids "large metal" 1 3.1008
+
+system Alphard
+	asteroids "small rock" 1 3.11584
+	asteroids "medium rock" 7 3.52352
+	asteroids "large rock" 1 2.99936
+	asteroids "small metal" 1 2.15488
+	asteroids "medium metal" 17 4.10592
+	asteroids "large metal" 1 2.79552
+	minables aluminum 22 6.32348
+	minables lead 16 7.45504
+	minables titanium 14 6.25832
+
+system Alphecca
+	asteroids "large metal" 1 1.73184
+
+system Alpheratz
+	asteroids "small rock" 2 2.176
+	asteroids "medium rock" 1 1.648
+	asteroids "large rock" 1 1.392
+	asteroids "small metal" 1 0.912
+	asteroids "medium metal" 1 1.552
+	asteroids "large metal" 1 1.52
+	minables lead 2 2.63447
+	minables silicon 5 2.33495
+
+system Alpherg
+	asteroids "medium rock" 1 1.188
+	asteroids "small metal" 1 1.278
+
+system Altair
+	asteroids "large metal" 1 1.86992
+
+system Aludra
+	asteroids "small rock" 1 1.53576
+	asteroids "large rock" 1 0.99144
+	asteroids "small metal" 1 2.85768
+	asteroids "large metal" 1 1.3608
+	minables copper 2 1.50828
+	minables neodymium 2 2.06955
+	minables silicon 2 1.88203
+
+system Anax
+	asteroids "small rock" 1 0.2776
+	asteroids "large rock" 1 0.2368
+	asteroids "small metal" 1 1.1732
+	asteroids "medium metal" 1 0.8684
+	asteroids "large metal" 1 0.8004
+	minables iron 24 1.6492
+	minables silicon 24 0.8888
+	minables aluminum 18 1.7532
+	minables copper 60 2.4924
+	minables silver 36 4.9248
+	minables titanium 18 2.4852
+	minables tungsten 12 3.2528
+	minables uranium 15 1.4896
+
+system Anbrim
+	asteroids "small rock" 1 1.4
+	asteroids "medium rock" 13 1.04
+	asteroids "large rock" 5 1.56
+	asteroids "small metal" 1 1.04
+	asteroids "medium metal" 8 1.36
+	asteroids "large metal" 2 1.04
+	minables silicon 2 2.48
+	minables uranium 2 2.2
+	minables yottrite 3 2.68
+
+system "Ancient Hope"
+	asteroids "small rock" 3 3.25496
+	asteroids "medium rock" 2 2.10772
+	asteroids "large rock" 1 1.97432
+	asteroids "large metal" 1 3.41504
+	minables aluminum 6 1.74144
+	minables uranium 1 2.73243
+
+system Ankaa
+	asteroids "medium rock" 1 0.8064
+	asteroids "large rock" 1 0.6656
+	asteroids "small metal" 1 1.7408
+	asteroids "medium metal" 1 0.8704
+	asteroids "large metal" 1 1.1648
+	minables aluminum 1 1.29519
+	minables silicon 1 1.2596
+
+system Answer
+	asteroids "medium rock" 1 2.5116
+	asteroids "large rock" 1 2.6312
+	asteroids "small metal" 3 2.72688
+	asteroids "medium metal" 6 2.72688
+	asteroids "large metal" 5 3.42056
+	minables copper 7 1.4332
+	minables neodymium 6 2.09251
+	minables tungsten 18 2.1773
+
+system Antares
+	asteroids "small rock" 2 1.54224
+	asteroids "medium rock" 3 0.756
+	asteroids "large rock" 1 1.23984
+	asteroids "small metal" 1 1.27008
+	asteroids "medium metal" 1 1.23984
+	asteroids "large metal" 1 2.07144
+	minables iron 1 2.04704
+	minables lead 8 1.22816
+	minables silicon 8 1.7525
+
+system Antevorta
+	asteroids "small rock" 1 0.65088
+	asteroids "medium rock" 3 0.51264
+	asteroids "large rock" 1 0.44352
+	asteroids "small metal" 1 0.46656
+	asteroids "medium metal" 1 0.58176
+	asteroids "large metal" 1 0.52992
+	minables silicon 4 0.838492
+
+system Anthem
+	asteroids "medium rock" 3 0.9548
+	asteroids "large rock" 1 0.8456
+	asteroids "small metal" 2 0.9276
+	asteroids "medium metal" 3 0.8456
+	asteroids "large metal" 2 1.1868
+	minables copper 5 1.1748
+
+system Ap'arak
+	asteroids "medium rock" 1 2.9532
+	asteroids "large rock" 1 1.794
+	asteroids "medium metal" 1 3.1188
+	asteroids "large metal" 1 2.1528
+	minables silicon 2 3.82267
+
+system Apeiron
+	asteroids "small rock" 9 1.5392
+	asteroids "medium rock" 1 2.5652
+	asteroids "large rock" 2 2.052
+	asteroids "small metal" 1 2.376
+	asteroids "medium metal" 1 1.4312
+	asteroids "large metal" 1 1.836
+	minables silver 3 1.8864
+	minables lead 3 1.8676
+	minables aluminum 6 2.112
+
+system Ar-40
+	asteroids "medium rock" 1 0.6432
+	asteroids "large rock" 1 0.5856
+	asteroids "small metal" 1 0.5376
+	asteroids "medium metal" 1 0.5664
+	asteroids "large metal" 1 0.912
+	minables silver 3 1.1036
+
+system Arche
+	asteroids "small rock" 1 2.376
+	asteroids "medium rock" 1 1.464
+	asteroids "large rock" 1 1.392
+	asteroids "small metal" 1 2.4
+	asteroids "medium metal" 1 1.944
+	asteroids "large metal" 1 2.184
+	minables silver 6 1.4424
+	minables gold 6 3.3972
+	minables platinum 6 2.5212
+
+system Arcturus
+	asteroids "small rock" 1 1.144
+	asteroids "medium rock" 1 1.0032
+	asteroids "large rock" 1 0.9152
+	asteroids "small metal" 1 1.2936
+	asteroids "medium metal" 1 0.7392
+	asteroids "large metal" 1 0.7568
+	minables copper 2 1.4567
+	minables lead 5 1.67795
+	minables silicon 3 1.04833
+
+system Arculus
+	asteroids "medium rock" 1 0.242664
+	asteroids "large metal" 1 0.536668
+
+system Arneb
+	asteroids "large rock" 1 2.1222
+	asteroids "small metal" 1 2.0898
+	asteroids "medium metal" 2 1.8954
+	asteroids "large metal" 1 2.4138
+
+system As-75
+	asteroids "small rock" 1 0.8912
+	minables iron 3 1.8996
+
+system Ascella
+	asteroids "small rock" 1 0.53312
+	asteroids "medium rock" 52 0.62832
+	asteroids "large rock" 1 0.6188
+	asteroids "small metal" 1 0.8092
+	asteroids "medium metal" 17 0.476
+	asteroids "large metal" 1 1.07576
+	minables silicon 33 0.698352
+	minables titanium 34 1.16533
+	minables uranium 23 1.07387
+
+system Asikafarnut
+	asteroids "small rock" 1 1.65312
+	asteroids "medium rock" 1 1.8144
+	asteroids "large rock" 1 0.8736
+	asteroids "medium metal" 1 0.69888
+	asteroids "large metal" 1 1.80096
+	minables lead 2 1.76563
+
+system Asio
+	asteroids "small rock" 1 1.04
+	asteroids "large rock" 1 1.2
+	asteroids "small metal" 2 1.2
+	asteroids "medium metal" 2 1.652
+	asteroids "large metal" 1 1.68
+	minables iron 7 0.72
+	minables lead 3 0.904
+
+system Aspidiske
+	asteroids "large metal" 1 1.49688
+
+system Atik
+	asteroids "small rock" 7 0.796
+	asteroids "medium rock" 9 0.628
+	asteroids "large rock" 2 0.432
+	asteroids "small metal" 7 0.504
+	asteroids "medium metal" 15 0.768
+	asteroids "large metal" 3 0.54
+	minables platinum 14 1.12
+	minables tungsten 29 1.16
+	minables gold 24 1.44
+	minables uranium 15 1.52
+
+system Atria
+	asteroids "small rock" 4 0.9504
+	asteroids "medium rock" 3 1.1124
+	asteroids "large rock" 7 1.5552
+	asteroids "small metal" 1 1.3716
+	asteroids "medium metal" 5 1.08
+	asteroids "large metal" 1 0.5724
+	minables aluminum 11 2.2539
+	minables iron 17 2.38195
+	minables silicon 16 1.94205
+
+system Auhru
+	asteroids "large rock" 1 1.28
+	asteroids "small metal" 6 1.16
+	asteroids "large metal" 3 0.96
+
+system Avior
+	asteroids "medium rock" 2 2.835
+	asteroids "large rock" 1 2.31336
+	asteroids "medium metal" 1 2.35872
+	asteroids "large metal" 1 2.99376
+	minables neodymium 1 4.05832
+	minables titanium 1 3.89944
+	minables tungsten 1 4.2714
+
+system "Avo Chigo"
+	asteroids "small rock" 3 2.184
+	asteroids "medium rock" 2 2.928
+	asteroids "large rock" 1 2.904
+	asteroids "small metal" 7 2.4
+	asteroids "medium metal" 2 2.496
+	asteroids "large metal" 6 3.6
+
+system Axiom
+	asteroids "small rock" 1 2.15
+	asteroids "large rock" 1 1.7248
+	asteroids "small metal" 1 1.3752
+	asteroids "medium metal" 1 2.2752
+	asteroids "large metal" 1 2.4248
+
+system Aya'k'k
+	asteroids "small rock" 1 0.76608
+	asteroids "medium rock" 24 0.77616
+	asteroids "large rock" 2 0.54432
+	asteroids "small metal" 1 0.8064
+	asteroids "medium metal" 18 1.512
+	asteroids "large metal" 19 0.62496
+	minables iron 19 1.30694
+
+system B-11
+	asteroids "small rock" 1 1.2556
+	asteroids "small metal" 1 1.0852
+
+system Ballad
+	asteroids "medium rock" 1 1.0092
+	asteroids "large rock" 1 1.0232
+	asteroids "small metal" 1 1.2276
+	asteroids "medium metal" 10 0.7092
+	asteroids "large metal" 5 0.8184
+	minables silver 1 1.4976
+	minables copper 1 1.5676
+
+system Be-9
+	asteroids "medium rock" 1 2.0464
+	asteroids "large rock" 1 1.9812
+	minables platinum 18 4.542
+	minables gold 9 3.8264
+
+system Beginning
+	asteroids "small rock" 2 2.79552
+	asteroids "medium rock" 2 2.11848
+	asteroids "large rock" 9 1.92192
+	asteroids "small metal" 1 2.03112
+	asteroids "medium metal" 1 2.8392
+	asteroids "large metal" 4 2.00928
+	minables lead 1 1.79826
+
+system Belenos
+	asteroids "small rock" 1 0.4752
+	asteroids "large rock" 1 0.3908
+	asteroids "small metal" 1 0.3908
+	asteroids "medium metal" 1 0.3484
+
+system Bellatrix
+	asteroids "small rock" 1 1.93752
+	asteroids "medium rock" 1 3.588
+	asteroids "large rock" 1 2.29632
+	asteroids "small metal" 1 1.3156
+	asteroids "medium metal" 6 3.3488
+	asteroids "large metal" 4 3.13352
+	minables silicon 16 3.45784
+
+system Belonging
+	asteroids "medium metal" 1 1.39392
+	asteroids "large metal" 1 1.65888
+
+system Belug
+	asteroids "small rock" 1 2.17728
+	asteroids "medium rock" 5 1.54224
+	asteroids "large rock" 1 2.31336
+	asteroids "small metal" 2 3.26592
+	asteroids "medium metal" 22 3.402
+	asteroids "large metal" 1 1.72368
+	minables aluminum 34 1.76084
+	minables titanium 1 2.01304
+	minables uranium 4 2.688
+
+system Belugt
+	asteroids "small rock" 2 1.341
+	asteroids "medium rock" 3 0.801
+	asteroids "large rock" 14 0.927
+	asteroids "medium metal" 24 1.089
+	asteroids "large metal" 2 1.242
+	minables aluminum 37 1.05386
+	minables lead 14 1.61258
+
+system "Beta Lupi"
+	asteroids "small rock" 2 1.65088
+	asteroids "medium rock" 25 0.89936
+	asteroids "large rock" 3 1.02256
+	asteroids "small metal" 1 1.44144
+	asteroids "medium metal" 1 0.97328
+	asteroids "large metal" 5 1.37984
+	minables gold 4 1.46099
+	minables lead 39 1.36446
+	minables silicon 4 1.41693
+
+system Betelgeuse
+	asteroids "medium rock" 4 0.744
+	asteroids "large rock" 1 0.66
+	asteroids "small metal" 16 1.08
+	asteroids "medium metal" 4 1.272
+	asteroids "large metal" 11 1.752
+	minables lead 43 2.42144
+	minables silicon 25 1.62192
+	minables silver 4 1.46356
+
+system Billow
+	asteroids "large metal" 1 0.7644
+
+system Bloptab
+	asteroids "small rock" 1 1.764
+	asteroids "medium rock" 2 1.44
+	asteroids "large rock" 2 1.116
+	asteroids "small metal" 11 1.692
+	asteroids "medium metal" 4 1.272
+	asteroids "large metal" 1 1.548
+	minables silicon 14 1.74084
+	minables titanium 10 2.71069
+	minables tungsten 8 1.68041
+
+system Blubipad
+	asteroids "small rock" 1 1.6
+	asteroids "medium rock" 3 2.22
+	asteroids "large rock" 1 2
+	asteroids "medium metal" 1 2.54
+	asteroids "large metal" 2 2.44
+	minables silver 7 2.32299
+
+system Blugtad
+	asteroids "small rock" 2 3.7908
+	asteroids "medium rock" 10 1.8792
+	asteroids "large rock" 2 3.8232
+	asteroids "small metal" 2 2.43
+	asteroids "medium metal" 3 4.6656
+	asteroids "large metal" 1 3.1104
+	minables lead 6 1.843
+	minables platinum 2 2.79288
+	minables silver 2 2.35052
+
+system Boral
+	asteroids "small rock" 1 0.99008
+	asteroids "medium rock" 25 1.768
+	asteroids "large rock" 2 1.99784
+	asteroids "small metal" 19 0.95472
+	asteroids "medium metal" 1 2.08624
+	asteroids "large metal" 2 1.83872
+	minables aluminum 6 1.6046
+	minables titanium 30 2.75713
+
+system "Bore Fah"
+	asteroids "small rock" 6 1.23648
+	asteroids "medium rock" 22 2.33772
+	asteroids "large rock" 5 1.68084
+	asteroids "small metal" 1 1.8354
+	asteroids "medium metal" 5 1.75812
+	asteroids "large metal" 1 1.95132
+	minables aluminum 12 2.20496
+	minables lead 26 2.40402
+	minables titanium 8 2.61012
+
+system "Bosuno Le"
+	asteroids "small rock" 6 1.82896
+	asteroids "medium rock" 4 1.57136
+	asteroids "large rock" 1 1.8032
+	asteroids "small metal" 2 2.1896
+	asteroids "large metal" 11 3.37456
+
+system "Bote Asu"
+	asteroids "small rock" 2 2.19032
+	asteroids "medium rock" 12 1.65528
+	asteroids "large rock" 1 1.45464
+	asteroids "small metal" 12 1.8392
+	asteroids "medium metal" 19 0.90288
+	asteroids "large metal" 1 1.62184
+	minables iron 12 2.82362
+	minables titanium 9 1.90881
+
+system Br-80
+	asteroids "small rock" 1 0.644
+	asteroids "large rock" 1 0.9532
+	asteroids "small metal" 1 0.876
+	asteroids "large metal" 1 1.172
+	minables gold 4 2.126
+
+system "Bright Void"
+	asteroids "small rock" 1 1.03968
+	asteroids "medium rock" 2 1.58688
+	asteroids "large rock" 1 2.28
+	asteroids "small metal" 1 2.17056
+	asteroids "medium metal" 2 2.1888
+	asteroids "large metal" 1 1.62336
+
+system "Broken Bowl"
+	asteroids "medium rock" 4 0.9108
+	asteroids "large rock" 1 1.2052
+	asteroids "medium metal" 5 0.8924
+	asteroids "large metal" 1 0.598
+	minables aluminum 1 1.21599
+
+system "Bunri Lemeta"
+	asteroids "small rock" 1 0.35152
+	asteroids "medium rock" 5 0.676
+	asteroids "large rock" 2 0.75712
+	asteroids "small metal" 4 0.62868
+	asteroids "medium metal" 5 0.3718
+	asteroids "large metal" 3 0.38532
+
+system C-12
+	asteroids "small rock" 1 1.5456
+	asteroids "small metal" 1 1.494
+
+system Ca-40
+	asteroids "small rock" 1 1.8576
+	asteroids "large rock" 2 1.404
+	asteroids "small metal" 1 1.4256
+	asteroids "large metal" 1 1.4688
+	minables titanium 2 2.1552
+	minables copper 8 1.7444
+
+system Caeculus
+	asteroids "small rock" 1 0.22816
+	asteroids "medium rock" 1 0.3312
+	asteroids "large rock" 1 0.28704
+	asteroids "small metal" 5 0.5152
+	asteroids "medium metal" 3 0.34224
+	asteroids "large metal" 7 0.24288
+	minables silicon 19 0.409328
+
+system Canopus
+	asteroids "large metal" 1 2.73056
+
+system Cantata
+	asteroids "small rock" 4 0.4912
+	asteroids "medium rock" 1 0.3064
+	asteroids "large rock" 4 0.3432
+	asteroids "small metal" 3 0.38
+	asteroids "medium metal" 1 0.338
+	asteroids "large metal" 1 0.528
+	minables titanium 1 0.6384
+
+system Capella
+	asteroids "small rock" 35 0.84816
+	asteroids "medium rock" 12 0.5928
+	asteroids "large rock" 2 0.94848
+	asteroids "small metal" 2 0.74784
+	asteroids "medium metal" 1 1.17648
+	asteroids "large metal" 3 0.51984
+	minables iron 40 1.05253
+	minables lead 23 1.05838
+	minables silver 4 1.21798
+
+system Caph
+	asteroids "small rock" 4 1.656
+	asteroids "medium rock" 3 1.17
+	asteroids "large rock" 21 1.44
+	asteroids "small metal" 2 2.412
+	asteroids "medium metal" 10 1.386
+	asteroids "large metal" 14 2.538
+	minables lead 21 3.02278
+	minables tungsten 63 2.65114
+	minables uranium 6 2.98871
+
+system Cardax
+	asteroids "small rock" 5 2.17464
+	asteroids "medium rock" 3 1.5912
+	asteroids "large rock" 6 1.25528
+	asteroids "medium metal" 4 1.5912
+	asteroids "large metal" 2 2.58128
+	minables aluminum 4 3.41336
+	minables lead 1 3.08073
+
+system Cardea
+	asteroids "small rock" 1 0.4284
+	asteroids "medium rock" 7 0.48552
+	asteroids "large rock" 5 0.29988
+	asteroids "small metal" 2 0.65688
+	asteroids "medium metal" 4 0.4284
+	asteroids "large metal" 1 0.69972
+	minables silicon 14 0.540384
+	minables titanium 14 0.827852
+
+system Castor
+	asteroids "small rock" 1 1.40616
+	asteroids "medium rock" 2 1.95048
+	asteroids "large rock" 2 3.10716
+	asteroids "small metal" 1 3.0618
+	asteroids "medium metal" 5 2.6082
+	asteroids "large metal" 1 2.58552
+	minables aluminum 1 3.03696
+	minables lead 1 5.1158
+	minables silicon 6 4.42576
+
+system Cebalrai
+	asteroids "small rock" 1 1.8
+	asteroids "medium rock" 2 0.708
+	asteroids "large rock" 4 1.452
+	asteroids "small metal" 1 1.656
+	asteroids "medium metal" 3 1.548
+	asteroids "large metal" 4 1.26
+	minables gold 1 1.55038
+	minables silicon 10 2.20542
+
+system Celeborim
+	asteroids "small rock" 1 1.56
+	asteroids "medium rock" 1 1.78464
+	asteroids "large rock" 1 1.48512
+	asteroids "small metal" 4 1.7472
+	asteroids "medium metal" 1 1.83456
+	asteroids "large metal" 4 1.02336
+	minables iron 5 2.41533
+	minables silicon 2 2.64878
+
+system Chikatip
+	asteroids "small rock" 22 1.7986
+	asteroids "medium rock" 12 1.12608
+	asteroids "large rock" 1 1.15736
+	asteroids "small metal" 4 1.0166
+	asteroids "medium metal" 18 1.07916
+	asteroids "large metal" 4 1.62656
+	minables lead 2 2.13658
+	minables silicon 1 1.94769
+	minables silver 15 2.0206
+
+system Chimitarp
+	asteroids "small rock" 1 1.0868
+	asteroids "medium rock" 21 1.62184
+	asteroids "large rock" 1 1.88936
+	asteroids "small metal" 1 2.37424
+	asteroids "medium metal" 13 2.30736
+	asteroids "large metal" 3 1.27072
+	minables silicon 45 3.04972
+
+system Chirr'ay'akai
+	asteroids "large rock" 1 1.5048
+	asteroids "small metal" 1 1.1856
+	asteroids "medium metal" 1 2.2192
+	asteroids "large metal" 1 1.2616
+
+system Chorale
+	asteroids "large metal" 1 1.2268
+
+system Chornifath
+	asteroids "small rock" 1 2.79104
+	asteroids "medium rock" 2 2.9792
+	asteroids "large rock" 1 3.19872
+	asteroids "small metal" 1 2.41472
+	asteroids "medium metal" 1 3.79456
+	asteroids "large metal" 1 2.00704
+
+system Chy'chra
+	asteroids "small rock" 1 1.52076
+	asteroids "medium rock" 1 2.00564
+	asteroids "large rock" 1 1.2122
+	asteroids "medium metal" 2 2.755
+	asteroids "large metal" 2 2.07176
+	minables tungsten 2 2.8207
+
+system Chyyra-Osolaa
+	asteroids "large rock" 2 0.4
+	asteroids "small rock" 1 0.4
+
+system Citadelle
+	asteroids "small rock" 6 0.5616
+	asteroids "medium rock" 1 0.496
+	asteroids "large rock" 3 0.8236
+	asteroids "small metal" 1 0.5148
+	asteroids "medium metal" 5 0.4868
+	asteroids "large metal" 1 0.6644
+	minables iron 6 0.68
+	minables lead 7 1.16
+
+system Cl-35
+	asteroids "small rock" 1 0.4216
+	asteroids "small metal" 1 0.5984
+
+system Clepsydra
+	asteroids "small rock" 1 0.3952
+	asteroids "medium rock" 1 0.3328
+	asteroids "large rock" 1 0.4836
+	asteroids "small metal" 1 0.3328
+	asteroids "medium metal" 1 0.5044
+	asteroids "large metal" 1 0.5148
+	minables aluminum 3 0.6052
+	minables yottrite 4 2.8
+
+system Clip
+	asteroids "large metal" 1 1.2724
+	minables uranium 1 1.2488
+
+system Coluber
+	asteroids "small rock" 1 0.84084
+	asteroids "medium rock" 4 0.73164
+	asteroids "large rock" 4 1.60524
+	asteroids "small metal" 2 1.51788
+	asteroids "medium metal" 1 0.95004
+	asteroids "large metal" 25 0.68796
+
+system Companion
+	asteroids "small rock" 4 3.306
+	asteroids "medium rock" 1 3.538
+	asteroids "large rock" 1 3.538
+	asteroids "small metal" 1 3.886
+	asteroids "medium metal" 6 1.566
+	asteroids "large metal" 1 1.653
+	minables aluminum 2 2.14676
+	minables silicon 7 1.96836
+
+system Concerto
+	asteroids "small rock" 1 0.694
+	asteroids "medium rock" 1 0.744
+	asteroids "large rock" 1 0.4764
+	asteroids "large metal" 1 0.6856
+	minables iron 24 0.9748
+
+system Convector
+	asteroids "small rock" 1 0.722
+	asteroids "medium rock" 3 0.529468
+	asteroids "large rock" 1 0.529468
+	asteroids "medium metal" 1 0.722
+	minables iron 2 0.971604
+	minables silicon 2 0.73264
+
+system "Cor Caroli"
+	asteroids "small rock" 5 1.29888
+	asteroids "medium rock" 4 0.59136
+	asteroids "large rock" 1 1.09824
+	asteroids "small metal" 1 0.9504
+	asteroids "medium metal" 1 0.62304
+	asteroids "large metal" 2 0.55968
+	minables aluminum 2 1.19592
+	minables platinum 2 1.51804
+	minables uranium 4 1.14946
+
+system Corporeal
+	asteroids "medium rock" 1 0.832
+	asteroids "large rock" 1 0.8008
+	asteroids "small metal" 2 1.0088
+	asteroids "medium metal" 3 0.8424
+	asteroids "large metal" 1 0.6136
+	minables titanium 8 0.8916
+	minables lead 11 1.694
+
+system Cotpoxi
+	asteroids "small rock" 2 1.36
+	asteroids "medium rock" 2 1.36
+	asteroids "large rock" 1 0.828
+	asteroids "small metal" 1 1.156
+	asteroids "medium metal" 1 0.976
+	asteroids "large metal" 1 0.84
+	minables silver 7 1.74
+	minables copper 8 2.292
+
+system Cshudlye
+	asteroids "medium rock" 25 2
+	asteroids "large rock" 1 1.76
+	asteroids "small metal" 30 1.68
+	asteroids "medium metal" 10 2.8
+	asteroids "large metal" 7 2.452
+	minables titanium 10 3.88
+	minables lead 20 2.656
+	minables tungsten 16 3.7
+
+system "Cura Dic"
+	asteroids "small rock" 2 1.8304
+	asteroids "medium rock" 5 2.1872
+	asteroids "large rock" 5 2.1872
+
+system Current
+	asteroids "small rock" 1 0.8976
+	asteroids "medium rock" 2 0.9248
+	asteroids "large rock" 1 1.3192
+	asteroids "small metal" 2 0.8568
+	asteroids "medium metal" 1 1.2648
+	asteroids "large metal" 2 0.9248
+	minables lead 16 1.4132
+
+system Currus
+	asteroids "small rock" 4 0.3872
+	asteroids "medium rock" 4 0.5632
+	asteroids "large rock" 1 0.4152
+	asteroids "large metal" 1 0.4224
+	minables titanium 14 0.7004
+
+system Cusp
+	asteroids "small rock" 2 0.76
+	asteroids "medium rock" 1 1.2008
+	asteroids "large rock" 1 0.8968
+	asteroids "medium metal" 1 1.14
+	asteroids "large metal" 1 1.0488
+	minables aluminum 3 1.5824
+	minables silver 3 1.298
+	minables uranium 3 1.4936
+
+system "Da Ent"
+	asteroids "small rock" 6 0.5202
+	asteroids "medium rock" 4 1.2852
+	asteroids "large rock" 32 1.377
+	asteroids "medium metal" 5 1.3668
+	asteroids "large metal" 5 0.5712
+	minables lead 85 2.11816
+	minables silicon 4 1.67974
+
+system "Da Lest"
+	asteroids "small rock" 1 1.476
+	asteroids "medium rock" 1 1.668
+	asteroids "large rock" 1 1.32
+	asteroids "small metal" 1 1.452
+	asteroids "medium metal" 20 0.816
+	asteroids "large metal" 5 1.776
+	minables silicon 35 2.06232
+	minables titanium 12 1.26658
+	minables uranium 5 1.56217
+
+system Dabih
+	asteroids "small rock" 1 1.3824
+	asteroids "medium rock" 2 1.1904
+	asteroids "large rock" 1 1.1136
+	asteroids "large metal" 1 0.7392
+
+system Danoa
+	asteroids "small rock" 5 0.97
+	asteroids "medium rock" 55 0.86
+	asteroids "large rock" 8 0.91
+	asteroids "small metal" 2 0.75
+	asteroids "medium metal" 3 0.86
+	asteroids "large metal" 3 0.52
+	minables copper 47 1.14116
+	minables silicon 20 0.93872
+	minables titanium 3 1.5576
+
+system "Dark Hills"
+	asteroids "small rock" 3 1.39776
+	asteroids "medium rock" 1 1.93536
+	asteroids "large rock" 2 1.98144
+	asteroids "small metal" 1 1.13664
+	asteroids "medium metal" 2 0.768
+	asteroids "large metal" 2 1.65888
+	minables gold 2 2.15868
+	minables iron 4 1.92909
+
+system Debrugt
+	asteroids "large metal" 1 1.24416
+
+system Delia
+	asteroids "large metal" 2 3.6
+	asteroids "large rock" 2 2
+	asteroids "medium metal" 1 2
+	asteroids "medium rock" 6 2.4
+	asteroids "small metal" 1 3.2
+	asteroids "small rock" 15 2.4
+	minables copper 1 2.8
+	minables lead 3 4.8
+	minables tungsten 3 4.4
+
+system "Delta Capricorni"
+	asteroids "small rock" 1 3.8976
+	asteroids "medium rock" 11 5.0064
+	asteroids "large rock" 2 4.032
+	asteroids "medium metal" 2 4.704
+	asteroids "large metal" 1 2.6544
+	minables iron 34 4.97492
+	minables neodymium 16 5.36688
+
+system "Delta Sagittarii"
+	asteroids "small rock" 7 1.9656
+	asteroids "medium rock" 3 1.78308
+	asteroids "large rock" 2 1.02492
+	asteroids "small metal" 9 2.06388
+	asteroids "medium metal" 9 0.87048
+	asteroids "large metal" 3 1.62864
+	minables aluminum 32 1.76993
+	minables iron 9 1.95427
+	minables silicon 1 1.75539
+
+system "Delta Velorum"
+	asteroids "small rock" 1 1.11
+	asteroids "medium rock" 8 1.155
+	asteroids "large rock" 1 1.38
+	asteroids "small metal" 2 1.44
+	asteroids "medium metal" 11 2.175
+	asteroids "large metal" 1 1.545
+	minables lead 7 1.8709
+	minables neodymium 17 2.12468
+	minables silver 8 3.26046
+
+system Demilude
+	asteroids "large rock" 1 0.9184
+	asteroids "small metal" 1 0.6496
+	asteroids "large metal" 1 1.12
+	minables silver 7 1.5048
+	minables copper 3 0.9244
+	minables neodymium 5 2.0928
+
+system Deneb
+	asteroids "small rock" 1 1.848
+	asteroids "medium rock" 38 3.528
+	asteroids "large rock" 8 4.1328
+	asteroids "small metal" 15 4.4352
+	asteroids "medium metal" 1 1.8144
+	asteroids "large metal" 2 2.7888
+	minables aluminum 7 6.23564
+	minables silicon 12 5.22788
+	minables titanium 51 5.80484
+
+system Denebola
+	asteroids "small rock" 5 3.564
+	asteroids "medium rock" 3 2.04336
+	asteroids "large rock" 3 1.87704
+	asteroids "medium metal" 3 2.7324
+	asteroids "large metal" 1 3.2076
+	minables copper 3 3.31868
+	minables lead 3 4.59292
+	minables silicon 3 2.92322
+
+system Diespiter
+	asteroids "small rock" 13 1.2
+	asteroids "medium rock" 3 0.4
+	asteroids "large rock" 1 0.4
+	asteroids "small metal" 15 0.8
+	asteroids "medium metal" 5 1.6
+	asteroids "large metal" 15 1.2
+	minables iron 22 1.2
+	minables silicon 46 1.2
+	minables tungsten 17 1.2
+
+system Diphda
+	asteroids "small rock" 4 1.8144
+	asteroids "medium rock" 5 3.08448
+	asteroids "large rock" 6 2.41056
+	asteroids "small metal" 7 2.12544
+	asteroids "medium metal" 5 3.29184
+	asteroids "large metal" 8 1.89216
+	minables aluminum 2 4.33664
+	minables copper 9 4.27768
+	minables uranium 4 2.67355
+
+system Dixere
+	asteroids "large metal" 1 2.4
+	asteroids "large rock" 1 1.2
+	asteroids "medium metal" 1 2
+	asteroids "medium rock" 2 2.4
+	asteroids "small metal" 1 2.4
+	asteroids "small rock" 1 2
+	minables lead 2 2.4
+	minables silver 1 2.8
+
+system Dokdobaru
+	asteroids "small rock" 1 2.2518
+	asteroids "medium rock" 1 2.3004
+	asteroids "large rock" 1 0.9396
+	asteroids "small metal" 1 1.62
+	asteroids "medium metal" 1 1.62
+	asteroids "large metal" 1 0.8262
+	minables lead 3 2.10294
+	minables silicon 3 2.23952
+
+system Dom'us
+	asteroids "small rock" 1 2.78208
+	asteroids "medium rock" 4 3.08016
+	asteroids "large rock" 4 1.63944
+	minables copper 4 1.8
+	minables iron 2 2.12
+	minables silicon 5 1.28
+
+system Dschubba
+	asteroids "small rock" 4 0.74
+	asteroids "medium rock" 13 1.14
+	asteroids "large rock" 2 0.95
+	asteroids "small metal" 11 0.83
+	asteroids "medium metal" 10 0.92
+	asteroids "large metal" 14 1.4
+	minables aluminum 37 1.26933
+	minables iron 34 1.70436
+	minables silicon 59 1.37715
+
+system Dubhe
+	asteroids "medium rock" 2 1.41984
+	asteroids "large rock" 1 1.392
+	asteroids "small metal" 1 1.58688
+	asteroids "medium metal" 9 0.75168
+	asteroids "large metal" 1 2.00448
+	minables silicon 14 1.42668
+
+system "Due Yoot"
+	asteroids "small rock" 1 1.8018
+	asteroids "medium rock" 2 1.26
+	asteroids "large rock" 1 1.6254
+	asteroids "medium metal" 1 1.575
+	asteroids "large metal" 1 1.4112
+	minables titanium 5 1.50992
+
+system Durax
+	asteroids "small rock" 3 3.26976
+	asteroids "medium rock" 1 2.1216
+	asteroids "large rock" 1 2.67072
+	asteroids "small metal" 1 3.66912
+	asteroids "medium metal" 2 3.14496
+	asteroids "large metal" 1 3.46944
+	minables platinum 13 2.79096
+	minables uranium 11 2.3628
+	minables tungsten 8 2.042
+
+system E-4183
+	asteroids "large rock" 1 0.528
+	asteroids "small metal" 1 0.4304
+	asteroids "medium metal" 2 0.4928
+	minables silver 1 3.32
+	minables aluminum 1 3.6114
+
+system E-9182
+	asteroids "large rock" 1 1.716
+	asteroids "small metal" 1 1.236
+	asteroids "medium metal" 1 1.68
+	asteroids "large metal" 1 1.456
+	minables copper 1 3.012
+	minables iron 1 2.944
+	minables aluminum 3 3.044
+
+system Eber
+	asteroids "small rock" 4 0.59472
+	asteroids "medium rock" 1 1.42128
+	asteroids "large rock" 3 0.74592
+	asteroids "small metal" 3 1.22976
+	asteroids "medium metal" 1 0.83664
+	asteroids "large metal" 4 0.93744
+	minables aluminum 1 1.47061
+	minables platinum 2 1.37298
+	minables uranium 4 1.01294
+
+system Eblumab
+	asteroids "small rock" 2 3.13456
+	asteroids "medium rock" 8 1.67024
+	asteroids "large rock" 1 3.3176
+	asteroids "small metal" 4 1.51008
+	asteroids "medium metal" 1 1.62448
+	asteroids "large metal" 7 1.80752
+	minables copper 8 2.44138
+	minables iron 6 2.15654
+	minables lead 17 1.6276
+
+system Edusa
+	asteroids "small rock" 1 0.296052
+	asteroids "medium rock" 1 0.621228
+	asteroids "large rock" 1 0.5096
+	asteroids "large metal" 1 0.30576
+	minables silicon 2 0.638196
+
+system Eebu
+	asteroids "small rock" 1 0.568
+	asteroids "medium rock" 1 0.58
+	asteroids "large rock" 1 0.452
+	asteroids "small metal" 1 0.364
+	asteroids "medium metal" 1 0.552
+	asteroids "large metal" 2 0.38
+	minables copper 8 1.88
+	minables neodymium 5 1.4
+	minables titanium 16 2.76
+
+system Egeria
+	asteroids "small rock" 1 3.2
+	asteroids "medium rock" 4 2
+	asteroids "large rock" 2 2.8
+	asteroids "medium metal" 17 1.2
+	asteroids "large metal" 1 1.6
+	minables iron 20 1.6
+	minables lead 28 2
+
+system "Ehma Ti"
+	asteroids "small rock" 1 1.3104
+	asteroids "medium rock" 1 0.69888
+	asteroids "large rock" 1 1.22304
+	asteroids "medium metal" 1 1.59432
+	asteroids "large metal" 1 1.4196
+	minables lead 2 1.93743
+	minables silver 2 1.52715
+	minables titanium 1 1.51267
+
+system Ek'kek'ru
+	asteroids "small rock" 11 0.6732
+	asteroids "medium rock" 2 0.4554
+	asteroids "large rock" 10 0.6006
+	asteroids "small metal" 3 0.825
+	asteroids "large metal" 2 0.429
+	minables aluminum 13 0.921636
+	minables copper 9 0.769364
+	minables silicon 13 1.03465
+
+system Ekuarik
+	asteroids "small rock" 1 1.83816
+	asteroids "medium rock" 1 3.67632
+	asteroids "large rock" 1 2.21076
+	asteroids "small metal" 26 2.18592
+	asteroids "medium metal" 10 3.15468
+	asteroids "large metal" 5 3.65148
+	minables iron 39 3.75806
+	minables silicon 2 2.73686
+
+system "Elabi Choati"
+	asteroids "small rock" 2 3.51232
+	asteroids "medium rock" 6 3.73184
+	asteroids "large rock" 1 4.17088
+	asteroids "small metal" 1 2.79104
+	asteroids "medium metal" 3 4.57856
+	asteroids "large metal" 4 4.704
+
+system Elifennka
+	asteroids "small rock" 11 2.516
+	asteroids "medium rock" 13 2.084
+	asteroids "large rock" 4 3.56
+	asteroids "small metal" 10 1.832
+	asteroids "medium metal" 21 3.416
+	asteroids "large metal" 5 1.796
+	minables lead 6 2.272
+	minables neodymium 11 2.532
+	minables titanium 21 3.036
+
+system Elnath
+	asteroids "medium rock" 2 1.9992
+	asteroids "large rock" 1 1.85808
+	asteroids "small metal" 2 2.91648
+	asteroids "medium metal" 2 1.90512
+	asteroids "large metal" 1 1.71696
+	minables iron 2 3.11913
+
+system "Elo Chigo"
+	asteroids "medium rock" 6 1.04652
+	asteroids "large rock" 1 1.80576
+	asteroids "small metal" 1 2.54448
+	asteroids "large metal" 1 1.90836
+
+system Eltanin
+	asteroids "small rock" 7 0.7616
+	asteroids "medium rock" 2 1.9584
+	asteroids "large rock" 1 1.3192
+	asteroids "medium metal" 1 1.2376
+	asteroids "large metal" 1 1.8632
+	minables iron 7 1.45597
+	minables silicon 1 2.00269
+	minables titanium 1 1.90803
+
+system Empeles
+	asteroids "small rock" 1 2.24
+	asteroids "medium rock" 2 1.716
+	asteroids "large rock" 1 1.768
+	asteroids "small metal" 18 2.132
+	asteroids "medium metal" 12 2.316
+	asteroids "large metal" 3 1.536
+	minables aluminum 4 2.916
+	minables iron 10 3.472
+
+system Empyrean
+	asteroids "small rock" 1 1.2832
+	asteroids "medium rock" 2 1.108
+	asteroids "large rock" 1 1.3412
+	asteroids "large metal" 1 1.594
+
+system Eneremprukt
+	asteroids "medium rock" 2 1.3824
+	asteroids "large rock" 2 2.916
+	asteroids "large metal" 1 3.0024
+	minables copper 1 2.65907
+	minables lead 1 4.4542
+	minables silicon 3 3.66035
+
+system "Eneva Katta"
+	asteroids "small rock" 1 0.9724
+	asteroids "medium rock" 1 0.8976
+	asteroids "large rock" 2 0.6664
+	asteroids "small metal" 3 0.7276
+	asteroids "medium metal" 26 0.9112
+	asteroids "large metal" 2 0.374
+
+system Enif
+	asteroids "small rock" 1 2.53344
+	asteroids "medium rock" 3 2.07872
+	asteroids "large rock" 3 4.80704
+	asteroids "small metal" 1 1.65648
+	asteroids "medium metal" 2 2.50096
+	asteroids "large metal" 1 3.21552
+	minables neodymium 10 6.25332
+	minables silicon 2 4.10044
+	minables silver 1 5.36632
+
+system Ensemble
+	asteroids "large metal" 1 2.736
+
+system Eogho
+	asteroids "medium rock" 1 2.848
+	asteroids "large rock" 5 1.64
+	asteroids "small metal" 3 2.504
+	asteroids "medium metal" 2 2.792
+	asteroids "large metal" 9 2.736
+
+system "Epsilon Leonis"
+	asteroids "small rock" 7 1.5552
+	asteroids "medium rock" 13 0.7344
+	asteroids "large rock" 5 0.9504
+	asteroids "small metal" 3 0.8208
+	asteroids "medium metal" 8 1.584
+	asteroids "large metal" 1 1.5264
+	minables lead 15 1.42554
+
+system Equus
+	asteroids "small rock" 1 1.2996
+	asteroids "medium rock" 13 1.1216
+	asteroids "large rock" 2 1.0672
+	asteroids "small metal" 2 0.9164
+	asteroids "medium metal" 7 1.3544
+	asteroids "large metal" 15 1.0396
+	minables silicon 9 1.6368
+	minables aluminum 28 1.3416
+
+system "Era Natta"
+	asteroids "small rock" 1 1.67808
+	asteroids "medium rock" 2 1.96512
+	asteroids "large rock" 1 2.40672
+	asteroids "medium metal" 1 2.03136
+	asteroids "large metal" 1 1.19232
+
+system "Erabu Lemeta"
+	asteroids "small rock" 1 2.1528
+	asteroids "medium rock" 3 1.2168
+	asteroids "large rock" 12 2.0904
+	asteroids "medium metal" 2 2.2932
+	asteroids "large metal" 1 0.9516
+
+system "Eragaru Le"
+	asteroids "small rock" 1 1.58688
+	asteroids "medium rock" 1 1.12176
+	asteroids "large rock" 1 1.21752
+	asteroids "small metal" 1 1.2996
+	asteroids "medium metal" 1 1.76472
+	asteroids "large metal" 1 1.54584
+
+system "Erba Yle"
+	asteroids "small rock" 1 1
+	asteroids "medium rock" 6 0.828
+	asteroids "large rock" 3 1.308
+	asteroids "small metal" 3 0.828
+	asteroids "medium metal" 1 1.12
+	asteroids "large metal" 3 1.32
+	minables copper 11 1.48
+
+system Es'sprak'ai
+	asteroids "small rock" 1 0.891
+	asteroids "medium rock" 1 1.595
+	asteroids "large rock" 1 0.748
+	asteroids "small metal" 1 0.682
+	asteroids "medium metal" 10 1.595
+	asteroids "large metal" 4 0.825
+	minables aluminum 17 2.15402
+	minables iron 11 1.32697
+
+system Eshkoshtar
+	asteroids "small rock" 1 1.776
+	asteroids "medium rock" 6 0.996
+	asteroids "large rock" 1 1.608
+	asteroids "small metal" 2 1.8
+	asteroids "medium metal" 11 0.924
+	asteroids "large metal" 31 1.404
+	minables aluminum 38 1.5881
+	minables silicon 25 1.53539
+
+system Esix
+	asteroids "large metal" 1 0.57272
+	asteroids "large rock" 1 0.9026
+	asteroids "small metal" 1 0.88
+	minables lead 13 1.2852
+
+system "Eta Carinae"
+	asteroids "small rock" 1 1.86
+	asteroids "large rock" 1 1.6948
+	asteroids "large metal" 1 1.02
+
+system Eteron
+	asteroids "small rock" 6 1.0752
+	asteroids "medium rock" 1 2.4
+	asteroids "large rock" 10 1.2864
+	asteroids "small metal" 7 2.0544
+	asteroids "medium metal" 7 2.688
+	asteroids "large metal" 1 2.784
+	minables aluminum 29 3.54828
+	minables copper 27 2.7342
+	minables iron 27 2.11877
+
+system Evanescence
+	asteroids "small rock" 9 1.5392
+	asteroids "medium rock" 1 2.5652
+	asteroids "large rock" 2 2.052
+	asteroids "small metal" 1 2.376
+	asteroids "medium metal" 1 1.4312
+	asteroids "large metal" 1 1.836
+	minables silver 3 1.8864
+	minables lead 3 1.8676
+	minables aluminum 6 2.112
+
+system Evrae
+	asteroids "small rock" 1 2.28
+	asteroids "large rock" 1 2.268
+	asteroids "small metal" 1 2.96
+	asteroids "medium metal" 2 2.08
+	asteroids "large metal" 1 2.16
+	minables neodymium 11 2.72
+	minables silicon 25 2.044
+	minables uranium 7 1.88
+
+system F-19
+	asteroids "medium rock" 2 1.7568
+	asteroids "large rock" 1 2.2176
+	asteroids "medium metal" 1 2.5344
+	asteroids "large metal" 1 1.4976
+	minables lead 6 2.1952
+
+system "Fah Root"
+	asteroids "small rock" 3 0.8694
+	asteroids "medium rock" 8 1.3386
+	asteroids "large rock" 3 1.1592
+	asteroids "small metal" 23 1.6008
+	asteroids "medium metal" 4 1.2144
+	asteroids "large metal" 4 0.9246
+	minables copper 4 2.5625
+	minables iron 9 1.70381
+	minables lead 22 1.7186
+
+system "Fah Soom"
+	asteroids "medium rock" 1 1.30592
+	asteroids "large rock" 1 1.18272
+	asteroids "small metal" 3 0.88704
+	asteroids "medium metal" 3 0.91168
+	asteroids "large metal" 3 0.64064
+	minables aluminum 4 1.69175
+	minables lead 1 0.975272
+	minables neodymium 1 1.54973
+
+system Fala
+	asteroids "small rock" 1 1.21856
+	asteroids "medium rock" 18 1.14688
+	asteroids "large rock" 1 0.83328
+	asteroids "small metal" 1 1.15584
+	asteroids "medium metal" 1 0.46592
+	asteroids "large metal" 3 0.5376
+	minables copper 9 1.53715
+	minables lead 7 1.04289
+	minables titanium 22 1.4307
+
+system "Fallen Leaf"
+	asteroids "large metal" 1 3.0992
+
+system "Far Horizon"
+	asteroids "large metal" 1 0.8778
+
+system Farbutero
+	asteroids "small rock" 1 1.89428
+	asteroids "medium rock" 2 3.65516
+	asteroids "large rock" 3 3.52176
+	asteroids "small metal" 1 1.78756
+	asteroids "medium metal" 1 2.69468
+	asteroids "large metal" 1 2.74804
+	minables silicon 1 5.33356
+
+system Farinus
+	asteroids "large rock" 1 0.33264
+	asteroids "small metal" 1 0.26532
+
+system Faronektu
+	asteroids "small rock" 6 0.8976
+	asteroids "medium rock" 11 1.1016
+	asteroids "large rock" 3 0.765
+	asteroids "small metal" 23 0.9792
+	asteroids "medium metal" 26 1.3464
+	asteroids "large metal" 3 0.918
+	minables iron 13 2.05222
+	minables silicon 41 1.30792
+
+system Fasitopfar
+	asteroids "small rock" 5 3.0888
+	asteroids "medium rock" 12 2.7
+	asteroids "large rock" 5 1.3392
+	asteroids "small metal" 10 2.5056
+	asteroids "medium metal" 13 2.8944
+	asteroids "large metal" 17 1.9872
+	minables silver 44 4.33372
+	minables tungsten 113 4.85512
+	minables yottrite 1 1.72964
+
+system Fearis
+	asteroids "large metal" 1 0.536936
+	asteroids "large rock" 1 0.8968
+	asteroids "medium rock" 1 0.93692
+	asteroids "small rock" 1 0.09248
+
+system "Fell Omen"
+	asteroids "small rock" 6 2.52
+	asteroids "medium rock" 18 1.67328
+	asteroids "large rock" 7 2.13696
+	asteroids "medium metal" 1 2.64096
+	asteroids "large metal" 1 1.73376
+	minables silicon 71 2.05695
+	minables tungsten 32 3.41197
+
+system Feraticus
+	asteroids "large metal" 1 1.2
+	asteroids "large rock" 1 2.4
+	asteroids "medium metal" 1 1.6
+	asteroids "medium rock" 1 2
+	asteroids "small metal" 1 1.6
+	asteroids "small rock" 1 2.4
+	minables iron 1 2.8
+	minables silver 2 3.2
+
+system Fereti
+	asteroids "large metal" 1 0.8
+	asteroids "large rock" 1 1.2
+	asteroids "medium rock" 1 1.6
+	asteroids "small rock" 4 0.8
+	minables lead 8 0.4
+	minables iron 10 0.4
+	minables titanium 12 0.4
+
+system Feroteri
+	asteroids "medium rock" 1 1.0608
+	asteroids "large rock" 1 1.1544
+	asteroids "small metal" 1 1.2324
+	asteroids "medium metal" 2 2.106
+	asteroids "large metal" 2 1.9032
+	minables iron 1 2.22054
+	minables lead 1 3.3879
+
+system Ferukistek
+	asteroids "small rock" 1 0.4288
+	asteroids "medium rock" 6 0.4096
+	asteroids "large rock" 1 0.6464
+	asteroids "small metal" 2 0.8576
+	asteroids "medium metal" 23 0.5248
+	asteroids "large metal" 16 0.3456
+	minables aluminum 4 0.636648
+	minables iron 7 0.717028
+	minables titanium 5 0.744348
+
+system Fingol
+	asteroids "small rock" 1 1.1968
+	asteroids "medium rock" 2 1.496
+	asteroids "large rock" 1 0.748
+	asteroids "medium metal" 5 1.3872
+	asteroids "large metal" 1 1.9312
+	minables iron 6 2.3984
+	minables tungsten 9 2.4993
+
+system Firmament
+	asteroids "small rock" 1 0.8148
+	asteroids "medium rock" 1 0.8316
+	asteroids "medium metal" 1 0.5544
+	asteroids "small metal" 2 0.672
+	asteroids "large metal" 1 0.6972
+	minables aluminum 3 1.2224
+	minables platinum 3 0.8332
+
+system Flugbu
+	asteroids "small rock" 18 1.63392
+	asteroids "medium rock" 1 1.19232
+	asteroids "large rock" 1 1.7664
+	asteroids "medium metal" 1 3.00288
+	asteroids "large metal" 1 1.17024
+	minables silicon 3 1.9626
+	minables tungsten 16 2.24629
+	minables uranium 21 2.47674
+
+system Flutter
+	asteroids "small metal" 2 0.7904
+	asteroids "medium metal" 1 0.45
+	asteroids "large metal" 1 1.8376
+	minables yottrite 3 1.256
+	minables gold 9 0.872
+
+system Fomalhaut
+	asteroids "small rock" 1 2.8566
+	asteroids "medium rock" 1 3.70116
+	asteroids "large rock" 1 1.68912
+	asteroids "small metal" 3 1.91268
+	asteroids "medium metal" 4 2.80692
+	asteroids "large metal" 1 2.58336
+	minables aluminum 2 3.19854
+	minables titanium 2 3.4006
+
+system Fornarep
+	asteroids "small rock" 3 1.19616
+	asteroids "medium rock" 1 0.72576
+	asteroids "large rock" 1 1.4112
+	asteroids "small metal" 1 1.12896
+	asteroids "medium metal" 2 1.31712
+	asteroids "large metal" 3 1.80096
+	minables lead 2 1.59909
+	minables titanium 7 1.78058
+
+system "Four Pillars"
+	asteroids "small rock" 2 1.9404
+	asteroids "medium rock" 1 1.1748
+	asteroids "large rock" 4 1.6632
+	asteroids "small metal" 1 1.7952
+	asteroids "medium metal" 2 1.3068
+	asteroids "large metal" 2 1.8084
+	minables iron 2 2.33284
+	minables lead 1 3.06596
+	minables silicon 1 2.71471
+
+system Frenzy
+	asteroids "large rock" 1 0.9468
+	asteroids "small metal" 4 0.798
+	asteroids "medium metal" 12 0.6808
+	asteroids "large metal" 1 1.064
+	minables lead 9 1.0728
+	minables silicon 12 1.8484
+
+system Fscher
+	asteroids "small rock" 1 1.872
+	asteroids "medium rock" 7 1.408
+	asteroids "large rock" 4 1.04
+	asteroids "small metal" 6 1.72
+	asteroids "medium metal" 39 1.512
+	asteroids "large metal" 9 1.672
+	minables copper 12 2.84
+	minables lead 4 2.4568
+	minables titanium 7 2.348
+
+system Fumalsamakah
+	asteroids "small rock" 1 4.8
+
+system Furmeliki
+	asteroids "large metal" 1 1.42044
+
+system G-3191
+	asteroids "small rock" 1 0.592
+	asteroids "large rock" 1 0.896
+	asteroids "small metal" 1 0.764
+	asteroids "medium metal" 2 0.84
+	asteroids "large metal" 1 0.72
+
+system G-719
+	asteroids "large metal" 1 0.888
+
+system G-819
+	asteroids "small rock" 1 0.612
+	asteroids "large rock" 1 0.816
+	asteroids "large metal" 1 1.2
+	minables iron 2 0.96
+
+system Gacrux
+	asteroids "medium rock" 4 0.73416
+	asteroids "large rock" 1 0.91448
+	asteroids "small metal" 1 1.13344
+	asteroids "medium metal" 29 1.42968
+	asteroids "large metal" 6 1.90624
+	minables silicon 29 1.56437
+
+system Gale
+	asteroids "small rock" 1 1.6848
+	asteroids "medium rock" 1 1.7408
+	asteroids "large rock" 2 1.4976
+	asteroids "small metal" 2 1.0108
+	asteroids "medium metal" 2 0.992
+	asteroids "large metal" 2 1.7972
+	minables titanium 7 2.5192
+
+system "Gamma Cassiopeiae"
+	asteroids "small rock" 3 2.99744
+	asteroids "medium rock" 13 1.12404
+	asteroids "large rock" 1 2.02768
+	asteroids "small metal" 1 1.16812
+	asteroids "medium metal" 1 2.79908
+	asteroids "large metal" 8 1.38852
+	minables aluminum 2 2.62527
+	minables titanium 28 1.63659
+	minables tungsten 6 3.03698
+
+system "Gamma Corvi"
+	asteroids "small rock" 4 0.60672
+	asteroids "medium rock" 12 1.14432
+	asteroids "large rock" 3 0.86784
+	asteroids "small metal" 6 0.52992
+	asteroids "medium metal" 10 0.79872
+	asteroids "large metal" 7 0.66816
+	minables lead 49 0.858084
+	minables neodymium 1 0.954124
+
+system Gaungu
+	asteroids "small rock" 3 1.74
+	asteroids "medium rock" 4 1.56
+	asteroids "large rock" 6 1.44
+	asteroids "small metal" 19 1.56
+	asteroids "medium metal" 4 1.476
+	asteroids "large metal" 3 1.852
+	minables iron 2 2.588
+	minables silver 19 1.688
+
+system Ge-73
+	asteroids "small metal" 1 0.6336
+	minables copper 3 0.7404
+
+system "Genta Bo"
+	asteroids "medium rock" 1 4.704
+	asteroids "large rock" 1 4.5696
+	asteroids "small metal" 1 4.3344
+	asteroids "medium metal" 2 3.0912
+	asteroids "large metal" 2 3.9648
+
+system "Gento Ah"
+	asteroids "medium rock" 6 0.56576
+	asteroids "large rock" 1 0.85952
+	asteroids "small metal" 6 1.42528
+	asteroids "medium metal" 6 1.58848
+	asteroids "large metal" 3 1.31648
+
+system Gerenus
+	asteroids "large metal" 1 2
+	asteroids "large rock" 1 1.6
+	asteroids "medium metal" 7 3.2
+	asteroids "medium rock" 11 4.8
+	asteroids "small metal" 1 2.8
+	asteroids "small rock" 2 4.4
+	minables aluminum 6 4.4
+	minables copper 14 7.6
+	minables iron 14 8
+
+system Ghhil
+	asteroids "small rock" 1 0.868
+	asteroids "medium rock" 1 1
+	asteroids "large rock" 1 1.248
+	asteroids "small metal" 1 1.336
+	asteroids "medium metal" 6 1.456
+	asteroids "large metal" 1 0.78
+	minables silicon 2 2.52
+	minables copper 7 1.324
+
+system Gienah
+	asteroids "small rock" 1 1.0296
+	asteroids "medium rock" 1 0.9792
+	asteroids "large rock" 3 0.864
+	asteroids "small metal" 6 0.756
+	asteroids "medium metal" 41 0.3888
+	asteroids "large metal" 7 0.9216
+	minables aluminum 1 0.727212
+	minables copper 12 0.592596
+	minables silver 59 0.854572
+
+system Giribea
+	asteroids "large metal" 6 1.6
+	asteroids "large rock" 1 0.4
+	asteroids "medium metal" 10 1.2
+	asteroids "medium rock" 2 0.8
+	asteroids "small metal" 3 1.2
+	asteroids "small rock" 1 0.8
+	minables lead 40 0.4
+	minables tungsten 11 0.4
+	minables titanium 9 0.8
+	minables uranium 24 0.4
+
+system Girtab
+	asteroids "large rock" 1 3.078
+	asteroids "small metal" 2 1.4592
+	asteroids "medium metal" 1 2.28
+	asteroids "large metal" 1 1.5504
+	minables copper 2 2.70391
+	minables silicon 2 2.66902
+
+system Glide
+	asteroids "medium rock" 1 1.3688
+	asteroids "large rock" 2 1.4284
+	asteroids "large metal" 1 0.878
+
+system Glubatub
+	asteroids "small rock" 3 3.04152
+	asteroids "medium rock" 5 2.15992
+	asteroids "large rock" 6 2.00564
+	asteroids "small metal" 1 1.38852
+	asteroids "medium metal" 9 2.29216
+	asteroids "large metal" 2 2.44644
+	minables aluminum 9 1.84093
+	minables lead 14 2.29378
+
+system Gomeisa
+	asteroids "small rock" 9 1.9824
+	asteroids "medium rock" 3 1.512
+	asteroids "large rock" 1 1.2096
+	asteroids "large metal" 1 1.8144
+	minables copper 1 2.98928
+	minables silicon 10 2.56419
+
+system "Good Omen"
+	asteroids "small rock" 1 1.02144
+	asteroids "medium rock" 1 1.596
+	asteroids "large rock" 1 1.36192
+	asteroids "medium metal" 1 1.41512
+	asteroids "large metal" 1 1.13848
+
+system Gorvi
+	asteroids "small rock" 12 0.47124
+	asteroids "medium rock" 1 0.86768
+	asteroids "large rock" 3 1.09208
+	asteroids "medium metal" 2 0.4862
+	asteroids "large metal" 1 0.6358
+	minables iron 7 0.884904
+	minables lead 9 1.09208
+
+system Graffias
+	asteroids "small rock" 3 1.2276
+	asteroids "medium rock" 9 0.6996
+	asteroids "large rock" 8 1.0296
+	asteroids "small metal" 2 1.7028
+	asteroids "medium metal" 5 0.858
+	asteroids "large metal" 1 0.9372
+	minables aluminum 21 1.24461
+	minables iron 26 1.48848
+	minables lead 8 1.28172
+
+system Gualetri
+	asteroids "large metal" 1 1.12
+
+system Gupta
+	asteroids "small rock" 8 3.3792
+	asteroids "medium rock" 1 2.4024
+	asteroids "large rock" 1 2.8248
+	asteroids "small metal" 1 1.5048
+	asteroids "medium metal" 1 3.4848
+	asteroids "large metal" 1 3.0624
+
+system Gust
+	asteroids "small rock" 13 2.448
+	asteroids "medium rock" 10 1.328
+	asteroids "large rock" 5 0.352
+	asteroids "medium metal" 6 4.9208
+	asteroids "large metal" 3 3.6296
+	minables iron 18 0.8768
+	minables lead 24 0.6644
+	minables aluminum 21 0.6968
+
+system H-1
+	asteroids "small rock" 1 0.6192
+	asteroids "large rock" 1 0.61
+	asteroids "small metal" 3 0.878
+	asteroids "medium metal" 1 0.5268
+	asteroids "large metal" 3 0.7116
+	minables iron 7 0.8904
+
+system H-8188
+	asteroids "small rock" 1 0.528
+	asteroids "large rock" 1 0.576
+	asteroids "medium metal" 1 0.52
+	asteroids "large metal" 1 0.324
+
+system H-9187
+	asteroids "large metal" 1 1.96
+
+system Hadar
+	asteroids "small rock" 7 1.40904
+	asteroids "medium rock" 4 1.58688
+	asteroids "large rock" 1 1.96992
+	asteroids "medium metal" 5 1.80576
+	asteroids "large metal" 2 0.84816
+	minables tungsten 4 3.03004
+
+system Hamal
+	asteroids "small rock" 1 1.10208
+	asteroids "medium rock" 1 1.58592
+	asteroids "large rock" 1 1.57248
+	asteroids "small metal" 1 0.86016
+	asteroids "large metal" 1 1.31712
+	minables neodymium 2 2.39742
+	minables silicon 2 2.56188
+	minables tungsten 2 1.90682
+
+system Han
+	asteroids "large metal" 1 1.14
+
+system Hassaleh
+	asteroids "small rock" 1 0.7722
+	asteroids "medium rock" 15 1.79712
+	asteroids "large rock" 3 1.15128
+	asteroids "small metal" 2 0.9828
+	asteroids "medium metal" 2 2.06388
+	asteroids "large metal" 6 1.43208
+	minables copper 23 2.9194
+	minables gold 10 1.78234
+	minables silicon 21 3.13018
+
+system Hatysa
+	asteroids "small rock" 4 0.3432
+	asteroids "large rock" 1 0.41184
+	asteroids "small metal" 3 0.40612
+	asteroids "medium metal" 20 0.5434
+	asteroids "large metal" 3 0.77792
+	minables copper 27 0.88296
+	minables iron 4 1.01863
+	minables neodymium 9 0.983612
+
+system He-4
+	asteroids "small rock" 3 0.7612
+	asteroids "medium rock" 2 1.1232
+	asteroids "small metal" 2 0.9608
+	asteroids "medium metal" 3 0.6488
+	asteroids "large metal" 1 0.7488
+	minables titanium 7 1.0228
+	minables lead 16 1.352
+
+system Headwind
+	asteroids "large metal" 1 0.416
+
+system "Heia Due"
+	asteroids "small rock" 6 3.591
+	asteroids "medium rock" 2 2.943
+	asteroids "large rock" 2 3.996
+	asteroids "small metal" 1 1.944
+	asteroids "medium metal" 10 1.593
+	asteroids "large metal" 21 2.187
+	minables copper 32 2.61485
+	minables lead 1 4.06128
+	minables silver 6 3.83027
+
+system Hesselpost
+	asteroids "small rock" 7 0.59488
+	asteroids "medium rock" 1 0.7436
+	asteroids "large rock" 1 0.62192
+	asteroids "small metal" 17 0.9464
+	asteroids "medium metal" 19 0.4394
+	asteroids "large metal" 18 0.69628
+	minables iron 12 0.88194
+	minables silicon 4 0.966064
+
+system Heutesl
+	asteroids "small rock" 1 1.288
+	asteroids "medium rock" 1 1.156
+	asteroids "large rock" 1 0.96
+	asteroids "small metal" 1 0.684
+	asteroids "medium metal" 9 0.84
+	minables copper 8 0.44
+	minables lead 7 0.56
+	minables silicon 9 0.52
+
+system "Hi Yahr"
+	asteroids "small rock" 4 2.36544
+	asteroids "medium rock" 13 2.18624
+	asteroids "large rock" 5 1.55904
+	asteroids "small metal" 7 2.27584
+	asteroids "medium metal" 16 1.77408
+	asteroids "large metal" 1 2.25792
+	minables aluminum 3 3.68222
+	minables silicon 19 3.26454
+
+system Hintar
+	asteroids "small rock" 7 0.8064
+	asteroids "medium rock" 1 1.2672
+	asteroids "large rock" 1 0.6336
+	asteroids "small metal" 7 1.2768
+	asteroids "medium metal" 5 0.5376
+	asteroids "large metal" 3 0.6528
+	minables tungsten 10 1.37778
+
+system Holeb
+	asteroids "large metal" 1 1.43616
+
+system Homeward
+	asteroids "small rock" 4 2.44992
+	asteroids "medium rock" 9 2.52648
+	asteroids "large rock" 7 2.50096
+	asteroids "small metal" 1 2.44992
+	asteroids "medium metal" 1 1.276
+	asteroids "large metal" 6 1.76088
+	minables platinum 3 3.19203
+	minables silicon 6 1.97232
+	minables uranium 4 2.47406
+
+system Host
+	asteroids "large metal" 1 0.2928
+
+system Hui'uc
+	asteroids "small rock" 3 0.7436
+	asteroids "medium rock" 18 0.46904
+	asteroids "large rock" 3 0.76648
+	asteroids "small metal" 1 0.78936
+	asteroids "medium metal" 14 0.37752
+	asteroids "large metal" 1 0.39468
+	minables aluminum 10 0.918128
+	minables lead 11 0.576636
+	minables neodymium 23 0.490284
+
+system Hunter
+	asteroids "small rock" 2 1.08756
+	asteroids "medium rock" 1 1.49796
+	asteroids "large rock" 1 1.92888
+	asteroids "small metal" 1 2.6676
+	asteroids "medium metal" 1 1.96992
+	asteroids "large metal" 2 2.83176
+	minables silicon 10 1.24601
+	minables tungsten 6 1.67587
+
+system Huud
+	asteroids "medium rock" 5 0.88
+	asteroids "large rock" 1 1.6
+	asteroids "medium metal" 1 1.512
+	asteroids "large metal" 1 1.02
+	minables aluminum 1 1.44
+
+system Ianua
+	asteroids "small rock" 1 1.0944
+	asteroids "medium rock" 4 0.8496
+	asteroids "large rock" 1 0.7344
+	asteroids "small metal" 1 1.4112
+	asteroids "medium metal" 1 0.7344
+	asteroids "large metal" 1 1.224
+	minables uranium 4 1.5624
+	minables silver 6 0.9884
+
+system Iigen
+	asteroids "small rock" 9 1.568
+	asteroids "medium rock" 11 2.08
+	asteroids "large rock" 1 2.744
+	asteroids "small metal" 7 2.168
+	asteroids "medium metal" 4 2.32
+	asteroids "large metal" 9 1.536
+	minables gold 4 2.32
+	minables iron 22 0.588
+	minables platinum 1 0.86
+
+system Iinjma
+	asteroids "medium rock" 2 2.04
+	asteroids "large rock" 1 1.308
+	asteroids "small metal" 10 1.96
+	asteroids "medium metal" 1 2.16
+	asteroids "large metal" 11 1.92
+	minables iron 11 1.964
+	minables lead 9 1.44
+	minables neodymium 4 0.956
+
+system Iise
+	asteroids "small rock" 1 0.76
+	asteroids "medium rock" 2 0.712
+	asteroids "large rock" 1 1.028
+	asteroids "small metal" 1 0.72
+	asteroids "medium metal" 12 0.68
+	asteroids "large metal" 7 0.92
+	minables copper 14 1.28
+
+system Ik'kara'ka
+	asteroids "small rock" 1 2.92552
+	asteroids "medium rock" 1 2.14136
+	asteroids "large rock" 1 2.62392
+	asteroids "small metal" 1 1.90008
+	asteroids "medium metal" 13 2.92552
+	asteroids "large metal" 26 1.53816
+	minables lead 21 2.69475
+	minables titanium 25 3.67998
+
+system Il'le
+	asteroids "small rock" 1 0.57408
+	asteroids "medium rock" 2 0.92
+	asteroids "large rock" 1 0.82432
+	asteroids "small metal" 1 0.92
+	asteroids "large metal" 1 0.49312
+	minables platinum 2 0.572052
+	minables titanium 5 0.714508
+	minables silicon 27 0.296052
+	minables iron 18 0.621228
+
+system Ildaria
+	asteroids "medium rock" 1 1.2636
+	asteroids "large rock" 1 1.404
+	asteroids "small metal" 2 1.34784
+	asteroids "medium metal" 1 1.0764
+	asteroids "large metal" 1 1.17936
+
+system Iliniza
+	asteroids "large metal" 1 2.04
+	minables iron 46 0.464
+	minables silver 9 1.12
+
+system Ilirco
+	asteroids "medium metal" 1 0.968
+	asteroids "large metal" 1 0.88
+	minables lead 9 2.492
+	minables silicon 10 2.24
+	minables titanium 10 1.36
+
+system "Imo Dep"
+	asteroids "small rock" 2 1.064
+	asteroids "medium rock" 1 1.95776
+	asteroids "large rock" 5 2.00032
+	asteroids "small metal" 20 1.76624
+	asteroids "medium metal" 25 2.36208
+	asteroids "large metal" 1 1.19168
+	minables silicon 18 2.9644
+	minables silver 12 2.71024
+	minables titanium 9 3.44517
+	minables tungsten 15 1.2616
+	minables uranium 7 1.1144
+
+system Insitor
+	asteroids "small rock" 1 1.01771
+
+system Interlude
+	asteroids "small rock" 1 0.594
+	asteroids "large rock" 1 1.0216
+	asteroids "large metal" 2 1.0692
+	minables aluminum 13 1.5088
+	minables iron 22 3.2924
+	minables silicon 17 1.4048
+	minables titanium 12 1.4068
+	minables silver 6 7.2964
+
+system "Io Lowe"
+	asteroids "small rock" 3 3.213
+	asteroids "medium rock" 2 2.97
+	asteroids "large rock" 6 3.294
+	asteroids "small metal" 1 1.485
+	asteroids "medium metal" 32 2.43
+	asteroids "large metal" 1 3.537
+	minables iron 42 2.86417
+	minables silicon 42 3.95817
+
+system "Io Mann"
+	asteroids "small rock" 5 2.23776
+	asteroids "medium rock" 4 1.84464
+	asteroids "large rock" 1 1.79928
+	asteroids "small metal" 1 1.3608
+	asteroids "medium metal" 2 1.82952
+	asteroids "large metal" 1 1.02816
+	minables silicon 11 3.07221
+	minables tungsten 4 3.19904
+
+system Ipsing
+	asteroids "large metal" 1 0.45696
+
+system "Is Ce B-139"
+	asteroids "small rock" 1 2.4304
+	asteroids "medium rock" 2 2.4056
+	asteroids "large rock" 2 1.4384
+	asteroids "small metal" 2 2.48
+	asteroids "medium metal" 1 1.364
+	asteroids "large metal" 1 1.7608
+
+system "Is Ce F-422"
+	asteroids "small rock" 1 0.8736
+	asteroids "medium rock" 1 0.858
+	asteroids "large rock" 2 0.9048
+	asteroids "large metal" 1 1.5132
+
+system "Is Ce G-460"
+	asteroids "small rock" 1 2.2568
+	asteroids "medium rock" 1 1.902
+	asteroids "large rock" 1 3.1272
+	asteroids "medium metal" 4 2.8692
+	asteroids "large metal" 2 1.8376
+	minables silicon 6 4.0856
+	minables unknown 2 1
+
+system "Is Ce J-591"
+	asteroids "small rock" 1 1.088
+	asteroids "medium rock" 1 0.9728
+	asteroids "large rock" 6 0.64
+	asteroids "small metal" 1 0.768
+	asteroids "medium metal" 13 1.1648
+	asteroids "large metal" 1 0.6656
+	minables silicon 8 1.454
+
+system "Is Il T-127"
+	asteroids "small rock" 1 0.696
+	asteroids "medium rock" 1 1.2944
+	asteroids "large rock" 1 1.044
+	asteroids "large metal" 1 1.016
+	minables titanium 1 2.02
+
+system "Is Il T-94"
+	asteroids "small rock" 1 1.7224
+	asteroids "large rock" 1 1.1044
+	asteroids "small metal" 1 1.61
+	asteroids "medium metal" 27 1.0856
+	asteroids "large metal" 3 1.1608
+	minables iron 12 2.1608
+	minables titanium 10 1.856
+	minables aluminum 16 1.9948
+
+system "Is Il V-263"
+	asteroids "small rock" 2 1.2648
+	asteroids "medium rock" 9 1.0788
+	asteroids "large rock" 1 1.7672
+	asteroids "medium metal" 1 1.4324
+	asteroids "large metal" 1 1.8228
+	minables iron 4 1.3768
+	minables titanium 3 2.2924
+
+system "Is Il X-626"
+	asteroids "large metal" 1 1.3608
+
+system "Is Il Z-59"
+	asteroids "large rock" 1 1.768
+	asteroids "small metal" 8 1.1232
+	asteroids "medium metal" 7 1.6848
+	asteroids "large metal" 3 1.9136
+	minables aluminum 9 2.066
+	minables iron 14 1.972
+
+system "Is Il Z-814"
+	asteroids "small rock" 5 0.82
+	asteroids "medium rock" 1 1.008
+	asteroids "large rock" 1 1.2632
+	asteroids "small metal" 1 1.1156
+	asteroids "medium metal" 37 1.3304
+	asteroids "large metal" 1 0.8064
+	minables lead 28 1.646
+	minables iron 35 2.0684
+	minables gold 47 1.3916
+	minables yottrite 2 2.04
+
+system Iyech'yek
+	asteroids "small rock" 4 0.8832
+	asteroids "medium rock" 1 0.8192
+	asteroids "large rock" 4 0.9216
+	asteroids "small metal" 1 0.4608
+	asteroids "medium metal" 1 0.9024
+	asteroids "large metal" 1 0.9024
+	minables aluminum 12 1.0025
+	minables iron 9 1.18569
+
+system Izar
+	asteroids "small rock" 1 1.5288
+	asteroids "medium rock" 7 2.1372
+	asteroids "large rock" 4 1.8876
+	asteroids "small metal" 7 1.5288
+	asteroids "medium metal" 19 1.95
+	asteroids "large metal" 5 0.858
+	minables gold 2 2.09786
+	minables lead 12 2.50692
+
+system "Jentu Centi"
+	asteroids "small rock" 1 3.85728
+	asteroids "large rock" 6 3.88864
+	asteroids "small metal" 5 4.64128
+	asteroids "medium metal" 7 1.69344
+	asteroids "large metal" 1 4.60992
+
+system "Jentu Le"
+	asteroids "small rock" 1 0.864
+	asteroids "medium rock" 9 0.8208
+	asteroids "large rock" 1 0.85536
+	asteroids "small metal" 7 0.65664
+	asteroids "medium metal" 19 0.75168
+	asteroids "large metal" 9 0.97632
+
+system Jied
+	asteroids "small rock" 5 0.48
+	asteroids "medium rock" 5 0.88
+	asteroids "large rock" 4 0.68
+	asteroids "small metal" 1 0.8
+	asteroids "medium metal" 1 0.6
+	asteroids "large metal" 1 0.5
+	minables tungsten 18 0.8
+	minables copper 2 0.864
+
+system "Jyeg Pvu"
+	asteroids "small rock" 3 1.68
+	asteroids "medium rock" 1 1.16
+	asteroids "large rock" 4 1.16
+	asteroids "medium metal" 1 1.6
+	asteroids "large metal" 1 0.904
+	minables silver 1 1.092
+
+system K-39
+	asteroids "medium rock" 1 1.4472
+	asteroids "large rock" 1 1.7708
+	asteroids "small metal" 5 1.0092
+	asteroids "medium metal" 6 1.1996
+	asteroids "large metal" 1 1.428
+	minables iron 2 1.9184
+	minables copper 3 1.8608
+
+system Ka'ch'chrai
+	asteroids "small rock" 1 0.594
+	asteroids "medium rock" 33 0.756
+	asteroids "large rock" 1 1.5012
+	asteroids "small metal" 4 1.1664
+	asteroids "medium metal" 17 1.4904
+	asteroids "large metal" 1 0.5724
+	minables titanium 4 1.53867
+
+system Ka'pru
+	asteroids "medium rock" 1 1.10292
+	asteroids "large rock" 1 1.10292
+	asteroids "small metal" 3 0.8736
+	asteroids "medium metal" 1 1.4742
+	asteroids "large metal" 1 0.85176
+	minables iron 4 1.35134
+	minables titanium 2 1.47083
+	minables tungsten 2 1.73076
+
+system Kaliptari
+	asteroids "small rock" 2 1.69128
+	asteroids "medium rock" 2 2.77992
+	asteroids "large rock" 5 2.19672
+	asteroids "large metal" 1 1.30248
+	minables silicon 11 4.29788
+	minables tungsten 5 4.3674
+
+system Kanguwa
+	asteroids "small metal" 2 1.04
+	asteroids "small rock" 1 1.08
+	asteroids "medium rock" 4 1.104
+	asteroids "large rock" 3 0.72
+	asteroids "medium metal" 10 1.04
+	asteroids "large metal" 8 1.08
+
+system "Kappa Centauri"
+	asteroids "large metal" 1 1.57396
+
+system Karhio
+	asteroids "small rock" 1 2.08
+	asteroids "medium rock" 2 2.64
+	asteroids "large rock" 3 1.68
+	asteroids "small metal" 2 2.08
+	asteroids "medium metal" 2 2.48
+	asteroids "large metal" 3 1.52
+	minables aluminum 1 2.84
+	minables tungsten 12 2.72
+	minables uranium 1 3.88
+
+system Kashikt
+	asteroids "small rock" 3 1.6422
+	asteroids "medium rock" 8 2.62752
+	asteroids "large rock" 2 1.17852
+	asteroids "small metal" 4 1.27512
+	asteroids "medium metal" 9 2.43432
+	asteroids "large metal" 3 1.68084
+	minables silicon 35 2.49214
+	minables silver 11 3.10494
+	minables tungsten 13 3.1868
+
+system Kasii-Cavaasa
+	asteroids "small rock" 1 0.4
+	asteroids "small metal" 1 0.4
+
+system Kasii-Sola
+	asteroids "small rock" 1 0.402
+	asteroids "small metal" 1 0.468
+
+system Kasikfar
+	asteroids "small rock" 1 1.52076
+	asteroids "medium rock" 1 1.78756
+	asteroids "large rock" 1 1.6008
+	asteroids "small metal" 1 2.69468
+	asteroids "medium metal" 9 1.65416
+	asteroids "large metal" 1 2.001
+	minables aluminum 1 1.76181
+	minables yottrite 3 1.91072
+
+system "Kaus Australis"
+	asteroids "small rock" 1 1.90512
+	asteroids "medium rock" 8 1.98072
+	asteroids "large rock" 1 1.54224
+	asteroids "small metal" 1 1.27008
+	asteroids "medium metal" 7 1.92024
+	asteroids "large metal" 1 1.10376
+	minables silicon 9 2.67867
+
+system "Kaus Borealis"
+	asteroids "small rock" 1 1.70016
+	asteroids "medium rock" 2 1.67552
+	asteroids "large rock" 1 1.3552
+	asteroids "small metal" 1 3.30176
+	asteroids "large metal" 1 1.89728
+
+system Kella-Uoasa
+	asteroids "large metal" 12 1.8
+	asteroids "small rock" 6 1.3268
+	asteroids "medium rock" 4 1.378
+	asteroids "large rock" 2 1.2624
+	minables iron 14 1.8
+	minables silver 1 3.2
+
+system Khasola-Ryuit
+	asteroids "small metal" 1 0.6
+	asteroids "large metal" 1 0.52
+
+system Khosa-Kaska
+	asteroids "small metal" 2 0.6
+	asteroids "small rock" 2 0.72
+	asteroids "large metal" 1 0.48
+	minables lead 3 0.88
+
+system "Ki War Ek"
+	asteroids "small rock" 2 0.9396
+	asteroids "medium rock" 2 1.0092
+	asteroids "large rock" 4 1.653
+	asteroids "small metal" 1 0.9048
+	asteroids "medium metal" 2 1.218
+	asteroids "large metal" 1 2.2446
+	minables lead 2 1.38918
+	minables silicon 10 2.50543
+
+system "Kifrana Terberah"
+	asteroids "small rock" 1 1.45728
+	asteroids "medium rock" 3 1.84
+	asteroids "large rock" 1 1.00096
+	asteroids "small metal" 2 2.00192
+	asteroids "medium metal" 1 2.03136
+	asteroids "large metal" 5 0.94208
+
+system Kilema
+	asteroids "small rock" 1 0.76
+	asteroids "medium rock" 1 0.88
+	asteroids "large rock" 1 0.58
+	asteroids "small metal" 2 0.72
+	asteroids "medium metal" 1 1.08
+	asteroids "large metal" 1 0.92
+	minables lead 3 0.56
+	minables iron 3 0.44
+
+system Kiluit
+	asteroids "medium rock" 2 1.052
+	asteroids "large rock" 2 0.8
+	asteroids "small metal" 11 1.28
+	asteroids "medium metal" 1 1.092
+	asteroids "large metal" 2 0.98
+	minables tungsten 1 2.184
+	minables lead 9 1.252
+
+system Kiro'ku
+	asteroids "small rock" 6 1.98288
+	asteroids "medium rock" 5 2.187
+	asteroids "large rock" 3 2.4786
+	asteroids "small metal" 5 4.05324
+	asteroids "medium metal" 6 2.4786
+	asteroids "large metal" 4 2.71188
+	minables aluminum 6 4.1796
+	minables iron 16 3.72371
+	minables lead 17 2.85492
+
+system Kiru'kichi
+	asteroids "small rock" 2 2.0128
+	asteroids "medium rock" 21 1.7816
+	asteroids "large rock" 5 1.5096
+	asteroids "small metal" 9 0.952
+	asteroids "medium metal" 28 1.5096
+	asteroids "large metal" 4 1.6456
+	minables aluminum 1 2.63967
+	minables copper 1 1.643
+	minables lead 3 2.38752
+
+system Kneirc
+	asteroids "small rock" 1 2
+	asteroids "medium rock" 2 2.64
+	asteroids "large rock" 3 1.68
+	asteroids "small metal" 2 2.08
+	asteroids "medium metal" 2 2.48
+	asteroids "large metal" 3 1.52
+	minables aluminum 12 2.816
+	minables iron 7 3.88
+	minables tungsten 26 2.72
+
+system Kochab
+	asteroids "large metal" 1 2.78208
+
+system "Kor Ak'Mari"
+	asteroids "small metal" 3 1.2096
+	asteroids "medium metal" 20 1.22976
+	asteroids "large metal" 6 0.62496
+	minables aluminum 21 1.32964
+	minables silicon 27 2.0892
+
+system "Kor En'lakfar"
+	asteroids "small rock" 1 0.336
+	asteroids "medium rock" 4 0.468
+	asteroids "large rock" 6 0.508
+	asteroids "small metal" 1 0.296
+	asteroids "medium metal" 18 0.448
+	asteroids "large metal" 6 0.428
+	minables aluminum 7 0.51738
+	minables iron 7 0.803492
+	minables silicon 14 0.696956
+
+system "Kor Fel'tar"
+	asteroids "small rock" 1 0.8316
+	asteroids "medium rock" 4 1.03488
+	asteroids "large rock" 1 0.66528
+	asteroids "small metal" 8 1.05336
+	asteroids "medium metal" 31 0.89628
+	asteroids "large metal" 1 0.76692
+	minables iron 48 1.15173
+	minables titanium 16 1.15021
+	minables uranium 13 1.2209
+
+system "Kor Men"
+	asteroids "small rock" 1 0.69768
+	asteroids "large rock" 1 0.71136
+	asteroids "small metal" 3 1.2996
+	asteroids "medium metal" 1 1.71
+	asteroids "large metal" 1 1.66896
+	minables copper 1 1.71544
+	minables silicon 4 1.71617
+	minables titanium 6 1.37405
+
+system "Kor Nor'peli"
+	asteroids "small rock" 1 1.51728
+	asteroids "medium rock" 3 1.62864
+	asteroids "large rock" 1 0.80736
+	asteroids "small metal" 1 1.29456
+	asteroids "medium metal" 12 0.89088
+	asteroids "large metal" 1 1.40592
+	minables silicon 4 2.01365
+
+system "Kor Tar'bei"
+	asteroids "small rock" 2 1.4304
+	asteroids "medium rock" 3 0.864
+	asteroids "large rock" 15 1.2384
+	asteroids "small metal" 3 0.912
+	asteroids "medium metal" 34 0.7968
+	asteroids "large metal" 15 1.2864
+	minables platinum 35 1.54719
+	minables silicon 100 1.79084
+
+system "Kor Zena'i"
+	asteroids "small rock" 1 2.4882
+	asteroids "large rock" 1 1.8966
+	asteroids "large metal" 1 1.7922
+
+system Kornephoros
+	asteroids "small rock" 25 4.176
+	asteroids "medium rock" 19 3.5148
+	asteroids "large rock" 5 5.0112
+	asteroids "small metal" 1 2.8884
+	asteroids "medium metal" 29 3.3408
+	asteroids "large metal" 1 4.698
+	minables lead 48 7.26176
+	minables silicon 24 6.20476
+	minables silver 13 7.48308
+
+system Korsmanath
+	asteroids "small rock" 1 0.96492
+	asteroids "medium rock" 1 1.03972
+	asteroids "large rock" 1 0.53108
+	asteroids "large metal" 1 0.65824
+
+system Kr-84
+	asteroids "large metal" 1 1.33
+
+system Kraz
+	asteroids "small rock" 1 2.88288
+	asteroids "medium rock" 8 2.70144
+	asteroids "large rock" 1 1.87488
+	asteroids "small metal" 1 1.65312
+	asteroids "medium metal" 11 1.33056
+	asteroids "large metal" 1 1.16928
+	minables lead 1 2.35292
+	minables silicon 3 2.82776
+	minables tungsten 4 3.62278
+
+system Kugel
+	asteroids "small rock" 12 1.2936
+	asteroids "medium rock" 5 0.91168
+	asteroids "large rock" 27 1.30592
+	asteroids "medium metal" 9 0.81312
+	asteroids "large metal" 1 0.7392
+	minables aluminum 10 2.27405
+	minables copper 5 1.43354
+
+system Kursa
+	asteroids "large metal" 1 1.548
+
+system L-118
+	asteroids "small rock" 2 1.32
+	asteroids "medium rock" 1 0.96
+	asteroids "large rock" 1 0.92
+	asteroids "small metal" 1 1.28
+	asteroids "medium metal" 1 0.88
+	asteroids "large metal" 1 1.12
+	minables aluminum 2 1.668
+	minables iron 3 2.12
+
+system L-6181
+	asteroids "small rock" 1 0.72
+	asteroids "medium metal" 1 0.64
+	asteroids "large metal" 1 0.6
+	minables titanium 2 0.928
+	minables copper 4 1.4276
+
+system "Last Word"
+	asteroids "small rock" 33 1.86296
+	asteroids "medium rock" 6 1.5312
+	asteroids "large rock" 6 1.41636
+	asteroids "small metal" 6 1.44188
+	asteroids "medium metal" 1 0.65076
+	asteroids "large metal" 1 1.914
+
+system Lesath
+	asteroids "medium rock" 2 1.93536
+	asteroids "large rock" 4 2.88
+	asteroids "medium metal" 2 1.75104
+	asteroids "large metal" 1 2.16576
+	minables silicon 3 4.10464
+	minables titanium 2 4.35064
+
+system Levana
+	asteroids "medium rock" 1 4.002
+	asteroids "large rock" 1 4.205
+	asteroids "small metal" 2 3.596
+	asteroids "medium metal" 3 3.828
+	asteroids "large metal" 6 4.06
+	minables lead 2 5.99044
+	minables uranium 8 7.00916
+
+system Li-7
+	asteroids "small rock" 6 1.3156
+	asteroids "medium rock" 1 1.7224
+	asteroids "large rock" 2 2.2964
+	asteroids "small metal" 1 1.6744
+	asteroids "medium metal" 3 2.1528
+	asteroids "large metal" 1 2.2724
+	minables aluminum 4 2.8692
+	minables silicon 9 2.7556
+
+system Lift
+	asteroids "small rock" 7 0.702
+	asteroids "medium rock" 14 0.4868
+	asteroids "large rock" 14 0.5428
+	asteroids "small metal" 35 0.702
+	asteroids "medium metal" 5 0.8424
+	asteroids "large metal" 2 0.8984
+	minables neodymium 12 1.2116
+	minables iron 11 1.116
+
+system Limen
+	asteroids "large metal" 1 1.10208
+
+system Lire
+	asteroids "large metal" 2 1.2
+	asteroids "small metal" 3 2.4
+	minables iron 3 2.4
+	minables titanium 21 3.2
+
+system Lloloi
+	asteroids "small rock" 1 1.048
+	asteroids "medium rock" 1 1
+	asteroids "large rock" 1 1.16
+	asteroids "medium metal" 1 1.32
+	asteroids "large metal" 4 1
+	minables copper 9 1.548
+
+system Lolami
+	asteroids "small rock" 14 0.67704
+	asteroids "medium rock" 11 0.66612
+	asteroids "large rock" 36 1.2012
+	asteroids "small metal" 1 1.02648
+	asteroids "medium metal" 6 1.50696
+	asteroids "large metal" 1 1.37592
+	minables silicon 40 1.24802
+	minables titanium 17 1.31104
+
+system "Lom Tahr"
+	asteroids "small rock" 1 1.1844
+	asteroids "medium rock" 2 0.8652
+	asteroids "large rock" 1 0.6552
+	asteroids "small metal" 1 0.7728
+	asteroids "medium metal" 4 1.176
+	asteroids "large metal" 1 0.8904
+	minables aluminum 1 1.4285
+	minables neodymium 17 1.7637
+
+system "Lone Cloud"
+	asteroids "medium rock" 24 1.8928
+	asteroids "large rock" 6 2.85376
+	asteroids "small metal" 1 3.69824
+	asteroids "medium metal" 19 4.04768
+	asteroids "large metal" 2 3.43616
+	minables aluminum 11 1.93581
+	minables silicon 27 2.00896
+
+system Lucina
+	asteroids "small rock" 1 1.836
+	asteroids "medium rock" 2 1.887
+	asteroids "large rock" 1 1.224
+	asteroids "small metal" 1 2.057
+	asteroids "medium metal" 1 2.21
+	asteroids "large metal" 1 0.85
+	minables aluminum 1 2.94136
+	minables lead 1 2.65489
+
+system Lumine
+	asteroids "small metal" 1 0.62
+	minables titanium 2 0.9048
+
+system Lurata
+	asteroids "medium rock" 1 1.69
+	asteroids "large rock" 1 3.25
+	asteroids "small metal" 1 2.704
+	asteroids "medium metal" 1 2.132
+	asteroids "large metal" 1 3.484
+	minables aluminum 2 4.64676
+	minables lead 3 3.44484
+
+system Luue-Saqru
+	asteroids "small rock" 6 2.4
+	asteroids "large rock" 3 0.8
+	asteroids "small metal" 5 1.6
+	asteroids "large metal" 6 1.2
+	minables silicon 8 2.4
+	minables aluminum 12 1.4
+
+system M-1188
+	asteroids "large metal" 1 1.016
+	minables uranium 1 1.464
+
+system MS-219
+	asteroids "large metal" 1 1.688
+
+system Madrigal
+	asteroids "small rock" 1 2.976
+	asteroids "large rock" 1 2.738
+	asteroids "small metal" 1 2.1724
+	asteroids "medium metal" 1 2.6784
+	asteroids "large metal" 1 2.8868
+
+system Makferuti
+	asteroids "small rock" 4 2.10824
+	asteroids "medium rock" 50 1.32848
+	asteroids "large rock" 6 1.02524
+	asteroids "large metal" 1 1.83388
+	minables aluminum 1 2.43442
+	minables iron 2 1.37675
+	minables silicon 1 2.15654
+
+system Maoni
+	asteroids "small rock" 1 0.764
+	asteroids "medium rock" 2 0.712
+	asteroids "large rock" 1 1.028
+	asteroids "small metal" 1 0.724
+	asteroids "medium metal" 12 0.684
+	asteroids "large metal" 7 0.948
+	minables copper 9 1.288
+
+system Markab
+	asteroids "small rock" 2 1.79452
+	asteroids "medium rock" 11 2.09612
+	asteroids "large rock" 2 0.81432
+	asteroids "small metal" 1 1.4326
+	asteroids "medium metal" 1 2.0358
+	asteroids "large metal" 1 1.59848
+	minables copper 15 2.00106
+	minables iron 8 3.22982
+
+system Markeb
+	asteroids "small rock" 5 2.0358
+	asteroids "medium rock" 1 0.9126
+	asteroids "large rock" 7 1.57248
+	asteroids "small metal" 6 1.2636
+	asteroids "medium metal" 2 2.07792
+	asteroids "large metal" 4 1.85328
+	minables silicon 11 3.12872
+	minables tungsten 5 1.68386
+
+system Maspa-Cavaasa
+	asteroids "large metal" 2 0.6
+	minables lead 8 0.6
+	minables silicon 4 0.8
+	minables tungsten 9 0.4
+
+system Maspa-Mavra
+	asteroids "small metal" 1 0.4
+	asteroids "large metal" 1 0.4
+	minables gold 1 0.4
+
+system Maspa-Raaqa
+	asteroids "small rock" 2 3.2
+	asteroids "large metal" 3 1.2
+	asteroids "small metal" 11 1.2
+	minables aluminum 12 2
+	minables iron 8 1.6
+
+system Matar
+	asteroids "large metal" 1 1.23552
+
+system Mebla
+	asteroids "medium metal" 3 0.87
+	asteroids "large metal" 1 1.89
+	minables gold 3 1.25156
+	minables iron 4 0.932804
+
+system Meblumem
+	asteroids "large metal" 1 0.9504
+
+system Mebsuta
+	asteroids "small rock" 1 1.65648
+	asteroids "large rock" 1 1.51844
+	asteroids "small metal" 1 1.12404
+	asteroids "medium metal" 3 1.0846
+	asteroids "large metal" 2 1.85368
+	minables iron 2 2.15417
+	minables titanium 1 1.83975
+
+system Meftarkata
+	asteroids "small rock" 1 0.72384
+	asteroids "medium rock" 1 0.6864
+	asteroids "large rock" 3 0.35568
+	asteroids "medium metal" 1 0.61152
+	asteroids "large metal" 1 0.77376
+	minables aluminum 3 0.811572
+
+system "Mego Faro"
+	asteroids "medium rock" 1 1.17648
+	asteroids "large rock" 1 0.92112
+	asteroids "small metal" 1 0.60192
+	asteroids "medium metal" 1 0.88464
+	asteroids "large metal" 1 1.11264
+
+system "Mego Inito"
+	asteroids "small rock" 1 2.1924
+	asteroids "medium rock" 1 2.32232
+	asteroids "large rock" 1 1.64024
+	asteroids "small metal" 1 1.08808
+	asteroids "medium metal" 7 1.12056
+	asteroids "large metal" 18 2.40352
+
+system "Mego Seo"
+	asteroids "small metal" 1 1.7496
+	asteroids "medium metal" 3 2.21616
+	asteroids "large metal" 1 1.43856
+
+system "Mei Yohn"
+	asteroids "medium rock" 1 2.05128
+	asteroids "large rock" 1 1.51536
+	asteroids "small metal" 1 1.9404
+	asteroids "medium metal" 1 2.36544
+	asteroids "large metal" 2 1.49688
+
+system Mekislepti
+	asteroids "small rock" 13 0.54208
+	asteroids "medium rock" 25 0.51304
+	asteroids "large rock" 4 0.52272
+	asteroids "small metal" 1 1.23904
+	asteroids "medium metal" 5 1.452
+	asteroids "large metal" 1 1.28744
+	minables iron 44 0.64232
+	minables silicon 88 0.766644
+
+system Mellow
+	asteroids "small rock" 5 0.492
+	asteroids "large rock" 12 0.3204
+	asteroids "small metal" 5 0.446
+	asteroids "medium metal" 4 0.3432
+	asteroids "large metal" 4 0.5204
+	minables neodymium 9 0.6348
+
+system Men
+	asteroids "small rock" 2 1.4016
+	asteroids "medium rock" 1 2.1504
+	asteroids "large rock" 1 2.3808
+	asteroids "small metal" 2 1.4592
+	asteroids "medium metal" 1 1.9968
+	asteroids "large metal" 5 1.2288
+	minables lead 9 1.8185
+	minables silver 10 2.0816
+
+system Menkalinan
+	asteroids "small rock" 3 1.08864
+	asteroids "medium rock" 4 1.96344
+	asteroids "large rock" 1 1.14696
+	asteroids "small metal" 7 0.972
+	asteroids "medium metal" 13 1.08864
+	asteroids "large metal" 1 1.28304
+	minables lead 8 2.03078
+	minables neodymium 8 1.62066
+	minables silicon 8 1.3676
+
+system Menkar
+	asteroids "small rock" 22 1.72
+	asteroids "medium rock" 7 2.98
+	asteroids "large rock" 9 2.58
+	asteroids "small metal" 7 1.28
+	asteroids "medium metal" 11 2.38
+	asteroids "large metal" 5 2.36
+	minables iron 59 4.0364
+	minables silver 11 2.56095
+	minables titanium 5 3.28601
+
+system Menkent
+	asteroids "small rock" 7 1.17312
+	asteroids "medium rock" 9 0.56576
+	asteroids "large rock" 6 0.416
+	asteroids "small metal" 1 0.50752
+	asteroids "medium metal" 1 0.96512
+	asteroids "large metal" 2 0.89024
+	minables aluminum 4 0.793764
+	minables copper 4 1.13781
+	minables tungsten 31 1.17603
+
+system Merak
+	asteroids "small rock" 1 1.67388
+	asteroids "medium rock" 17 2.24692
+	asteroids "large rock" 1 1.99056
+	asteroids "medium metal" 2 1.68896
+	asteroids "large metal" 1 1.0556
+	minables copper 2 3.01833
+	minables lead 13 3.64225
+	minables tungsten 5 3.43187
+
+system Mesuket
+	asteroids "large metal" 1 0.67032
+
+system Mg-24
+	asteroids "large metal" 1 1.4336
+
+system Miaplacidus
+	asteroids "small rock" 5 2.7608
+	asteroids "medium rock" 2 1.31376
+	asteroids "large rock" 10 0.952
+	asteroids "small metal" 1 2.22768
+	asteroids "medium metal" 4 2.15152
+	asteroids "large metal" 2 1.54224
+	minables iron 19 1.83295
+
+system Miblulub
+	asteroids "small rock" 15 0.4134
+	asteroids "medium rock" 34 0.6864
+	asteroids "large rock" 7 0.7878
+	asteroids "small metal" 1 0.858
+	asteroids "medium metal" 12 0.546
+	asteroids "large metal" 1 0.9906
+	minables lead 78 1.13217
+	minables silicon 12 1.18263
+	minables titanium 21 0.647396
+
+system Mimosa
+	asteroids "medium rock" 4 1.34792
+	asteroids "large rock" 1 2.17616
+	asteroids "small metal" 1 1.33168
+	asteroids "medium metal" 1 1.10432
+	asteroids "large metal" 1 1.98128
+	minables aluminum 1 1.88853
+	minables neodymium 1 2.13283
+
+system Minkar
+	asteroids "medium rock" 1 3.588
+	asteroids "large rock" 2 2.652
+	asteroids "small metal" 1 1.768
+	asteroids "medium metal" 8 3.354
+	asteroids "large metal" 2 3.718
+	minables aluminum 2 5.33744
+	minables iron 4 5.07768
+
+system Mintaka
+	asteroids "small rock" 7 2.774
+	asteroids "medium rock" 1 1.843
+	asteroids "large rock" 5 2.394
+	asteroids "small metal" 9 2.641
+	asteroids "large metal" 1 1.444
+	minables aluminum 11 3.94912
+	minables titanium 3 4.71968
+	minables uranium 9 2.78753
+
+system Mirach
+	asteroids "small rock" 17 1.39536
+	asteroids "medium rock" 13 1.26072
+	asteroids "large rock" 1 1.62792
+	asteroids "small metal" 1 1.61568
+	asteroids "medium metal" 12 0.90576
+	asteroids "large metal" 1 1.2852
+	minables lead 2 1.97782
+	minables titanium 21 1.81994
+
+system Mirfak
+	asteroids "small rock" 1 1.34368
+	asteroids "medium rock" 1 1.85744
+	asteroids "large rock" 1 1.42272
+	asteroids "small metal" 1 1.30416
+	asteroids "medium metal" 2 2.19336
+	asteroids "large metal" 1 2.45024
+	minables copper 1 2.8155
+	minables iron 3 1.98965
+	minables titanium 4 3.29697
+
+system Mirzam
+	asteroids "small rock" 5 1.3608
+	asteroids "medium rock" 8 1.78848
+	asteroids "large rock" 1 0.67392
+	asteroids "small metal" 3 1.15344
+	asteroids "large metal" 3 1.7496
+	minables iron 6 1.69344
+	minables silicon 24 3.01479
+	minables tungsten 2 2.38936
+
+system Misam
+	asteroids "small rock" 6 0.99672
+	asteroids "medium rock" 13 1.08272
+	asteroids "large rock" 1 1.0244
+	asteroids "small metal" 2 0.48008
+	asteroids "medium metal" 2 1.10808
+	asteroids "large metal" 1 0.90248
+	minables copper 22 1.1186
+	minables silver 18 0.554156
+	minables neodymium 14 0.724308
+
+system Mizar
+	asteroids "large metal" 1 1.05216
+
+system Mnashyu
+	asteroids "small rock" 1 2.032
+	asteroids "medium rock" 2 2.64
+	asteroids "large rock" 3 1.68
+	asteroids "small metal" 2 2.112
+	asteroids "medium metal" 2 2.508
+	asteroids "large metal" 3 1.556
+	minables aluminum 1 2.816
+	minables titanium 8 1.9
+	minables tungsten 22 2.72
+
+system Mohuwo
+	asteroids "small metal" 1 2.712
+	asteroids "medium metal" 1 2.212
+	asteroids "large metal" 1 2.212
+
+system Moktar
+	asteroids "small rock" 1 1.978
+	asteroids "medium rock" 1 3.358
+	asteroids "large rock" 1 1.932
+	asteroids "small metal" 1 1.794
+	asteroids "medium metal" 1 1.15
+	asteroids "large metal" 1 2.783
+	minables aluminum 4 2.93162
+	minables lead 2 5.02308
+	minables silicon 2 4.8274
+
+system Mora
+	asteroids "medium rock" 11 0.7722
+	asteroids "large rock" 7 0.79508
+	asteroids "medium metal" 1 0.5148
+	asteroids "large metal" 7 0.41756
+	minables iron 25 0.729648
+	minables silicon 11 0.684324
+	minables tungsten 10 1.16203
+
+system Mosaa-Iyra
+	asteroids "small rock" 4 1.6
+	asteroids "large rock" 2 1.2
+	asteroids "small metal" 4 2
+	minables silicon 11 3.6
+	minables lead 18 1.6
+	minables gold 2 3.2
+
+system Mote
+	asteroids "small metal" 1 2.5916
+
+system Muhlifain
+	asteroids "large metal" 1 0.84744
+
+system Muphrid
+	asteroids "small rock" 2 1.89392
+	asteroids "medium rock" 1 1.2768
+	asteroids "large rock" 2 1.36192
+	asteroids "small metal" 1 2.8728
+	asteroids "large metal" 1 2.04288
+	minables tungsten 3 1.99436
+
+system Myiara-Nnesa
+	asteroids "large metal" 2 1.2248
+	minables iron 8 0.6
+
+system Myruet-Kvelq
+	asteroids "small rock" 5 1.914
+	asteroids "medium rock" 13 1.5696
+	asteroids "large rock" 1 0.8932
+	asteroids "large metal" 4 1.2888
+
+system N-14
+	asteroids "large metal" 1 1.9376
+
+system Na-23
+	asteroids "small metal" 2 1.2672
+	asteroids "medium metal" 1 1.682
+	asteroids "large metal" 1 1.7048
+
+system Naos
+	asteroids "medium rock" 33 1.55904
+	asteroids "large rock" 1 2.52672
+	asteroids "large metal" 1 2.47296
+	minables copper 21 2.02115
+	minables silicon 12 2.71148
+	minables titanium 35 1.62181
+
+system Naper
+	asteroids "small rock" 1 0.83028
+	asteroids "medium rock" 3 0.38896
+	asteroids "large rock" 2 0.53108
+	asteroids "small metal" 1 1.05468
+	asteroids "medium metal" 11 1.11452
+	asteroids "large metal" 3 0.56848
+	minables aluminum 23 1.38438
+	minables lead 1 0.930328
+	minables titanium 17 1.54722
+
+system Ne-20
+	asteroids "small rock" 1 0.8052
+	asteroids "large rock" 1 0.7508
+	asteroids "small metal" 1 0.7944
+	asteroids "medium metal" 1 0.62
+	minables neodymium 4 1.3012
+
+system Nenia
+	asteroids "small rock" 1 0.57408
+	asteroids "medium rock" 2 0.92
+	asteroids "large rock" 1 0.82432
+	asteroids "small metal" 1 0.92
+	asteroids "large metal" 1 0.49312
+	minables aluminum 7 0.786924
+	minables platinum 2 0.572052
+	minables titanium 5 0.714508
+	minables silicon 27 0.296052
+	minables iron 18 0.621228
+	minables silver 4 0.5096
+
+system Nihal
+	asteroids "small rock" 4 1.26672
+	asteroids "medium rock" 1 1.60524
+	asteroids "large rock" 24 1.59432
+	asteroids "small metal" 1 0.546
+	asteroids "medium metal" 2 1.2558
+	asteroids "large metal" 7 1.3104
+	minables silicon 58 1.89388
+	minables titanium 41 1.68696
+
+system Nnatai
+	asteroids "small rock" 1 1.04
+	asteroids "large rock" 1 1.2
+	asteroids "small metal" 2 1.2
+	asteroids "medium metal" 2 1.64
+	asteroids "large metal" 1 1.68
+	minables aluminum 1 2.3
+	minables lead 7 2.476
+
+system Nnaug
+	asteroids "small rock" 1 0.44
+	asteroids "medium rock" 1 0.56
+	asteroids "large rock" 1 0.48
+	asteroids "medium metal" 1 0.72
+	asteroids "large metal" 1 0.48
+
+system Nocte
+	asteroids "small rock" 24 0.78232
+	asteroids "medium rock" 3 0.76384
+	asteroids "large rock" 6 0.59136
+	asteroids "small metal" 2 0.73304
+	asteroids "medium metal" 15 0.91784
+	asteroids "large metal" 4 0.68376
+	minables copper 46 1.19265
+	minables iron 18 1.51238
+	minables titanium 4 1.06929
+
+system Nona
+	asteroids "large metal" 1 1.2
+	asteroids "medium metal" 1 2.8
+	asteroids "small metal" 1 3.2
+	minables lead 4 4
+
+system Nonet
+	asteroids "small metal" 1 0.4568
+	asteroids "medium metal" 1 0.614
+	asteroids "large metal" 1 1.3996
+	minables uranium 8 0.4076
+	minables titanium 17 0.7172
+
+system Nssryos
+	asteroids "small rock" 5 1.56
+	asteroids "medium rock" 8 1.04
+	asteroids "large rock" 1 1.368
+	asteroids "small metal" 1 1.8
+	asteroids "medium metal" 3 1.12
+	asteroids "large metal" 2 1.6
+	minables titanium 4 1.708
+	minables silver 6 2.052
+
+system Nunki
+	asteroids "small rock" 3 1.34064
+	asteroids "medium rock" 15 0.72576
+	asteroids "large rock" 3 0.79632
+	asteroids "small metal" 1 1.37088
+	asteroids "medium metal" 1 0.74592
+	asteroids "large metal" 1 0.76608
+	minables iron 8 1.48178
+	minables titanium 7 1.32497
+	minables tungsten 23 1.33527
+
+system O-16
+	asteroids "medium rock" 1 1.5748
+	asteroids "large rock" 1 1.6172
+
+system O-3184
+	asteroids "medium rock" 1 2.7
+	asteroids "large metal" 1 2.736
+	minables iron 5 0.892
+	minables lead 2 1.372
+
+system Oblate
+	asteroids "small rock" 1 0.84
+	asteroids "medium rock" 1 0.55776
+	asteroids "large rock" 1 0.71904
+	asteroids "small metal" 1 0.88704
+	asteroids "medium metal" 2 0.88704
+	asteroids "large metal" 1 0.95424
+	minables iron 4 1.55478
+	minables lead 1 1.54414
+	minables silicon 3 0.937104
+
+system Octet
+	asteroids "small metal" 1 0.53
+	asteroids "medium metal" 2 0.6912
+	asteroids "large metal" 1 1.0168
+	minables neodymium 4 0.7272
+	minables lead 4 0.4824
+
+system Oihaug
+	asteroids "small rock" 1 0.62
+	asteroids "medium rock" 1 0.596
+	asteroids "large rock" 2 0.796
+	asteroids "small metal" 1 0.528
+	asteroids "medium metal" 15 0.764
+	asteroids "large metal" 2 0.744
+	minables aluminum 6 1.472
+	minables copper 22 1.404
+	minables tungsten 11 1.024
+
+system Ojstaan-Sola
+	asteroids "small rock" 1 0.886
+	asteroids "medium rock" 6 1.4212
+	asteroids "large rock" 6 1.5548
+	asteroids "small metal" 2 1.5216
+	asteroids "medium metal" 1 2.2572
+	asteroids "large metal" 1 1.07
+	minables iron 8 1
+	minables silver 5 1.2
+	minables silicon 16 1.32
+
+system Ookmya
+	asteroids "large rock" 3 2.28
+	asteroids "small metal" 27 2.4
+	asteroids "medium metal" 11 1.6
+	asteroids "large metal" 1 3.076
+	minables lead 5 0.48
+
+system Oosuoro
+	asteroids "small metal" 1 1.66
+	asteroids "medium metal" 3 1.36
+	asteroids "large metal" 1 1.108
+	minables neodymium 7 0.76
+	minables aluminum 6 0.92
+
+system Opera
+	asteroids "medium rock" 1 1.674
+	asteroids "large rock" 1 1.7012
+	asteroids "small metal" 2 1.7552
+	asteroids "medium metal" 10 1.62
+	asteroids "large metal" 7 2.646
+	minables iron 3 2.2564
+
+system Orbona
+	asteroids "small rock" 4 1.596
+	asteroids "medium rock" 7 1.428
+	asteroids "large rock" 1 1.632
+	asteroids "small metal" 5 1.704
+	asteroids "medium metal" 9 0.768
+	asteroids "large metal" 1 1.74
+	minables platinum 19 1.76126
+	minables tungsten 36 2.17174
+	minables gold 28 1.91772
+
+system Orvala
+	asteroids "small rock" 5 0.576
+	asteroids "medium rock" 1 1.05216
+	asteroids "large rock" 29 0.68352
+	asteroids "small metal" 28 0.576
+	asteroids "large metal" 5 0.39168
+	minables copper 4 0.801288
+	minables lead 13 0.786544
+
+system Osolaa-Uuoru
+	asteroids "small rock" 2 2.8
+	asteroids "large rock" 1 3.2
+
+system Ossipago
+	asteroids "small rock" 5 0.6384
+	asteroids "medium rock" 1 0.46816
+	asteroids "large rock" 3 0.837012
+	asteroids "small metal" 1 0.65968
+	asteroids "medium metal" 1 0.40432
+	asteroids "large metal" 1 0.82992
+	minables aluminum 1 1.36515
+	minables lead 1 1.0074
+	minables platinum 1 1.34268
+
+system Oublaa-Khora
+	asteroids "small rock" 1 0.8
+	asteroids "small metal" 1 1.2
+
+system "Over the Rainbow"
+	asteroids "small rock" 1 1.32392
+	asteroids "medium rock" 2 1.3338
+	asteroids "large rock" 1 0.84968
+	asteroids "small metal" 1 1.19548
+	asteroids "medium metal" 2 1.46224
+	asteroids "large metal" 1 0.80028
+
+system P-31
+	asteroids "medium metal" 1 1.316
+
+system Paeli
+	asteroids "large metal" 1 1.6
+	asteroids "large rock" 1 0.8
+	asteroids "medium metal" 1 1.2
+	asteroids "medium rock" 1 1.2
+	asteroids "small rock" 2 0.8
+	minables aluminum 3 1.6
+	minables lead 3 2
+	minables titanium 2 1.6
+
+system Pantica
+	asteroids "small rock" 1 0.459948
+	asteroids "medium rock" 4 0.316212
+	asteroids "large rock" 1 0.5544
+	asteroids "small metal" 1 0.472268
+	asteroids "medium metal" 1 0.476372
+	asteroids "large metal" 6 0.496908
+	minables aluminum 1 0.840116
+
+system Parca
+	asteroids "small rock" 8 1.7632
+	asteroids "medium rock" 4 2.20864
+	asteroids "large rock" 1 1.16928
+	asteroids "medium metal" 1 1.24352
+	asteroids "large metal" 1 1.856
+	minables copper 5 2.15194
+	minables lead 3 2.28783
+
+system "Paru Paru"
+	asteroids "small rock" 12 1.35408
+	asteroids "medium rock" 1 0.8736
+	asteroids "large rock" 6 1.41232
+	asteroids "small metal" 2 1.47056
+	asteroids "medium metal" 2 1.36864
+	asteroids "large metal" 2 2.06752
+
+system Patir
+	asteroids "large metal" 1 0.8
+	asteroids "large rock" 1 1.2
+	asteroids "medium rock" 1 1.6
+	asteroids "small rock" 4 0.8
+	minables lead 151 6
+	minables iron 83 2.4
+	minables titanium 74 4
+	minables aluminum 68 5.2
+	minables copper 39 3.2
+
+system Pbelnep
+	asteroids "small rock" 3 1.156
+	asteroids "medium rock" 11 1.124
+	asteroids "large rock" 1 1.488
+	asteroids "small metal" 1 1.156
+	asteroids "medium metal" 2 1.256
+	asteroids "large metal" 6 1.456
+	minables copper 9 1.336
+	minables silicon 38 0.64
+	minables titanium 3 2.3
+
+system Peacock
+	asteroids "small rock" 4 1.224
+	asteroids "medium rock" 16 1.3248
+	asteroids "large rock" 6 2.16
+	asteroids "small metal" 20 2.0016
+	asteroids "medium metal" 14 2.1312
+	asteroids "large metal" 1 1.1088
+	minables lead 37 2.70091
+	minables silicon 17 2.45112
+	minables silver 3 2.75243
+
+system Peak
+	asteroids "small rock" 2 0.736
+	asteroids "medium rock" 14 0.5444
+	asteroids "large rock" 5 0.6856
+	asteroids "small metal" 2 0.5848
+	asteroids "medium metal" 1 0.776
+	asteroids "large metal" 2 0.998
+	minables iron 2 1.2068
+	minables aluminum 22 1.2424
+	minables silicon 11 1.4404
+
+system Pearl
+	asteroids "small rock" 7 2.4992
+	asteroids "medium rock" 1 1.5444
+	asteroids "large rock" 16 2.7236
+	asteroids "medium metal" 2 1.7692
+	asteroids "large metal" 1 1.46
+	minables tungsten 3 2.7172
+	minables iron 6 2.8372
+
+system "Pedita Pri"
+	asteroids "small rock" 1 1.032
+	asteroids "medium rock" 1 1.056
+	asteroids "large rock" 5 1.176
+	asteroids "small metal" 1 0.72
+	asteroids "medium metal" 1 1.02
+	asteroids "large metal" 1 1.068
+	minables iron 15 1.21
+	minables yottrite 2 2.8
+
+system "Pedita Sec"
+	asteroids "large metal" 1 1.8552
+	minables yottrite 4 2.8
+
+system Pelaa-Muora
+	asteroids "small rock" 2 2.13
+	asteroids "medium rock" 17 1.68
+	asteroids "large rock" 1 2.73
+	asteroids "small metal" 2 2.55
+	asteroids "medium metal" 1 2.1
+	asteroids "large metal" 1 2.31
+	minables neodymium 7 2.5352
+	minables copper 12 2.8332
+	minables gold 4 1.6
+	minables silver 8 2.04
+
+system Pelubta
+	asteroids "small rock" 5 1.792
+	asteroids "medium rock" 1 2.5984
+	asteroids "large rock" 15 1.00352
+	asteroids "small metal" 1 1.2544
+	asteroids "medium metal" 6 2.24
+	asteroids "large metal" 1 1.792
+	minables iron 17 2.72769
+	minables lead 2 1.45334
+	minables uranium 29 1.95015
+
+system Peragenor
+	asteroids "medium rock" 1 1.0584
+	asteroids "large rock" 1 0.702
+	asteroids "medium metal" 1 0.9612
+	asteroids "large metal" 1 1.1016
+
+system Peresedersi
+	asteroids "small rock" 10 0.5612
+	asteroids "medium rock" 1 0.874
+	asteroids "large rock" 2 0.6164
+	asteroids "small metal" 8 0.9752
+	asteroids "medium metal" 1 1.2788
+	asteroids "large metal" 1 1.288
+	minables aluminum 5 0.982408
+	minables iron 2 0.907632
+	minables yottrite 2 1.83452
+
+system Perfica
+	asteroids "small rock" 1 0.141864
+	asteroids "small metal" 1 0.177332
+	asteroids "medium metal" 2 0.222932
+	asteroids "large metal" 2 0.3344
+	minables iron 6 0.338948
+
+system Persian
+	asteroids "small rock" 1 1.5548
+	asteroids "medium rock" 5 3.4684
+	asteroids "large rock" 7 1.98536
+	asteroids "small metal" 1 2.58336
+	asteroids "medium metal" 1 2.67904
+	asteroids "large metal" 1 1.65048
+	minables lead 6 4.93948
+	minables silicon 6 3.22014
+	minables tungsten 16 4.4344
+
+system Persitar
+	asteroids "small rock" 14 1.3392
+	asteroids "medium rock" 1 1.7928
+	asteroids "large rock" 1 1.944
+	asteroids "large metal" 1 2.9376
+	minables silicon 2 2.13979
+	minables titanium 4 1.58937
+	minables yottrite 7 1.98588
+
+system Phact
+	asteroids "small rock" 1 0.43264
+	asteroids "medium rock" 14 0.92612
+	asteroids "large rock" 1 0.73684
+	asteroids "small metal" 2 0.47996
+	asteroids "medium metal" 11 0.34476
+	asteroids "large metal" 3 0.65572
+	minables silicon 6 1.2708
+	minables titanium 15 0.873764
+
+system Phecda
+	asteroids "small rock" 36 1.28
+	asteroids "medium rock" 11 2.78
+	asteroids "large rock" 8 1.5
+	asteroids "small metal" 3 2.74
+	asteroids "medium metal" 8 1.08
+	asteroids "large metal" 1 2.22
+	minables lead 41 2.27346
+	minables silicon 72 1.73895
+	minables titanium 39 2.11214
+
+system Pherkad
+	asteroids "large metal" 1 1.07536
+
+system Phurad
+	asteroids "small rock" 16 4.7628
+	asteroids "medium rock" 1 3.9204
+	asteroids "large rock" 1 2.4948
+	asteroids "small metal" 1 3.6936
+	asteroids "medium metal" 2 4.4712
+	asteroids "large metal" 3 2.3004
+	minables aluminum 22 7.58308
+	minables lead 26 6.00556
+
+system Piadenli
+	asteroids "small rock" 2 1.84704
+	asteroids "medium rock" 17 1.34784
+	asteroids "large rock" 1 2.22976
+	asteroids "medium metal" 2 2.29632
+	asteroids "large metal" 1 1.7472
+
+system Pik'ro'iyak
+	asteroids "large metal" 1 1.49952
+
+system Pinnacle
+	asteroids "small rock" 1 1.782
+	asteroids "medium rock" 3 2.1332
+	asteroids "large rock" 1 2.322
+	asteroids "small metal" 1 1.3768
+	asteroids "medium metal" 1 2.214
+	asteroids "large metal" 1 1.458
+
+system Plort
+	asteroids "small rock" 1 2.94424
+	asteroids "medium rock" 8 1.83768
+	asteroids "large rock" 3 1.6796
+	asteroids "small metal" 4 2.13408
+	asteroids "medium metal" 16 2.01552
+	asteroids "large metal" 1 2.11432
+	minables aluminum 62 2.46618
+	minables uranium 3 2.14524
+
+system Polaris
+	asteroids "small rock" 1 3.068
+	asteroids "medium rock" 1 3.172
+	asteroids "large rock" 1 1.664
+	asteroids "large metal" 1 1.508
+	minables copper 1 2.69579
+	minables tungsten 1 2.30777
+
+system Polerius
+	asteroids "small rock" 1 1.6
+	asteroids "medium rock" 2 2
+	asteroids "large rock" 1 1.2
+	asteroids "small metal" 3 1.6
+	asteroids "medium metal" 4 0.8
+	asteroids "large metal" 1 1.6
+	minables gold 1 1.2
+	minables lead 2 1.2
+
+system Pollux
+	asteroids "small rock" 1 3.576
+	asteroids "medium rock" 2 1.392
+	asteroids "large rock" 1 2.592
+	asteroids "medium metal" 1 3.24
+	asteroids "large metal" 1 3.024
+
+system Porrima
+	asteroids "small rock" 4 1.89336
+	asteroids "medium rock" 7 1.21716
+	asteroids "large rock" 1 1.00464
+	asteroids "small metal" 1 2.39568
+	asteroids "medium metal" 3 1.39104
+	asteroids "large metal" 1 2.45364
+	minables aluminum 4 2.5364
+	minables titanium 5 1.98056
+	minables tungsten 5 1.79298
+
+system "Porta Terra"
+	asteroids "large metal" 1 1.0444
+
+system Postlude
+	asteroids "medium metal" 3 2.1872
+	asteroids "large metal" 1 2.6536
+	minables lead 1 3.4616
+
+system Postverta
+	asteroids "medium rock" 1 0.8
+	asteroids "large rock" 1 1.2
+	asteroids "medium metal" 10 0.4
+	asteroids "large metal" 2 1.2
+
+system Prakacha'a
+	asteroids "small rock" 6 0.7896
+	asteroids "medium rock" 9 0.5936
+	asteroids "large rock" 4 0.7
+	asteroids "small metal" 4 0.7
+	asteroids "medium metal" 37 0.6552
+	asteroids "large metal" 5 0.4368
+	minables iron 104 1.11731
+	minables silicon 50 0.711924
+
+system Prelude
+	asteroids "small rock" 1 1.6444
+	asteroids "medium rock" 1 1.5812
+	asteroids "large rock" 1 1.834
+	asteroids "small metal" 1 1.1596
+	asteroids "medium metal" 1 1.602
+	asteroids "large metal" 1 1.602
+	minables iron 12 2.9848
+	minables gold 4 2.55
+	minables lead 5 3.0576
+	minables titanium 12 1.4068
+	minables platinum 8 7.2964
+	minables uranium 3 8.2048
+
+system Procyon
+	asteroids "small rock" 2 1.76904
+	asteroids "medium rock" 3 1.10376
+	asteroids "large rock" 31 1.78416
+	asteroids "small metal" 2 1.19448
+	asteroids "medium metal" 25 1.07352
+	asteroids "large metal" 1 1.7388
+	minables iron 1 2.0462
+	minables silicon 84 1.65518
+
+system Prosa
+	asteroids "medium metal" 2 0.8
+	asteroids "large metal" 1 0.8
+	asteroids "small rock" 1 0.4
+	asteroids "medium rock" 3 0.4
+	asteroids "large rock" 3 0.4
+	minables copper 5 0.8
+
+system Ptetubo
+	asteroids "small rock" 1 0.452
+	asteroids "medium rock" 1 0.52
+	asteroids "large rock" 2 0.48
+	asteroids "small metal" 1 0.56
+	asteroids "medium metal" 2 0.504
+	asteroids "large metal" 1 0.44
+	minables copper 44 1.248
+	minables uranium 2 0.36
+	minables titanium 3 0.92
+
+system Ptobeh
+	asteroids "large metal" 1 0.68
+
+system "Pug Iyik"
+	asteroids "small rock" 7 3.05424
+	asteroids "medium rock" 1 2.78208
+	asteroids "large rock" 6 2.60064
+	asteroids "small metal" 2 3.08448
+	asteroids "medium metal" 36 3.41712
+	asteroids "large metal" 7 4.3848
+	minables lead 7 5.75348
+
+system Pukako
+	asteroids "small rock" 4 0.212
+	asteroids "medium rock" 31 0.244
+	asteroids "large rock" 1 0.232
+	asteroids "large metal" 1 0.26
+	minables lead 5 0.438
+	minables neodymium 1 0.304
+
+system Quartet
+	asteroids "small metal" 2 0.72
+	asteroids "medium metal" 1 0.624
+	asteroids "large metal" 1 0.656
+	minables gold 14 0.406
+
+system Quintessence
+	asteroids "small metal" 10 1.3996
+	asteroids "medium metal" 1 1.892
+	minables platinum 12 2.2108
+	minables tungsten 14 1.914
+
+system Quintet
+	asteroids "medium metal" 1 0.5288
+	asteroids "large metal" 1 0.572
+	minables lead 7 0.7692
+	minables copper 8 0.5884
+
+system Raaqa-Ryuit
+	asteroids "small rock" 3 1.6
+	asteroids "small metal" 2 4.8
+
+system Rajak
+	asteroids "small rock" 3 0.92928
+	asteroids "medium rock" 10 1.66144
+	asteroids "large rock" 3 1.66144
+	asteroids "medium metal" 1 1.67552
+	asteroids "large metal" 1 0.73216
+	minables silicon 5 1.94626
+
+system Rasalhague
+	asteroids "small rock" 1 0.76
+	asteroids "medium rock" 6 1.0184
+	asteroids "large rock" 1 0.5168
+	asteroids "small metal" 2 0.8816
+	asteroids "medium metal" 2 1.0792
+	asteroids "large metal" 1 0.9956
+	minables aluminum 7 1.8518
+	minables iron 5 1.19582
+	minables silicon 10 1.27941
+
+system Rastaban
+	asteroids "small rock" 1 1.55064
+	asteroids "medium rock" 12 3.07944
+	asteroids "large rock" 1 2.79552
+	asteroids "medium metal" 1 1.638
+	asteroids "large metal" 1 2.9484
+	minables copper 8 3.94563
+	minables lead 8 4.83704
+	minables titanium 1 3.4463
+
+system "Rati Cal"
+	asteroids "small rock" 1 1.1868
+	asteroids "large rock" 1 0.6348
+	asteroids "small metal" 6 0.9752
+	asteroids "medium metal" 1 1.3064
+	asteroids "large metal" 5 1.242
+	minables titanium 2 1.15168
+	minables tungsten 3 1.32273
+
+system "Ravu Kon"
+	asteroids "small rock" 8 0.5256
+	asteroids "medium rock" 7 0.9936
+	asteroids "large rock" 3 0.4392
+	asteroids "small metal" 4 0.5328
+	asteroids "medium metal" 9 1.0008
+	asteroids "large metal" 1 0.4608
+
+system Regor
+	asteroids "large metal" 1 0.91872
+
+system Regulus
+	asteroids "small rock" 6 1.51008
+	asteroids "medium rock" 9 0.858
+	asteroids "large rock" 1 1.16688
+	asteroids "small metal" 1 0.6292
+	asteroids "medium metal" 5 0.92664
+	asteroids "large metal" 3 1.63592
+	minables copper 8 1.8285
+	minables lead 36 1.97949
+
+system Relifer
+	asteroids "large metal" 1 1.2
+	asteroids "large rock" 1 0.8
+	asteroids "medium metal" 1 1.2
+	asteroids "medium rock" 2 0.4
+	asteroids "small metal" 4 1.2
+	asteroids "small rock" 1 0.8
+	minables lead 6 1.6
+	minables silver 13 1.6
+
+system Remembrance
+	asteroids "small rock" 2 0.6864
+	asteroids "medium rock" 5 0.48
+	asteroids "large rock" 1 0.3504
+	asteroids "small metal" 1 0.2736
+	asteroids "medium metal" 3 0.2976
+	asteroids "large metal" 1 0.2496
+	minables aluminum 13 0.83644
+	minables iron 9 0.775832
+
+system Rhapsody
+	asteroids "small rock" 2 1.2916
+	asteroids "medium rock" 1 1.3912
+	asteroids "large rock" 2 1.3912
+	asteroids "small metal" 1 1.416
+	asteroids "medium metal" 1 1.8132
+	asteroids "large metal" 5 2.0864
+	minables aluminum 7 3.432
+	minables silver 1 2.216
+
+system Rigel
+	asteroids "small rock" 2 4.4304
+	asteroids "medium rock" 8 1.56
+	asteroids "large rock" 7 4.212
+	asteroids "small metal" 18 2.1528
+	asteroids "medium metal" 6 2.652
+	asteroids "large metal" 6 4.68
+	minables copper 6 4.21784
+	minables neodymium 17 4.69508
+	minables tungsten 5 5.33108
+
+system Ritilas
+	asteroids "large metal" 1 1.6
+	asteroids "large rock" 4 0.8
+	asteroids "medium rock" 25 0.8
+	asteroids "small rock" 1 1.2
+	minables aluminum 28 2
+	minables copper 4 2
+	minables iron 1 1.6
+
+system Rivulet
+	asteroids "small metal" 1 2.0092
+	asteroids "large metal" 2 2.4168
+	minables aluminum 14 2.6604
+
+system Rota
+	asteroids "small rock" 1 0.9024
+	asteroids "medium rock" 1 0.864
+	asteroids "large rock" 1 0.7968
+	asteroids "small metal" 1 0.8448
+	asteroids "medium metal" 2 0.6912
+	asteroids "large metal" 2 0.5568
+	minables copper 4 1.6484
+	minables iron 1 1.4164
+	minables lead 5 1.3592
+
+system Rouseu
+	asteroids "small rock" 26 0.536
+	asteroids "medium rock" 8 0.928
+	asteroids "large rock" 21 0.7
+	asteroids "large metal" 1 0.604
+	minables aluminum 5 3.464
+	minables gold 2 2.04
+
+system Ruchbah
+	asteroids "small rock" 1 1.93648
+	asteroids "medium rock" 3 0.85904
+	asteroids "large rock" 11 1.90736
+	asteroids "small metal" 1 1.44144
+	asteroids "medium metal" 3 0.81536
+	asteroids "large metal" 5 1.9656
+	minables tungsten 3 2.50973
+
+system Rutilicus
+	asteroids "small rock" 1 0.76752
+	asteroids "medium rock" 2 0.78624
+	asteroids "large rock" 1 0.81432
+	asteroids "small metal" 3 0.58968
+	asteroids "medium metal" 10 0.48672
+	asteroids "large metal" 1 0.91728
+	minables copper 7 0.846904
+	minables lead 14 0.888508
+	minables titanium 9 0.588636
+
+system S-32
+	asteroids "small rock" 1 0.82
+	asteroids "medium rock" 1 0.8736
+	asteroids "large rock" 1 1.1692
+	asteroids "small metal" 1 1.008
+	asteroids "large metal" 1 0.7392
+	minables iron 1 1.22
+
+system Sabik
+	asteroids "small rock" 1 2.2736
+	asteroids "medium rock" 1 1.8676
+	asteroids "large rock" 1 2.22488
+	asteroids "small metal" 1 2.01376
+	asteroids "medium metal" 6 2.1924
+	asteroids "large metal" 1 0.8932
+	minables aluminum 4 3.66944
+	minables iron 2 2.81942
+
+system Sabriset
+	asteroids "small rock" 1 1.5714
+	asteroids "medium rock" 1 1.053
+	asteroids "large rock" 1 1.9116
+	asteroids "small metal" 4 1.7496
+	asteroids "medium metal" 1 2.0574
+	asteroids "large metal" 1 1.7334
+	minables aluminum 8 3.03823
+	minables tungsten 2 2.39044
+
+system Sadalmelik
+	asteroids "small rock" 1 1.352
+	asteroids "medium rock" 44 1.20328
+	asteroids "large rock" 1 1.18976
+	asteroids "medium metal" 1 1.36552
+	asteroids "large metal" 1 2.028
+	minables iron 19 1.47058
+	minables tungsten 3 1.97401
+
+system Sadalsuud
+	asteroids "small rock" 1 1.6464
+	asteroids "large rock" 1 0.63504
+	asteroids "large metal" 1 1.25832
+
+system Sadr
+	asteroids "small rock" 10 1.99728
+	asteroids "medium rock" 4 1.83312
+	asteroids "large rock" 2 2.03832
+	asteroids "small metal" 2 1.34064
+	asteroids "medium metal" 2 1.25856
+	asteroids "large metal" 11 1.01232
+	minables aluminum 38 1.81389
+	minables iron 10 1.5949
+	minables titanium 23 2.96433
+
+system Sail
+	asteroids "small rock" 1 1.736
+	asteroids "medium rock" 1 2.1328
+	asteroids "large rock" 1 1.8352
+	asteroids "small metal" 1 2.4056
+	asteroids "medium metal" 1 2.0336
+	asteroids "large metal" 1 2.2072
+	minables platinum 12 1.9204
+	minables iron 9 1.1596
+	minables aluminum 18 0.4924
+	minables uranium 5 1.4328
+
+system Saiph
+	asteroids "small rock" 21 2.59896
+	asteroids "medium rock" 14 2.16216
+	asteroids "large rock" 3 1.2012
+	asteroids "small metal" 1 2.77368
+	asteroids "large metal" 1 1.59432
+
+system Salipastart
+	asteroids "small rock" 1 2.68464
+	asteroids "medium rock" 2 1.75168
+	asteroids "large rock" 2 2.38
+	asteroids "medium metal" 2 1.98016
+	asteroids "large metal" 1 0.97104
+	minables neodymium 23 3.17007
+	minables silicon 13 3.73096
+
+system Saquergen
+	asteroids "small rock" 1 1.5642
+	asteroids "medium rock" 1 1.7302
+	asteroids "small metal" 1 2.68572
+	minables gold 2 1.21741
+	minables yottrite 4 1.87817
+
+system Sargas
+	asteroids "large metal" 1 1.06624
+
+system Sarin
+	asteroids "large metal" 1 0.696
+
+system Sayaiban
+	asteroids "small rock" 3 0.8424
+	asteroids "medium rock" 12 0.7344
+	asteroids "large rock" 8 1.1016
+	asteroids "small metal" 1 1.1016
+	asteroids "medium metal" 35 0.5508
+	asteroids "large metal" 1 0.648
+	minables iron 1 1.13031
+	minables titanium 6 0.872828
+	minables tungsten 27 1.18416
+
+system Scheat
+	asteroids "large metal" 1 2.02188
+
+system Schedar
+	asteroids "small rock" 2 0.6944
+	asteroids "medium rock" 1 0.3584
+	asteroids "large rock" 1 0.4592
+	asteroids "small metal" 1 0.784
+	asteroids "medium metal" 1 0.3864
+	asteroids "large metal" 2 0.448
+	minables lead 2 1.02804
+
+system Scija
+	asteroids "small rock" 8 1.04
+	asteroids "medium rock" 1 0.912
+	asteroids "large rock" 1 0.96
+	asteroids "small metal" 1 1.36
+	asteroids "medium metal" 1 0.96
+	asteroids "large metal" 2 1.08
+	minables iron 19 0.48
+	minables aluminum 6 0.6
+
+system Sedes
+	asteroids "medium rock" 1 1.438
+	asteroids "large rock" 1 1.488
+	asteroids "small metal" 1 1.4044
+	asteroids "medium metal" 1 0.9696
+	asteroids "large metal" 1 1.5716
+
+system Segesta
+	asteroids "small rock" 1 0.76464
+	asteroids "medium rock" 1 0.56376
+	asteroids "large rock" 1 0.66744
+	asteroids "small metal" 1 0.39528
+	asteroids "medium metal" 1 0.46656
+	asteroids "large metal" 1 0.40176
+	minables aluminum 4 1.10769
+	minables gold 2 1.07636
+
+system Seginus
+	asteroids "small rock" 2 2.20752
+	asteroids "medium rock" 1 2.50992
+	asteroids "large rock" 1 1.84464
+	asteroids "large metal" 1 3.50784
+	minables lead 2 4.23252
+	minables silver 4 2.4796
+	minables titanium 2 2.65453
+
+system Seketra
+	asteroids "large metal" 1 0.70224
+
+system Sepetrosk
+	asteroids "small rock" 12 0.56
+	asteroids "medium rock" 30 1.0976
+	asteroids "large rock" 6 1.2656
+	asteroids "small metal" 2 0.6384
+	asteroids "medium metal" 3 0.6608
+	asteroids "large metal" 11 1.176
+	minables aluminum 31 1.18257
+
+system Sepriaptu
+	asteroids "small rock" 25 1.736
+	asteroids "medium rock" 5 1.764
+	asteroids "large rock" 13 1.652
+	asteroids "small metal" 1 4.2
+	asteroids "medium metal" 11 2.492
+	asteroids "large metal" 1 3.696
+	minables aluminum 13 2.06756
+	minables lead 4 2.04809
+
+system Septet
+	asteroids "small metal" 1 0.4108
+	asteroids "medium metal" 4 0.2964
+	asteroids "large metal" 1 0.3432
+	minables silver 18 0.4164
+	minables uranium 8 0.422
+	minables iron 23 1.324
+
+system "Sera Natta"
+	asteroids "small rock" 16 0.69888
+	asteroids "medium rock" 1 0.62244
+	asteroids "large rock" 1 1.21212
+	asteroids "small metal" 2 1.19028
+	asteroids "medium metal" 7 0.93912
+	asteroids "large metal" 2 0.56784
+
+system Serenade
+	asteroids "small rock" 1 0.6824
+	asteroids "medium rock" 1 0.5356
+	asteroids "large rock" 1 0.7172
+	asteroids "small metal" 5 0.7
+	asteroids "medium metal" 1 0.4924
+	asteroids "large metal" 1 0.7776
+	minables aluminum 8 0.7
+
+system Sevrelect
+	asteroids "large metal" 1 1.188
+
+system Sextet
+	asteroids "small metal" 2 0.5248
+	asteroids "medium metal" 1 0.6064
+	minables copper 12 0.5376
+
+system Shaula
+	asteroids "small rock" 1 1.28064
+	asteroids "medium rock" 1 1.41984
+	asteroids "large rock" 1 1.54512
+	asteroids "small metal" 9 1.99056
+	asteroids "medium metal" 42 1.6008
+	asteroids "large metal" 9 1.76784
+	minables platinum 9 1.80075
+	minables silver 18 1.9825
+
+system Sheratan
+	asteroids "large rock" 1 0.5432
+	asteroids "large metal" 1 0.4872
+
+system "Shini Bori"
+	asteroids "large rock" 1 1.2558
+	asteroids "small metal" 3 0.75348
+	asteroids "medium metal" 2 1.1362
+	asteroids "large metal" 4 1.29168
+
+system Si'yak'ku
+	asteroids "small rock" 4 1.512
+	asteroids "medium rock" 5 2.1024
+	asteroids "large rock" 10 0.9648
+	asteroids "small metal" 5 1.4832
+	asteroids "medium metal" 5 1.7424
+	asteroids "large metal" 1 1.9872
+	minables neodymium 4 2.25258
+	minables silicon 21 1.99163
+	minables titanium 30 2.76373
+
+system Si-28
+	asteroids "small rock" 1 0.7976
+	asteroids "medium rock" 1 1.2512
+	asteroids "large rock" 1 1.1572
+	asteroids "small metal" 1 1.486
+	asteroids "large metal" 1 1.3764
+	minables copper 6 2.332
+
+system Sich'ka'ara
+	asteroids "large metal" 1 0.94952
+
+system Silikatakfar
+	asteroids "small rock" 1 0.79744
+	asteroids "medium rock" 1 0.50176
+	asteroids "large rock" 1 0.8512
+	asteroids "large metal" 1 0.8512
+
+system "Silver Bell"
+	asteroids "small rock" 1 2.77992
+	asteroids "medium rock" 1 0.972
+	asteroids "large rock" 3 2.68272
+	asteroids "small metal" 1 1.04976
+	asteroids "medium metal" 1 1.73016
+	asteroids "large metal" 2 2.89656
+	minables lead 2 4.18928
+	minables tungsten 3 1.62692
+
+system "Silver String"
+	asteroids "small rock" 1 0.4836
+	asteroids "medium rock" 9 0.4524
+	asteroids "large rock" 1 0.3276
+	asteroids "small metal" 5 0.416
+	asteroids "medium metal" 5 0.6916
+	asteroids "large metal" 1 0.2652
+	minables aluminum 1 0.990428
+	minables silver 1 0.827052
+	minables uranium 10 0.631036
+
+system Similisti
+	asteroids "small rock" 1 1.206
+	asteroids "medium rock" 1 2.538
+	asteroids "large rock" 4 1.692
+	asteroids "small metal" 4 1.116
+	asteroids "medium metal" 5 1.242
+	asteroids "large metal" 8 1.602
+	minables iron 15 2.14556
+	minables lead 34 2.74746
+	minables silicon 22 2.52758
+
+system Sirius
+	asteroids "small rock" 1 2.09
+	asteroids "medium rock" 1 1.826
+	asteroids "large rock" 1 3.058
+	asteroids "small metal" 7 3.234
+	asteroids "medium metal" 1 1.826
+	asteroids "large metal" 10 3.014
+	minables aluminum 2 5.84552
+	minables copper 2 3.61162
+	minables iron 2 4.3644
+
+system Skeruto
+	asteroids "large metal" 1 0.62216
+
+system Sko'karak
+	asteroids "medium rock" 2 0.9798
+	asteroids "large rock" 1 0.7866
+	asteroids "small metal" 8 2.07
+	asteroids "medium metal" 12 0.9798
+	asteroids "large metal" 2 2.0562
+	minables titanium 12 2.15921
+
+system Soar
+	asteroids "small rock" 1 0.8008
+	asteroids "medium rock" 2 0.9856
+	asteroids "large rock" 1 0.7884
+	asteroids "small metal" 3 0.9364
+	asteroids "medium metal" 4 1.1704
+	asteroids "large metal" 2 0.6408
+	minables iron 9 1.1816
+	minables uranium 14 1.706
+	minables silicon 33 1.6952
+
+system Sobarati
+	asteroids "large metal" 1 1.482
+
+system Sol
+	asteroids "small rock" 6 1.0764
+	asteroids "large rock" 10 2.02032
+	asteroids "medium metal" 1 1.14264
+	asteroids "large metal" 1 0.89424
+	minables iron 8 1.858
+
+system "Sol Arach"
+	asteroids "small rock" 1 1.83456
+	asteroids "medium rock" 2 1.87488
+	asteroids "large rock" 1 2.74176
+	asteroids "small metal" 3 2.45952
+	asteroids "medium metal" 2 2.60064
+	asteroids "large metal" 16 1.14912
+	minables iron 6 1.84657
+	minables silicon 25 1.8364
+	minables titanium 3 2.27012
+
+system "Sol Kimek"
+	asteroids "small rock" 1 2.78208
+	asteroids "medium rock" 1 2.06172
+	asteroids "large rock" 2 3.05532
+	asteroids "small metal" 5 2.7324
+	asteroids "medium metal" 1 3.32856
+	asteroids "large metal" 1 2.95596
+	minables iron 2 3.04248
+	minables lead 2 5.29372
+	minables silicon 7 2.74592
+
+system "Sol Saryd"
+	asteroids "small rock" 1 0.968
+	asteroids "medium rock" 28 0.592
+	asteroids "large rock" 1 0.432
+	asteroids "small metal" 1 1.096
+	asteroids "medium metal" 1 1.024
+	asteroids "large metal" 1 0.4
+	minables aluminum 34 0.707752
+
+system Solifar
+	asteroids "small rock" 1 3.1088
+	asteroids "medium rock" 4 1.6704
+	asteroids "large rock" 1 1.4616
+	asteroids "small metal" 1 2.8536
+	asteroids "medium metal" 16 3.1784
+	asteroids "large metal" 5 2.8304
+	minables aluminum 30 5.0374
+	minables iron 6 4.05132
+	minables lead 20 4.59056
+
+system Sonata
+	asteroids "large rock" 1 0.8804
+	asteroids "small metal" 1 0.6944
+	asteroids "medium metal" 2 1.2276
+	asteroids "large metal" 1 1.2028
+
+system Sospi
+	asteroids "small rock" 1 1.13344
+	asteroids "large rock" 1 0.77924
+	asteroids "small metal" 1 1.265
+	asteroids "medium metal" 1 0.61732
+	asteroids "large metal" 1 1.1132
+	minables neodymium 1 1.68068
+	minables titanium 3 1.3862
+	minables uranium 5 1.58793
+
+system Span
+	asteroids "small rock" 1 1.12
+	asteroids "medium rock" 2 0.7056
+	asteroids "large rock" 1 0.8288
+	asteroids "small metal" 1 0.9744
+	asteroids "medium metal" 1 1.0976
+	asteroids "large metal" 1 0.8736
+
+system Speloog
+	asteroids "medium metal" 1 1.19
+	asteroids "large metal" 1 1.806
+	minables aluminum 1 2.22784
+	minables neodymium 2 1.94898
+	minables silver 1 2.11692
+
+system Spica
+	asteroids "medium rock" 6 0.5544
+	asteroids "large rock" 1 0.6216
+	asteroids "small metal" 1 0.6132
+	asteroids "medium metal" 1 1.2516
+	asteroids "large metal" 1 0.7812
+	minables lead 3 0.810528
+	minables silicon 9 0.781864
+	minables titanium 1 0.790152
+
+system Statina
+	asteroids "large rock" 1 1.6
+	asteroids "small metal" 8 1.2
+	asteroids "medium metal" 14 1.2
+	asteroids "large metal" 1 2
+	minables iron 5 2.4
+	minables silicon 11 2
+	minables titanium 10 1.6
+
+system "Steep Roof"
+	asteroids "small rock" 6 2.19672
+	asteroids "medium rock" 13 2.68272
+	asteroids "large rock" 1 2.6244
+	asteroids "small metal" 2 2.08008
+	asteroids "medium metal" 2 1.10808
+	asteroids "large metal" 1 1.30248
+	minables copper 22 1.9186
+	minables silver 18 2.55416
+
+system Stercutus
+	asteroids "large rock" 1 0.308812
+
+system Stiidej-Nnesa
+	asteroids "small rock" 6 6.4
+	asteroids "large rock" 6 6.8
+	asteroids "small metal" 9 7.2
+	asteroids "large metal" 4 8
+	minables lead 15 7.2
+	minables neodymium 12 8.4
+
+system Stream
+	asteroids "small rock" 5 0.8628
+	asteroids "medium rock" 2 0.8888
+	asteroids "large rock" 2 0.6828
+	asteroids "small metal" 1 0.6568
+	asteroids "medium metal" 2 1.198
+	asteroids "large metal" 3 0.7212
+	minables gold 2 1.4008
+	minables lead 14 1.2096
+
+system Suhail
+	asteroids "small rock" 1 1.12896
+	asteroids "medium rock" 1 1.792
+	asteroids "large rock" 1 1.00352
+	asteroids "small metal" 1 2.29376
+	asteroids "medium metal" 1 1.39776
+	asteroids "large metal" 3 1.82784
+	minables iron 4 2.62716
+	minables silicon 2 3.45555
+	minables silver 2 1.80851
+
+system Sumar
+	asteroids "large metal" 1 0.88704
+
+system Sumprast
+	asteroids "medium rock" 2 0.42432
+	asteroids "large rock" 1 1.06496
+	asteroids "small metal" 1 1.18976
+	asteroids "medium metal" 3 0.97344
+	asteroids "large metal" 1 0.97344
+	minables aluminum 1 1.60203
+	minables lead 8 1.02012
+	minables uranium 1 0.887264
+
+system Supra
+	asteroids "small rock" 5 0.8352
+	asteroids "medium rock" 14 0.8256
+	asteroids "large rock" 12 0.7008
+	asteroids "small metal" 1 0.6432
+	asteroids "medium metal" 35 0.9408
+	asteroids "large metal" 2 0.5184
+	minables lead 32 1.5008
+	minables yottrite 1 1.2
+
+system Symphony
+	asteroids "small rock" 1 2.1
+	asteroids "medium rock" 1 2.072
+	asteroids "small metal" 1 2.156
+	asteroids "medium metal" 1 1.68
+	minables aluminum 5 3.72
+
+system Tailwind
+	asteroids "small rock" 7 1.0532
+	asteroids "medium rock" 10 0.5852
+	asteroids "large rock" 1 0.6276
+	asteroids "small metal" 1 0.9468
+	asteroids "medium metal" 12 0.7768
+	asteroids "large metal" 2 0.6384
+	minables lead 5 1.0868
+	minables tungsten 15 1.4184
+
+system Tais
+	asteroids "medium rock" 1 2.66
+	asteroids "large rock" 1 2.8
+	asteroids "small metal" 1 4.06
+	asteroids "medium metal" 1 4.172
+	asteroids "large metal" 1 3.976
+	minables iron 2 4.3954
+	minables tungsten 2 3.69432
+
+system Talita
+	asteroids "small rock" 15 0.8512
+	asteroids "medium rock" 2 1.176
+	asteroids "large rock" 4 1.3552
+	asteroids "small metal" 2 0.6496
+	asteroids "medium metal" 13 0.6384
+	asteroids "large metal" 7 0.6048
+	minables copper 7 1.30496
+	minables iron 4 0.989224
+	minables silicon 6 1.48065
+
+system "Tania Australis"
+	asteroids "medium rock" 1 1.86624
+	asteroids "large rock" 3 2.10816
+	asteroids "medium metal" 1 1.01952
+	asteroids "large metal" 1 2.38464
+	minables aluminum 5 2.91624
+	minables silicon 3 3.57574
+	minables uranium 2 2.34598
+
+system Tap
+	asteroids "small metal" 2 0.744
+	asteroids "medium metal" 1 0.544
+	asteroids "large metal" 1 0.488
+	minables titanium 9 1.0848
+	minables gold 6 0.7488
+
+system Tarazed
+	asteroids "small rock" 1 0.91872
+	asteroids "medium rock" 1 0.87912
+	asteroids "large rock" 2 0.42768
+	asteroids "small metal" 1 0.72864
+	asteroids "large metal" 1 0.66528
+
+system Tebuteb
+	asteroids "small rock" 1 0.81872
+	asteroids "medium rock" 11 1.2376
+	asteroids "large rock" 6 0.98056
+	asteroids "small metal" 1 1.19
+	asteroids "medium metal" 1 1.29472
+	asteroids "large metal" 1 1.26616
+	minables silicon 22 1.16937
+
+system Tectum
+	asteroids "small rock" 4 0.8144
+	asteroids "medium rock" 17 0.8704
+	asteroids "large rock" 3 0.6364
+	asteroids "large metal" 1 0.6552
+	minables gold 4 0.994
+	minables aluminum 3 1.2012
+	minables iron 6 0.85
+
+system Tejat
+	asteroids "small rock" 1 1.827
+	asteroids "medium rock" 1 1.2702
+	asteroids "large rock" 1 1.9836
+	asteroids "small metal" 2 1.4964
+	asteroids "medium metal" 10 1.7052
+	asteroids "large metal" 4 1.827
+	minables aluminum 2 2.63736
+	minables iron 9 2.6924
+	minables tungsten 3 2.84416
+
+system Terminus
+	asteroids "small rock" 6 1.6184
+	asteroids "medium rock" 3 1.8904
+	asteroids "large rock" 10 1.5776
+	asteroids "small metal" 11 1.2512
+	asteroids "medium metal" 18 1.496
+	asteroids "large metal" 6 1.4008
+	minables lead 9 2.01515
+	minables titanium 17 2.27638
+	minables tungsten 4 2.32386
+
+system "Terra Incognita"
+	asteroids "small rock" 2 0.73728
+	asteroids "medium rock" 1 0.72576
+	asteroids "large rock" 6 1.30176
+	asteroids "small metal" 1 1.65888
+	asteroids "medium metal" 5 1.58976
+	asteroids "large metal" 2 1.70496
+
+system Thread
+	asteroids "small rock" 8 0.72
+	asteroids "medium rock" 1 0.5664
+	asteroids "large rock" 5 0.4896
+	asteroids "medium metal" 3 0.7296
+	asteroids "large metal" 4 0.7392
+	minables lead 11 0.8308
+	minables tungsten 12 0.5248
+	minables iron 14 0.9328
+
+system "Thshybo Le"
+	asteroids "medium rock" 26 1.29024
+	asteroids "large rock" 1 0.8064
+	asteroids "medium metal" 12 1.46496
+	asteroids "large metal" 1 2.00256
+
+system Thuban
+	asteroids "small metal" 3 2.8
+	asteroids "large rock" 5 1.6
+	minables uranium 9 0.52
+	minables titanium 11 0.4
+
+system Tide
+	asteroids "small rock" 6 1.2844
+	asteroids "medium rock" 3 0.73
+	asteroids "large rock" 3 0.7708
+	asteroids "small metal" 8 0.7572
+	asteroids "medium metal" 6 1.014
+	asteroids "large metal" 3 0.9328
+
+system Torbab
+	asteroids "small rock" 2 1.2376
+	asteroids "medium rock" 1 0.93184
+	asteroids "large rock" 1 0.81536
+	asteroids "small metal" 1 1.71808
+	asteroids "medium metal" 6 1.35408
+	asteroids "large metal" 1 1.70352
+	minables aluminum 2 1.91892
+	minables silicon 6 1.33991
+	minables uranium 8 2.22284
+
+system Torrent
+	asteroids "small rock" 10 0.5508
+	asteroids "medium rock" 1 0.374
+	asteroids "large rock" 13 0.5508
+	asteroids "small metal" 1 0.4148
+	asteroids "medium metal" 5 0.4964
+	asteroids "large metal" 5 0.646
+	minables copper 2 1.0432
+	minables iron 14 1.068
+
+system Tortor
+	asteroids "small rock" 2 0.5616
+	asteroids "medium rock" 2 0.7488
+	asteroids "large rock" 1 1.5496
+	asteroids "medium metal" 1 1.4144
+	asteroids "large metal" 1 1.4456
+	minables iron 9 1.87043
+	minables lead 1 1.918
+	minables silicon 1 1.50169
+
+system Trio
+	asteroids "medium metal" 3 0.4984
+	asteroids "large metal" 1 0.7592
+	minables copper 8 0.5284
+	minables titanium 10 0.5684
+
+system Tscera
+	asteroids "small rock" 1 1.04
+	asteroids "large rock" 1 1.24
+	asteroids "small metal" 2 1.24
+	asteroids "medium metal" 2 1.64
+	asteroids "large metal" 1 1.708
+	minables aluminum 5 2.3
+	minables lead 7 2.476
+	minables titanium 5 2.08
+
+system Tumble
+	asteroids "small rock" 1 0.5616
+	asteroids "medium rock" 1 0.6052
+	asteroids "large rock" 1 0.3868
+	asteroids "small metal" 2 0.5492
+	asteroids "medium metal" 2 0.4744
+	asteroids "large metal" 1 0.518
+	minables iron 33 0.7492
+	minables uranium 18 0.87
+	minables tungsten 21 0.4208
+	minables gold 6 1.9148
+	minables neodymium 12 0.7508
+
+system Turais
+	asteroids "small rock" 3 1.23
+	asteroids "medium rock" 7 1.68
+	asteroids "large rock" 1 1.74
+	asteroids "small metal" 1 1.11
+	asteroids "medium metal" 5 1.86
+	asteroids "large metal" 1 1.365
+	minables lead 10 2.76571
+	minables silver 12 3.10244
+	minables titanium 13 3.24136
+
+system Tuur-Kella
+	asteroids "small metal" 17 3.2
+	asteroids "large metal" 13 2.8
+	minables tungsten 16 3.6
+
+system Twirl
+	asteroids "small rock" 1 0.8188
+	asteroids "medium rock" 1 0.8712
+	asteroids "large rock" 1 0.676
+	asteroids "small metal" 1 1.196
+	asteroids "medium metal" 1 0.8712
+	asteroids "large metal" 1 0.65
+	minables uranium 3 1.702
+	minables gold 6 0.7488
+
+system U-5188
+	asteroids "small rock" 1 0.896
+	asteroids "medium rock" 1 0.764
+	asteroids "large rock" 1 1.148
+	minables iron 3 1.172
+
+system Uelawan
+	asteroids "small rock" 1 0.944
+	asteroids "medium rock" 4 0.712
+	asteroids "large rock" 1 0.732
+	asteroids "small metal" 2 0.592
+	asteroids "medium metal" 7 0.796
+	asteroids "large metal" 2 0.876
+	minables aluminum 1 0.964
+	minables lead 3 0.824
+	minables titanium 1 1.208
+
+system Uhebe
+	asteroids "small rock" 1 0.48
+	asteroids "medium rock" 2 0.764
+	asteroids "large rock" 1 0.5956
+	asteroids "small metal" 1 0.544
+	asteroids "medium metal" 3 0.8
+	asteroids "large metal" 1 0.76
+	minables aluminum 9 3.52
+	minables neodymium 6 1.312
+	minables tungsten 3 0.844
+
+system "Ula Mon"
+	asteroids "small rock" 1 1.29276
+	asteroids "medium rock" 2 1.1172
+	asteroids "large rock" 3 2.1546
+	asteroids "small metal" 1 1.29276
+	asteroids "medium metal" 1 1.596
+	asteroids "large metal" 1 1.1172
+	minables silicon 9 2.25054
+	minables titanium 2 1.82198
+
+system "Ultima Thule"
+	asteroids "small rock" 1 0.99864
+	asteroids "medium rock" 4 0.79344
+	asteroids "large rock" 1 1.08072
+	asteroids "small metal" 13 1.9152
+	asteroids "medium metal" 3 1.68264
+	asteroids "large metal" 1 1.69632
+	minables iron 16 2.57996
+	minables neodymium 5 1.97992
+
+system Umbral
+	asteroids "small rock" 1 2.877
+	asteroids "medium rock" 4 1.701
+	asteroids "large rock" 8 3.003
+	asteroids "medium metal" 3 1.281
+	asteroids "large metal" 1 2.751
+	minables copper 1 2.84919
+	minables lead 5 3.22942
+	minables neodymium 1 4.0412
+
+system Unagi
+	asteroids "large rock" 1 1.2408
+	asteroids "small metal" 1 1.1088
+	asteroids "medium metal" 1 1.3068
+	asteroids "large metal" 1 1.122
+	minables gold 4 2.33564
+	minables tungsten 1 1.56753
+
+system Unukalhai
+	asteroids "small rock" 2 1.83456
+	asteroids "medium rock" 7 1.17936
+	asteroids "large rock" 5 1.51424
+	asteroids "small metal" 8 0.74256
+	asteroids "medium metal" 38 1.82
+	asteroids "large metal" 5 0.82992
+	minables neodymium 19 2.19566
+	minables silicon 70 2.59236
+
+system "Urba Pest"
+	asteroids "small rock" 2 4.144
+	asteroids "medium rock" 1 2.8
+	asteroids "large rock" 5 3.836
+	asteroids "small metal" 1 3.36
+	asteroids "large metal" 1 1.484
+
+system Uttna
+	asteroids "medium rock" 1 1.92
+	asteroids "large rock" 1 1.584
+	asteroids "small metal" 1 1.136
+	asteroids "large metal" 3 1.368
+	minables lead 2 0.88
+
+system Uuoru-Kella
+	asteroids "small metal" 3 1.922
+	asteroids "medium metal" 29 1.972
+	asteroids "large metal" 1 2.4712
+	minables titanium 4 3.208
+	minables iron 39 3.9156
+
+system "Uwa Fahn"
+	asteroids "small rock" 5 1.57396
+	asteroids "medium rock" 3 0.90972
+	asteroids "large rock" 1 1.6606
+	asteroids "small metal" 1 1.24184
+	asteroids "medium metal" 1 1.53064
+	asteroids "large metal" 1 1.38624
+	minables gold 1 2.27854
+	minables silicon 5 1.70636
+	minables tungsten 4 2.25874
+
+system "Uwo Seija"
+	asteroids "small rock" 17 0.84
+	asteroids "medium rock" 2 0.92
+	asteroids "large rock" 3 0.66
+	asteroids "small metal" 10 0.676
+	asteroids "medium metal" 2 1.056
+	asteroids "large metal" 8 0.648
+	minables tungsten 18 1.16
+
+system V-2189
+	asteroids "small rock" 1 2.296
+	asteroids "small metal" 1 2.96
+	asteroids "medium metal" 1 2.084
+	asteroids "large metal" 1 2.176
+	minables platinum 2 2.744
+
+system Vade-Staja
+	asteroids "small rock" 1 1.52
+	asteroids "medium rock" 4 2.2412
+	asteroids "large rock" 1 1.7776
+	asteroids "small metal" 6 2.0092
+	asteroids "medium metal" 6 1.5972
+	asteroids "large metal" 16 2.4472
+	minables neodymium 2 3.612
+	minables silver 6 2.4664
+	minables lead 8 3.0176
+
+system Vaiov
+	asteroids "large rock" 1 1.548
+	asteroids "small metal" 1 1.18
+	asteroids "medium metal" 34 1.692
+	asteroids "large metal" 1 1.32
+
+system Vanguwo
+	asteroids "small rock" 1 0.56
+	asteroids "medium rock" 2 0.48
+	asteroids "large rock" 47 0.72
+	asteroids "small metal" 1 0.56
+	asteroids "medium metal" 22 0.596
+	asteroids "large metal" 1 0.92
+	minables uranium 14 0.756
+	minables copper 10 1.36
+	minables silver 26 0.84
+
+system Vasa-Oorua
+	asteroids "small rock" 1 2
+	asteroids "small metal" 1 2.2
+	minables tungsten 3 2.6
+
+system Vaticanus
+	asteroids "small rock" 1 2.4
+	asteroids "medium rock" 2 3.6
+	asteroids "large rock" 1 3.2
+	asteroids "small metal" 3 3.2
+	asteroids "medium metal" 9 4.4
+	asteroids "large metal" 2 2.8
+	minables lead 16 5.2
+	minables tungsten 10 5.2
+
+system Vega
+	asteroids "small rock" 1 2.30384
+	asteroids "medium rock" 1 2.58944
+	asteroids "large rock" 1 2.62752
+	asteroids "small metal" 1 1.3328
+	asteroids "medium metal" 10 2.72272
+	asteroids "large metal" 1 2.5704
+	minables copper 8 3.31451
+	minables lead 4 3.08528
+	minables titanium 4 4.0326
+
+system Vesvii
+	asteroids "small rock" 3 1.12
+	asteroids "medium rock" 4 1.52
+	asteroids "large rock" 1 1.52
+	asteroids "small metal" 3 0.88
+	asteroids "medium metal" 1 1.32
+	asteroids "large metal" 1 1.16
+	minables aluminum 46 1.8
+	minables gold 6 0.96
+	minables iron 17 3.08
+	minables platinum 9 0.84
+
+system Vilacira
+	asteroids "small rock" 1 1.092
+	asteroids "medium rock" 2 1.44
+	asteroids "large rock" 1 1.68
+	asteroids "medium metal" 1 1.32
+	asteroids "large metal" 2 1.2
+	minables lead 5 1.336
+
+system Vindemiatrix
+	asteroids "small rock" 30 1.7784
+	asteroids "medium rock" 18 1.62864
+	asteroids "large rock" 1 2.65824
+	asteroids "small metal" 2 1.25424
+	asteroids "medium metal" 1 2.17152
+	asteroids "large metal" 1 2.50848
+	minables aluminum 13 2.38234
+	minables iron 2 2.94576
+	minables lead 3 2.92702
+
+system Vivace
+	asteroids "small rock" 1 1.1108
+	asteroids "medium rock" 1 0.6488
+	asteroids "large rock" 1 0.8112
+	asteroids "medium metal" 3 0.8236
+	asteroids "large metal" 1 1.0608
+	minables titanium 3 0.9448
+	minables copper 3 0.9244
+	minables gold 9 1.6524
+
+system Volax
+	asteroids "large metal" 1 0.70752
+
+system Vorpal
+	asteroids "large metal" 1 1.2936
+	minables platinum 17 1.2936
+	minables gold 6 0.8552
+
+system Vorsuke
+	asteroids "small rock" 3 1.692
+	asteroids "medium rock" 1 1.148
+	asteroids "large rock" 1 1.512
+	asteroids "small metal" 1 1.952
+	asteroids "medium metal" 1 1.72
+	asteroids "large metal" 4 1.72
+	minables silver 1 2.24
+	minables lead 2 3.24
+
+system Vulcuja
+	asteroids "large rock" 1 0.4
+	asteroids "large metal" 1 0.4
+	minables lead 15 2.212
+	minables uranium 24 2.292
+
+system W-3197
+	asteroids "small rock" 1 0.4
+	asteroids "medium rock" 1 0.364
+	asteroids "large rock" 1 0.684
+	minables titanium 6 1.36
+	minables neodymium 1 1.904
+
+system "Wah Ki"
+	asteroids "small rock" 8 2.38392
+	asteroids "medium rock" 1 2.19912
+	asteroids "large rock" 5 0.96096
+	asteroids "small metal" 3 1.90344
+	asteroids "large metal" 4 1.1088
+	minables iron 4 2.89739
+	minables lead 2 2.5702
+	minables titanium 2 2.10604
+
+system "Wah Oh"
+	asteroids "small rock" 2 0.7668
+	asteroids "medium rock" 4 0.756
+	asteroids "large rock" 1 1.3284
+	asteroids "small metal" 18 0.8856
+	asteroids "medium metal" 3 1.0152
+	asteroids "large metal" 17 0.9612
+	minables aluminum 29 1.11964
+	minables iron 10 1.65566
+	minables titanium 5 1.5899
+
+system "Wah Yoot"
+	asteroids "small rock" 9 0.82368
+	asteroids "medium rock" 5 1.37808
+	asteroids "large rock" 2 1.06128
+	asteroids "small metal" 1 1.77408
+	asteroids "medium metal" 2 0.91872
+	asteroids "large metal" 1 2.26512
+	minables lead 14 1.36066
+	minables silicon 30 1.69433
+
+system Wake
+	asteroids "small rock" 1 1.2904
+	asteroids "medium rock" 2 0.932
+	asteroids "large rock" 1 1.5412
+	asteroids "small metal" 6 1.0752
+	asteroids "medium metal" 16 1.0752
+	asteroids "large metal" 4 0.932
+
+system Wave
+	asteroids "small rock" 10 1.5032
+	asteroids "medium rock" 12 2.39
+	asteroids "large rock" 7 1.8232
+	asteroids "small metal" 1 2.0696
+	asteroids "medium metal" 16 2.3408
+	asteroids "large metal" 1 2.3408
+	minables silver 2 3.3308
+
+system Waypoint
+	asteroids "small rock" 2 1.12112
+	asteroids "medium rock" 18 0.81312
+	asteroids "large rock" 1 1.31824
+	asteroids "small metal" 1 0.78848
+	asteroids "medium metal" 1 1.62624
+	asteroids "large metal" 1 0.77616
+	minables lead 11 1.2245
+	minables silicon 3 1.03058
+
+system Wazn
+	asteroids "small metal" 2 1.04192
+	asteroids "medium metal" 1 1.78816
+	asteroids "large metal" 2 0.76032
+	minables iron 2 1.96491
+	minables silicon 4 1.13064
+
+system Wei
+	asteroids "large metal" 1 1.27296
+
+system Wezen
+	asteroids "small rock" 1 1.05672
+	asteroids "medium rock" 14 0.89488
+	asteroids "large rock" 4 0.53312
+	asteroids "small metal" 1 1.00912
+	asteroids "medium metal" 1 0.79968
+	asteroids "large metal" 1 1.08528
+	minables silicon 2 1.20822
+	minables titanium 19 0.887788
+
+system Whirlwind
+	asteroids "small rock" 1 1.2672
+	asteroids "large rock" 1 1.2672
+	asteroids "medium metal" 1 1.3824
+	asteroids "large metal" 1 1.7472
+
+system Wreoul
+	asteroids "small rock" 1 1.344
+	asteroids "medium rock" 1 0.984
+	asteroids "large rock" 1 0.896
+	asteroids "large metal" 1 1.484
+
+system "Xutluno Fali"
+	asteroids "large rock" 1 1.536
+	asteroids "small metal" 1 1.92
+	asteroids "medium metal" 2 1.68
+	asteroids "large metal" 2 1.704
+
+system "Xutluno Rees"
+	asteroids "small rock" 1 0.9856
+	asteroids "medium rock" 9 1.4896
+	asteroids "large rock" 1 1.2432
+	asteroids "small metal" 1 1.456
+	asteroids "medium metal" 1 1.0192
+	asteroids "large metal" 1 0.7952
+
+system "Ya Hai"
+	asteroids "medium rock" 2 0.48384
+	asteroids "large rock" 1 0.81312
+	asteroids "small metal" 3 0.47712
+	asteroids "medium metal" 1 0.4704
+	asteroids "large metal" 1 0.63168
+	minables aluminum 2 0.855904
+	minables iron 7 0.63872
+	minables lead 2 0.904556
+
+system "Yed Prior"
+	asteroids "small rock" 2 2.03136
+	asteroids "medium rock" 1 1.16288
+	asteroids "large rock" 1 1.51616
+	asteroids "small metal" 1 2.07552
+	asteroids "medium metal" 11 0.736
+	asteroids "large metal" 1 2.01664
+	minables silver 8 1.79974
+	minables titanium 20 1.7166
+	minables tungsten 8 2.04343
+
+system Yerser
+	asteroids "small rock" 1 1.04
+	asteroids "large rock" 1 1.2
+	asteroids "small metal" 2 1.2
+	asteroids "medium metal" 2 1.652
+	asteroids "large metal" 1 1.708
+	minables aluminum 1 2.3
+	minables copper 3 2.476
+
+system Yli
+	asteroids "large rock" 1 1.548
+	asteroids "small metal" 1 1.18
+	asteroids "medium metal" 34 1.692
+	asteroids "large metal" 1 1.344
+	minables neodymium 6 2.64
+	minables silicon 1 2.04
+
+system Yllke
+	asteroids "small rock" 1 0.68
+	asteroids "medium rock" 1 0.648
+	asteroids "large rock" 1 0.72
+	asteroids "small metal" 25 0.56
+	asteroids "medium metal" 14 0.6
+	asteroids "large metal" 7 0.396
+	minables aluminum 19 1.24
+	minables iron 7 0.928
+	minables silicon 3 0.776
+
+system Yranjiu
+	asteroids "small rock" 1 1.04
+	asteroids "large rock" 1 1.2
+	asteroids "large rock" 1 1.2
+	asteroids "small metal" 2 1.2
+	asteroids "medium metal" 2 1.652
+	asteroids "large metal" 1 1.68
+
+system Zaurak
+	asteroids "small rock" 6 2.00928
+	asteroids "medium rock" 7 2.08208
+	asteroids "large rock" 2 0.728
+	asteroids "small metal" 1 1.84912
+	asteroids "medium metal" 40 0.96096
+	asteroids "large metal" 9 1.76176
+	minables iron 61 1.45629
+
+system Zeinar
+	asteroids "small rock" 1 2.24
+	asteroids "medium rock" 2 2.2
+	asteroids "large rock" 1 1.6
+	asteroids "small metal" 1 1.28
+	asteroids "medium metal" 1 1.76
+	asteroids "large metal" 2 1.64
+	minables aluminum 13 0.608
+	minables tungsten 14 0.5276
+
+system "Zeta Aquilae"
+	asteroids "small rock" 1 3.078
+	asteroids "medium rock" 2 1.8144
+	asteroids "large rock" 1 4.2444
+	asteroids "large metal" 1 4.05
+	minables uranium 3 4.25004
+
+system "Zeta Centauri"
+	asteroids "large rock" 1 0.452
+	asteroids "large metal" 1 0.264
+	minables silicon 1 0.327056
+
+system Zolpulti
+	asteroids "small rock" 1 0.76
+	asteroids "medium rock" 9 0.8
+	asteroids "large rock" 4 0.52
+	asteroids "small metal" 1 0.756
+	asteroids "medium metal" 21 0.768
+	asteroids "large metal" 4 0.624
+	minables aluminum 13 1.4
+	minables lead 49 1.16
+
+system Zosma
+	asteroids "small rock" 3 1.287
+	asteroids "medium rock" 1 1.508
+	asteroids "large rock" 8 1.378
+	asteroids "small metal" 1 1.625
+	asteroids "medium metal" 3 1.521
+	asteroids "large metal" 2 1.287
+	minables iron 4 2.17892
+
+system "Zuba Zub"
+	asteroids "small rock" 1 1.248
+	asteroids "large rock" 1 1.104
+	asteroids "small metal" 1 0.7104
+	asteroids "medium metal" 1 0.7776
+	asteroids "large metal" 1 1.1712
+
+system Zubenelgenubi
+	asteroids "medium rock" 1 1.01376
+	asteroids "large rock" 1 1.28304
+	asteroids "small metal" 2 1.96416
+	asteroids "medium metal" 8 2.31264
+	asteroids "large metal" 1 2.23344
+	minables gold 1 3.91141
+	minables iron 3 4.27088
+
+system Zubenelhakrabi
+	asteroids "medium rock" 1 0.63784
+	asteroids "large rock" 1 0.63784
+	asteroids "medium metal" 2 1.15192
+	asteroids "large metal" 1 1.26616
+	minables uranium 6 1.76054
+	minables platinum 3 1.79468
+	minables tungsten 3 1.50402
+
+system Zubeneschamali
+	asteroids "small rock" 2 0.77376
+	asteroids "medium rock" 11 0.71136
+	asteroids "large rock" 7 0.9984
+	asteroids "small metal" 6 1.1856
+	asteroids "medium metal" 8 1.22304
+	asteroids "large metal" 14 1.51008
+	minables neodymium 25 1.47898
+	minables silicon 28 1.62291
+	minables titanium 31 1.72246

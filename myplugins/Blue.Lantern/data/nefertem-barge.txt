@@ -1,0 +1,68 @@
+ship "Neshmet"
+	plural "Neshmets"
+	sprite "ship/nefertem barge"
+	thumbnail "thumbnail/nefertem barge"
+	"administrative cost" 2
+	attributes
+		category "Light Freighter"
+		licenses
+			"Nefertem Lamp"
+		"cost" 3400000
+		"shields" 7000
+		"hull" 6500
+		"required crew" 3
+		"bunks" 72
+		"mass" 420
+		"drag" 8.6
+		"heat dissipation" .6
+		"fuel capacity" 400
+		"cargo space" 20
+		"outfit space" 440
+		"weapon capacity" 120
+		"engine capacity" 100
+		"thrust" 10
+		"turn" 300
+		"hull repair rate" 0.6
+		"hull energy" 0.1
+		"hull heat" 0.05
+		weapon
+			"blast radius" 50
+			"shield damage" 500
+			"hull damage" 250
+			"hit force" 700
+	outfits
+		"Wadjet Plasma Bolt Turret" 2
+		"Anti-Missile Turret"
+		"Scarab Launcher"
+		"Scarab Missile" 30
+		"Ankh Missile Launcher"
+		"Ankh Missile" 20
+		"Duat Shroud Plating"
+		
+		"RT-I Radiothermal"
+		"LP072a Battery Pack"
+		"D23-QP Shield Generator"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Capybara Reverse Thruster"
+		"Hyperdrive"
+		
+	engine -11.7 124.8 1.04
+	engine 11.7 124.8 1.04
+	engine -46.8 114.4 0.65
+	engine 46.8 114.4 0.65
+	gun -5.2 -67.6 "Scarab Launcher"
+	gun 5.2 -67.6 "Ankh Missile Launcher"
+	turret 0 2.6 "Wadjet Plasma Bolt Turret"
+	turret 0 48.75 "Anti-Missile Turret"
+	turret 0 89.7 "Wadjet Plasma Bolt Turret"
+	leak "leak" 60 50
+	leak "flame" 60 80
+	explode "tiny explosion" 10
+	explode "small explosion" 25
+	explode "medium explosion" 25
+	explode "large explosion" 10
+	"final explode" "final explosion medium"
+	description "The Neshmet is the order's gunboat and dropship, named for the sacred barque of Osiris, the boat that carries the dead. The order uses it for the same work, only in the other direction. The hull is a salvaged Star Barge frame stretched along its spine and gutted for bunks, seventy-two of them in stacked rows, with only enough cargo room left for the blankets and the water."
+	description "	It carries two plasma turrets, a point-defense turret over the bunks, and a missile launcher on each side of the nose, one to hurt and one to stop a ship without killing it. The Hand does not send barges to win fights. It sends them in behind the people who do, to take the freed out before the dead crews finish being dead. The blue lamps along the flanks are the light the Nefertem leave burning for the ones they are coming back for."
