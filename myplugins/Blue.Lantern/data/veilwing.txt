@@ -378,7 +378,6 @@ shipyard "Veilwing Late Shipyard"
 	"Amun-Medjay"
 	"Amun-Sekhem"
 	"Set"
-	"Anubis"
 	"Shabti"
 
 event "nefertem heavy hulls"
