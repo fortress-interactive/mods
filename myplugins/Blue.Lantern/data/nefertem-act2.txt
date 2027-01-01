@@ -1,6 +1,5 @@
 ship "Quiet Chariot Hull"
 	sprite "ship/quiet chariot"
-	thumbnail "thumbnail/quiet chariot"
 	"administrative cost" 3
 	attributes
 		category "Space Liner"
