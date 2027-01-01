@@ -1,4 +1,4 @@
-ship "Freighter" "Quiet Auction Hull"
+ship "Freighter" "Quiet Chariot Hull"
 	outfits
 		"Blaster Turret" 2
 		"D14-RN Shield Generator"
@@ -127,8 +127,8 @@ mission "Nefertem 11 Salt Run"
 			`The bar on the concourse is half empty at this hour. Bastet has the corner table again, and a plate of something fried she hasn't touched. She waves you over without looking up.`
 			`    "Sit. Eat something, you look like a ship that's been burning its reserves." She pushes the plate across. "I told you I'd need you. I need you."`
 			`    "Remember the workers off the Reed Beds? Some of them came from a mining settlement on <destination>, out in Syndicate space. The Concord held it for three years as a labor camp. We took it back last month, and it's the best thing we've done all year." She takes a breath. "They've been starving ever since."`
-			`    "The Concord doesn't want it back. They want it to fail. So they park squads of raiders all through the Matar and Scheat region and shoot anything that tries to land supplies. If it stays empty long enough, nobody tries again, and the next camp over knows what happens if it asks for help."`
-			`    "I have twelve tons of medicine and food boxed up on the dock. The pay is honest and the job is simple. Get through and land it." She shrugs. "I'd go myself, but they know my fighter. They don't know your ship."`
+			`    "The Concord doesn't want it back. They want it to fail. So they park squads of raiders all through the Matar and Scheat systems and shoot anything that tries to land supplies. If it stays empty long enough, nobody tries again, and the next camp over knows what happens if it asks for help."`
+			`    "I have twelve tons of medicine and food boxed up on the dock. The pay is honest and the job is simple. Get through and land it." She shrugs. "I'd go myself, but I'm needed here."`
 			choice
 				`    "Where do the raiders sit?"`
 					goto where
@@ -137,7 +137,7 @@ mission "Nefertem 11 Salt Run"
 			label where
 			`    "Small squads of interceptors, spread out so nobody can sweep them in one pass. Come in fast. Don't stop to chat." She thinks about it. "It's a long trip, and they're not all at the colony. Expect them in every system around it."`
 			label go
-			`    "One more thing." She finally picks up a piece of whatever's on the plate. "If somebody fires on you, you don't owe them an answer. Land the boxes. That's the whole job."`
+			`    "One more thing." She finally picks up a piece of whatever's on the plate. "If somebody fires on you, you don't owe them an answer. Land the boxes that's what matters."`
 			choice
 				`    "Loaded and gone."`
 					accept
@@ -151,7 +151,7 @@ mission "Nefertem 11 Salt Run"
 			`    You don't have to unload anything. By the time the ramp is down, there are forty people standing at the edge of the pad. They don't rush you. They just wait with their hands at their sides, and a few of them are crying quietly.`
 			`    A woman in a medic's apron takes the first crate off the ramp herself. She opens it and counts the vials with one finger. She does it twice. Then she looks up at you and doesn't say anything at all.`
 			`    A man of about sixty comes over and puts a small paper bag in your hand. It's heavy. You open it and find a fistful of coarse gray salt, the kind they used to mine here. "It's what we've got," he says. "The Concord took the rest. It's clean. It's the only thing they couldn't sell."`
-			`    You close the bag. You don't think you'll ever spend it.`
+			`    You close the bag. You don't think you'll ever use it but realize that's not the point and nod at the group in appreciation.`
 			`    On your way out you notice someone has chalked a lamp on the side of the water tower. It's badly drawn, a lopsided oval with a flame that looks more like a leaf. Underneath, in a child's handwriting, somebody has written the word THANKS.`
 				decline
 
@@ -166,16 +166,16 @@ mission "Nefertem 12 Inventory"
 		conversation
 			`Seshat doesn't leave the archive often. When she does, she makes a point of it. She's waiting at the foot of the stairs with a leather folder under one arm and an expression like a teacher with a bad test in her hand.`
 			`    "Captain." She looks at you the way she looks at everything, as if she's checking it against a list. "The Concord doesn't sell people from a ship. Not anymore. They sell them from a building, with a catalog, a bar and a string quartet. It is called an auction house, and it has a license in the Republic."`
-			`    "I can't walk in. They know my face from an old matter. I need a buyer." She hands you the folder. "This is the man you're going to be. A freight contractor named Dorn, with just enough money to be interesting and not enough to be dangerous. Everything in it is real except the name."`
-			`    "You'll sit in the room and you'll bid. You'll lose a few lots on purpose and win one, because a man who bids and never wins gets remembered. What I need is the catalog. Not the one they hand out. The one the auctioneer reads from."`
-			`    She pauses. "I won't tell you the lots are people. You'll know."`
+			`    "I can't walk in. They know my face from an old matter and the Hand can't spare agents right now. I need a buyer." She hands you the folder. "This is the man you're going to be. A freight contractor named Dorn, with just enough money to be interesting. Everything in it is real except the name."`
+			`    "You'll sit in the room and you'll bid. You'll lose a few lots on purpose and win one, play the part. What I need is the catalog. Not the one they hand out. The one the auctioneer reads from."`
+			`    She pauses. "Unfortunately, I can't tell you which of the lots are people ahead of time. You'll know though, the slime don't need to hide it much among a room of friends."`
 			choice
 				`    "I can do that."`
 					accept
 				`    "Isn't there another way in?"`
 					goto other
 			label other
-			`    "There is. It takes a month and a bribe and it leaves a body." She tucks a loose strand of hair behind her ear. "I'd rather you bid."`
+			`    "There is. It takes a month as well as a bribe and it leaves a body." She tucks a loose strand of hair behind her ear. "I'd rather you bid."`
 			choice
 				`    "All right. I'll go."`
 					accept
@@ -185,9 +185,9 @@ mission "Nefertem 12 Inventory"
 		"reputation: Nefertem" += 3
 		"nefertem: auction seen" = 1
 		conversation
-			`The auction house on <destination> is a glass building with a marble lobby and a doorman who calls you sir. There's a bar, a coat check and a string quartet playing something polite in a corner. The people in the seats are dressed for a wedding.`
-			`    You take a seat near the back. The catalog is a bound booklet with a gold-edge cover and the lot numbers are in a tidy typeface. The first twelve lots are antiques. A clock. A pair of vases. A painting of a ship. You bid on none of them.`
-			`    Lot thirteen is a "domestic assortment," twelve units, sold as a single group. The auctioneer reads it off in the same warm voice he used for the clock. It takes you a moment to understand that the units are people. The man next to you raises his paddle without looking up from his drink.`
+			`The auction house on <destination> is a frosted glass high rise building with a marble lobby and a doorman who calls you sir and averts your eyes. Opulence still has an addiction to gold leaf accents on everything with a surface. You're funneled toward an elevator by staff handing out beverages and hour derv. The doors open after a quick 30 story lift. There's a bar, a coat check and a string quartet playing something polite in a corner. The people in the seats are dressed like they should be attending a wedding.`
+			`    You take a seat near the back. The lot catalog is a bound booklet with a gold-edge cover and the lot numbers are in a tidy typeface. The first twelve lots are antiques. A clock. A pair of vases. A painting of a ship. You bid on none of them.`
+			`    Lot thirteen is a "domestic assortment," twelve units, sold as a single group. The auctioneer reads it off in the same warm voice he used for the clock. It takes you a moment to understand that the units are people but your gut spins and you follow it. The man next to you raises his paddle without looking up from his drink.`
 			choice
 				`    (Bid, and keep the price high.)`
 					goto bid
@@ -195,7 +195,7 @@ mission "Nefertem 12 Inventory"
 					goto watch
 			label bid
 			`    You lift the paddle. The auctioneer smiles at you like a friend. It goes up, and up. Somebody drops out at ninety thousand. Somebody else at a hundred and ten. You win it at a hundred and twenty and the whole room claps, politely, the way it does for a clock.`
-			`    Your stomach turns. You keep your face still. The twelve units are walked out through a side door by two men in white jackets, and they don't look at you. You make a note of the door, the men and the time.`
+			`    Your stomach turns and anxiety spikes. You keep your face still. The twelve units are walked out through a side door by two men in white jackets, and they don't look at you. You make a note of the door, the men and the time.`
 				goto after
 			label watch
 			`    You don't move. The man next to you takes the lot for a hundred and fifteen thousand and you write down the paddle number, the lot, the price and the time. The auctioneer's voice never changes. It's the most terrible thing you've ever heard, and it's perfectly pleasant.`
@@ -240,16 +240,16 @@ mission "Nefertem 12 Inventory Report"
 
 mission "Nefertem 13 Lot Seventeen"
 	name "Lot Seventeen"
-	description "Sobek and you are boarding a slaver ship in the Nunki system, far to the southeast in Free Worlds territory. She carries one special lot out of the auction. Disable the Quiet Auction, board her, then return to Akhetaten."
+	description "Sobek and you are boarding a slaver ship in the Nunki system, far to the southeast in Free Worlds territory. She carries one special lot out of the auction. Disable the Quiet Chariot, board her, then return to Akhetaten."
 	to offer
 		has "nefertem: seshat debrief"
 	source "Akhetaten"
 	destination "Akhetaten"
 	on offer
 		conversation
-			`Sobek is on the dock when you arrive, crouched beside the Serqet with a hydrospanner in his hand and a tin of grease on the deck. He glances up and nods like you've just come in from the rain.`
-			`    "Seshat's pages are good," he says. "Real good. There's a freighter called the Quiet Auction. She left the building the same night as your bid. One lot aboard, no others. That's not how the Concord works. They move volume. So whatever's in that hold is something somebody wanted in a hurry."`
-			`    He wipes his hands on a rag. "Nunki, way down in the southeast, Free Worlds territory. It's a long haul and the Republic won't help us if it goes wrong. Sixteen crew. The captain keeps his cabin locked. We hit the engines, we board, we go to the locked cabin. It's pretty simple. I'll take the corridor. You take the lot."`
+			`Sobek is on the dock when you arrive, crouched beside his Serqet with a spanner in his hand and a tin of grease on the deck. He glances up and nods like you've just come in from the rain.`
+			`    "Seshat's pages are good," he says. "Real good. There's a ship called the Quiet Chariot. She left the building the same night as your bid. One lot aboard, no others. That's not how the Concord usually works. They move volume. So whatever's in that hold is something somebody wanted in a hurry."`
+			`    He wipes his hands on a rag. "Nunki, way down in the southeast, Free Worlds territory. It's a long haul and the Republic won't help us if it goes wrong. Should be twelve to sixteen crew. The captain likely keeps his cabin locked. We hit the engines, we board, we go to the locked cabin. It's pretty simple. I'll take the corridor. You take the lot."`
 			`    He looks at you for a moment, and for once he doesn't smile. "Be ready for it to be worse than it sounds."`
 			choice
 				`    "Let's go."`
@@ -265,11 +265,11 @@ mission "Nefertem 13 Lot Seventeen"
 		government "Contract Target"
 		personality staying marked
 		system "Nunki"
-		ship "Quiet Auction Hull" "Quiet Auction"
+		ship "Quiet Chariot Hull" "Quiet Chariot"
 		conversation
-			`The Quiet Auction has no brig and no cells. It has staterooms. The hatch opens on a carpeted corridor with a framed print of a sailing ship on the wall. It smells like cigar smoke and clean laundry.`
+			`The Quiet Chariot has no brig and no cells. It has staterooms. The hatch opens on a carpeted corridor with a framed print of a sailing ship on the wall. It smells like cigar smoke and clean laundry.`
 			`    Sobek goes down the corridor with the carbine low, and the crew come out of the doors one at a time with their hands up. They aren't soldiers. They're stewards and a purser and a pair of sullen deckhands. Seven people in the first room, five in the second. Not one of them reaches for a weapon. Sobek stops at the third door and listens.`
-			`    "Captain's cabin," he says. "Locked from the inside. He knows we're here." He looks at the door, and then at you. "Do it your way."`
+			`    "Captain's cabin," he says. "Locked from the inside like I guessed. He knows we're here." He looks at the door, and then at you. "Do it your way."`
 			choice
 				`    "Knock."`
 					goto knock
@@ -277,13 +277,13 @@ mission "Nefertem 13 Lot Seventeen"
 					goto kick
 			label knock
 			`    You knock. It's embarrassing for about three seconds. Then a voice says, "It's open," and the door is open, and a tired man in his fifties is sitting at a desk with both hands flat on the blotter.`
-			`    "I didn't want to make a mess," he says. "I have a daughter." He doesn't offer any more than that.`
+			`    "I didn't want to make a mess," he says. "I have a family." He doesn't offer any more than that.`
 				goto cabin
 			label kick
 			`    Sobek moves aside. The door isn't heavy and it goes in on the second kick. The captain is behind the desk with a pistol in his hand, pointed at nobody. When he sees the carbine, he puts the pistol down on the blotter very carefully and slides it away.`
 			label cabin
 			`    The special lot is in the next room, in a pressurized case the size of a coffin, with a gauge on the side. The case is clean and well kept, the kind used to ship something you don't want to bruise. You open it.`
-			`    It isn't what you expected. It's a young man, a little younger than you, in a gray suit and a clean white shirt. He's sedated, and he's breathing. A cord of tiny brass links around his neck has a small plaque on it with a number on it. It says 17.`
+			`    It isn't what you expected. It's a young man, a little younger than you, in a gray suit and a clean white shirt. He's sedated, and he's breathing. A cord of tiny brass links around his neck has a small plaque on it with a number on it. It reads #17.`
 			`    Sobek stands very still. "Huh," he says. "Not a laborer."`
 			`    A folder is clipped to the inside of the lid. It holds one sheet. It's a page from a ledger, very tidy, typed on a heavy cream paper, and it's stamped in red with the same seal you saw in the auction house: a round seal, a symbol you don't recognize, a name scratched through.`
 			`    Under the seal, in a neat hand, someone has written: Hold until the buyer returns. Do not release to the Concord.`
@@ -326,10 +326,10 @@ mission "Nefertem 13 Lot Seventeen"
 		conversation
 			`The young man wakes up in the infirmary eleven hours after you land. By then Seshat has been sitting by the bed for six of them, with the ledger page flat on her knee, and Bastet has been standing in the doorway for four.`
 			`    He looks at the ceiling for a while. Then he looks at Seshat. Then, very slowly, he says his name. It's a plain one. It means nothing to anybody in the room.`
-			`    Seshat asks him about the seal. He doesn't know it. He says it twice, carefully, as if he expects somebody to correct him. He says he kept books for a firm that moved things for a lot of people, and one day he asked a question, and the next morning he was in a case.`
+			`    Seshat asks him about the seal. He doesn't know it. He says it twice, carefully, as if he expects somebody to correct him. He says he kept books for a firm that moved things for a lot of people, and one day he asked a question about some inconsistencies, and the next morning he was in a case.`
 			`    Seshat holds the page up so he can see the stamp. He stares at it. "I've seen that," he says, "but not on paper. It was on a door. One time. I wasn't allowed through it."`
 			`    "Where was the door?" Bastet says from the frame.`
-			`    He closes his eyes. "I don't know," he says. "I was blindfolded."`
+			`    He closes his eyes. "I don't know," he says. "I was blindfolded on the way to where it was."`
 			`    Nobody in the room says anything. Seshat folds the page and puts it in her coat. She stands slowly, the way someone does when a long day has finally told her how old she is.`
 			`    "This isn't the Concord's seal," she tells you in the corridor, in a voice you've never heard her use. "It's older. It's something that sits above them. I've been looking for it for twenty years."`
 			`    She doesn't say anything more. She walks away down the stairs to the archive, and she doesn't look back.`
