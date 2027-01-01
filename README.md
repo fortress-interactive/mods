@@ -64,6 +64,7 @@ Current content:
 
 | Date | Version | Comment |
 | --- | --- | --- |
+| 2026-12-31 | 1.2 | Changed mission 10 to trigger on the next Akhetaten landing after mission 9. Merged Act I dialog edits. Merged Act II dialog edits. Renamed the Quiet Auction to the Quiet Chariot in all dialog entries. Gave the Quiet Chariot its own ship definition with Star Queen stats and loadout, and installed its customized sprite. |
 | 2026-12-28 | 1.1 | Khepri weapon capacity 70 and outfit space 340 |
 | 2026-12-27 | 1.1 | Act II missions 11 to 13. Job board spread to all human systems. Act II trigger gate set. |
 | 2026-12 | 1.0 | Act I and the first job board. All initially planned ships and outfits. |
