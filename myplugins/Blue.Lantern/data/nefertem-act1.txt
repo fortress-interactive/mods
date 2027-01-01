@@ -651,6 +651,7 @@ mission "Nefertem 09 Weighed"
 mission "Nefertem 10 The Lamp Takes Flame"
 	name "The Lamp Takes Flame"
 	description "The Concord is hitting a Nefertem convoy in the Mora system: Reed Bed One, Reed Bed Two and Reed Bed Three. Defend it, keep Bastet's Serqet alive, and return to Akhetaten. Expect reinforcements, theirs and ours, to jump in as the fight goes on."
+	landing
 	to offer
 		has "Nefertem 09 Weighed: done"
 	source "Akhetaten"
