@@ -19,6 +19,7 @@ To remove a plugin, delete its folder.
 
 | Date | Update |
 | --- | --- |
+| 2026-12-31 | Version 0.2.1. Act I and Act II dialog revised. Mission 10 now triggers on your next landing at Akhetaten after mission 9. The Quiet Chariot has its own ship and look. |
 | 2026-12-28 | The Khepri can now carry up to three turrets. |
 | 2026-12-27 | Act II missions 11 to 13 added. Jobs now appear in every human system. |
 
