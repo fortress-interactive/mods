@@ -64,6 +64,7 @@ Current content:
 
 | Date | Version | Comment |
 | --- | --- | --- |
+| 2026-12-31 | 1.2 | Act I and II dialog revised. Mission 10 now triggers on the next landing at Akhetaten after mission 9. Anubis removed from the shipyard. Quiet Chariot now has its own ship and sprite. |
 | 2026-12-28 | 1.1 | Khepri weapon capacity 70 and outfit space 340 |
 | 2026-12-27 | 1.1 | Act II missions 11 to 13. Job board spread to all human systems. Act II trigger gate set. |
 | 2026-12 | 1.0 | Act I and the first job board. All initially planned ships and outfits. |
