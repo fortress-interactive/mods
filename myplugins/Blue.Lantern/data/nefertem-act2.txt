@@ -1,13 +1,58 @@
-ship "Freighter" "Quiet Chariot Hull"
+ship "Quiet Chariot Hull"
+	sprite "ship/quiet chariot"
+	thumbnail "thumbnail/quiet chariot"
+	"administrative cost" 3
+	attributes
+		category "Space Liner"
+		"cost" 4200000
+		"shields" 4100
+		"hull" 2200
+		"required crew" 33
+		"bunks" 112
+		"mass" 525
+		"drag" 6.7
+		"heat dissipation" .44
+		"fuel capacity" 700
+		"cargo space" 60
+		"outfit space" 360
+		"weapon capacity" 120
+		"engine capacity" 100
+		weapon
+			"blast radius" 60
+			"shield damage" 600
+			"hull damage" 300
+			"hit force" 900
 	outfits
-		"Blaster Turret" 2
-		"D14-RN Shield Generator"
-		"LP072a Battery Pack"
-		"Scram Drive"
-		"X1100 Ion Reverse Thruster"
+		"Sidewinder Missile Launcher"
+		"Sidewinder Missile" 45
+		"Heavy Anti-Missile Turret" 2
+		"KP-6 Photovoltaic Array" 4
+		"LP036a Battery Pack"
+		"D94-YV Shield Generator"
+		"Small Radar Jammer" 3
+		"Luxury Accommodations"
+		"X3700 Ion Thruster"
 		"X2200 Ion Steering"
-		"X2700 Ion Thruster"
-		"nGVF-DD Fuel Cell"
+		"AR120 Reverse Thruster"
+		"Hyperdrive"
+	engine -18.5 115
+	engine 18.5 115
+	"reverse engine" -19 51
+		over
+	"reverse engine" 19 51
+		over
+	gun 0 -113
+	gun -24 -76 "Sidewinder Missile Launcher"
+	gun 24 -76
+	turret -21.5 2.5 "Heavy Anti-Missile Turret"
+	turret 21.5 2.5 "Heavy Anti-Missile Turret"
+	leak "leak" 50 50
+	leak "big leak" 80 30
+	explode "tiny explosion" 10
+	explode "small explosion" 25
+	explode "medium explosion" 25
+	explode "large explosion" 10
+	"final explode" "final explosion medium"
 
 fleet "Concord Interceptors"
 	government "Pirate"
